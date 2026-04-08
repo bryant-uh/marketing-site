@@ -1,0 +1,247 @@
+'use client'
+
+import React from 'react'
+import Link from 'next/link'
+import {
+  ShieldCheck,
+  Eye,
+  Award,
+  Settings,
+  MapPin,
+  Clock,
+  Users,
+  type LucideIcon,
+} from 'lucide-react'
+import { CtaButton } from '@/components/marketing/CtaButton'
+import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
+
+// Map icon name strings (from CMS) to Lucide components
+const iconMap: Record<string, LucideIcon> = {
+  ShieldCheck,
+  Eye,
+  Award,
+  Settings,
+  MapPin,
+  Clock,
+  Users,
+}
+
+type Testimonial = {
+  id: string
+  quote: string
+  author: string
+  authorTitle?: string | null
+  company?: string | null
+}
+
+type AboutData = {
+  hero?: {
+    headline?: string | null
+    subheadline?: string | null
+    ctaText?: string | null
+    ctaLink?: string | null
+  } | null
+  missionStatement?: string | null
+  howItWorks?: {
+    headline?: string | null
+    steps?: Array<{
+      stepNumber?: number | null
+      title?: string | null
+      description?: string | null
+    }> | null
+  } | null
+  values?: Array<{
+    title?: string | null
+    description?: string | null
+    icon?: string | null
+  }> | null
+  stats?: Array<{
+    value?: string | null
+    label?: string | null
+  }> | null
+  featuredTestimonials?: Array<Testimonial | string | number> | null
+  finalCta?: {
+    headline?: string | null
+    subheadline?: string | null
+    ctaText?: string | null
+    ctaLink?: string | null
+  } | null
+}
+
+export default function AboutPageClient({ data }: { data: AboutData }) {
+  const hero = data.hero
+  const howItWorks = data.howItWorks
+  const values = data.values ?? []
+  const stats = data.stats ?? []
+  const testimonials = (data.featuredTestimonials ?? []).filter(
+    (t): t is Testimonial => typeof t === 'object' && t !== null && 'quote' in t,
+  )
+  const finalCta = data.finalCta
+
+  return (
+    <>
+      {/* ── 1. Hero ── */}
+      <section className="bg-[var(--color-uh-blue)] text-white py-24 px-4">
+        <div className="max-w-4xl mx-auto text-center">
+          <AnimateOnScroll>
+            <h1 className="text-5xl font-bold mb-6 leading-tight">
+              {hero?.headline ?? 'Delivery, Managed.'}
+            </h1>
+            <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed">
+              {hero?.subheadline ??
+                'UniHop is a monitored last-mile delivery service for businesses that need more than just a courier app.'}
+            </p>
+            <CtaButton
+              text={hero?.ctaText ?? 'See How It Works'}
+              href={hero?.ctaLink ?? '/business/how-it-works'}
+            />
+          </AnimateOnScroll>
+        </div>
+      </section>
+
+      {/* ── 2. Mission Statement ── */}
+      {data.missionStatement && (
+        <section className="py-16 px-4 bg-white">
+          <AnimateOnScroll className="max-w-3xl mx-auto border-l-4 border-[var(--color-uh-green)] pl-8">
+            <p className="text-2xl font-semibold text-[var(--color-uh-blue)] italic leading-relaxed">
+              &ldquo;{data.missionStatement}&rdquo;
+            </p>
+          </AnimateOnScroll>
+        </section>
+      )}
+
+      {/* ── 3. How It Works ── */}
+      {howItWorks?.steps && howItWorks.steps.length > 0 && (
+        <section className="py-20 px-4 bg-gray-50">
+          <div className="max-w-4xl mx-auto">
+            <AnimateOnScroll className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+                {howItWorks.headline ?? 'Monitored Delivery — Not Just a Courier App'}
+              </h2>
+            </AnimateOnScroll>
+            <ol className="space-y-8">
+              {howItWorks.steps.map((step, i) => (
+                <li key={i}>
+                  <AnimateOnScroll delay={i * 100} className="flex gap-6 items-start">
+                    <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--color-uh-orange)] font-bold text-lg text-[var(--color-uh-blue-dark)]">
+                      {step.stepNumber ?? i + 1}
+                    </span>
+                    <div className="pt-2">
+                      <h3 className="font-semibold text-gray-900 text-lg">{step.title}</h3>
+                      <p className="text-gray-600 mt-1 leading-relaxed">{step.description}</p>
+                    </div>
+                  </AnimateOnScroll>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-10 text-center">
+              <Link
+                href="/business/how-it-works"
+                className="text-[var(--color-uh-blue)] font-semibold hover:underline"
+              >
+                Learn more about how UniHop works →
+              </Link>
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ── 4. Values ── */}
+      {values.length > 0 && (
+        <section className="py-20 px-4 bg-white">
+          <div className="max-w-5xl mx-auto">
+            <AnimateOnScroll className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)]">How We Work</h2>
+            </AnimateOnScroll>
+            <div className="grid gap-6 sm:grid-cols-2">
+              {values.map((value, i) => {
+                const IconComponent = value.icon ? iconMap[value.icon] : null
+                return (
+                  <AnimateOnScroll
+                    key={i}
+                    delay={i * 80}
+                    className="rounded-xl border border-gray-200 p-6 hover:border-[var(--color-uh-green)] transition-colors"
+                  >
+                    {IconComponent && (
+                      <IconComponent className="h-8 w-8 text-[var(--color-uh-blue)] mb-3" />
+                    )}
+                    <h3 className="font-semibold text-[var(--color-uh-blue)] text-lg mb-2">
+                      {value.title}
+                    </h3>
+                    <p className="text-gray-600 leading-relaxed">{value.description}</p>
+                  </AnimateOnScroll>
+                )
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ── 5. Stats Bar ── */}
+      {stats.length > 0 && (
+        <section className="bg-[var(--color-uh-blue)] py-14 px-4">
+          <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-white text-center">
+            {stats.map((stat, i) => (
+              <div key={i}>
+                <div className="text-3xl font-bold text-[var(--color-uh-orange)]">{stat.value}</div>
+                <div className="text-sm text-white/70 mt-1">{stat.label}</div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* ── 6. Testimonials ── */}
+      {testimonials.length > 0 && (
+        <section className="py-20 px-4 bg-gray-50">
+          <div className="max-w-5xl mx-auto">
+            <AnimateOnScroll className="text-center mb-12">
+              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)]">
+                What Businesses Say
+              </h2>
+            </AnimateOnScroll>
+            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {testimonials.map((t, i) => (
+                <AnimateOnScroll
+                  key={t.id}
+                  delay={i * 100}
+                  className="rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full"
+                >
+                  <p className="text-[var(--color-uh-orange)] text-4xl font-serif leading-none mb-3">
+                    &ldquo;
+                  </p>
+                  <p className="text-gray-700 italic leading-relaxed mb-5">{t.quote}</p>
+                  <div className="border-t pt-4">
+                    <div className="font-semibold text-gray-900">{t.author}</div>
+                    {(t.authorTitle || t.company) && (
+                      <div className="text-sm text-gray-500">
+                        {[t.authorTitle, t.company].filter(Boolean).join(', ')}
+                      </div>
+                    )}
+                  </div>
+                </AnimateOnScroll>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ── 7. Final CTA ── */}
+      <section className="bg-[var(--color-uh-orange)] py-20 px-4 text-center">
+        <AnimateOnScroll className="max-w-2xl mx-auto">
+          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+            {finalCta?.headline ?? 'Ready to simplify your delivery operation?'}
+          </h2>
+          <p className="text-[var(--color-uh-blue)]/80 mb-8 text-lg">
+            {finalCta?.subheadline ?? 'Get a free quote in minutes. No contracts, no minimums.'}
+          </p>
+          <CtaButton
+            text={finalCta?.ctaText ?? 'Get a Free Quote'}
+            href={finalCta?.ctaLink ?? '/business/contact'}
+            variant="secondary"
+          />
+        </AnimateOnScroll>
+      </section>
+    </>
+  )
+}

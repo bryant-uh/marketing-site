@@ -5,12 +5,18 @@ import { buildConfig, PayloadRequest } from 'payload'
 import { fileURLToPath } from 'url'
 
 import { Categories } from './collections/Categories'
+import { CityPages } from './collections/CityPages'
+import { ComparisonPages } from './collections/ComparisonPages'
+import { IndustryPages } from './collections/IndustryPages'
 import { Media } from './collections/Media'
 import { Pages } from './collections/Pages'
 import { Posts } from './collections/Posts'
 import { Users } from './collections/Users'
 import { Footer } from './Footer/config'
 import { Header } from './Header/config'
+import { AboutPage } from './globals/AboutPage'
+import { SiteSettings } from './globals/SiteSettings'
+import { Testimonials } from './collections/Testimonials'
 import { plugins } from './plugins'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
@@ -62,9 +68,9 @@ export default buildConfig({
       connectionString: process.env.DATABASE_URL || '',
     },
   }),
-  collections: [Pages, Posts, Media, Categories, Users],
+  collections: [Pages, Posts, Media, Categories, Users, CityPages, IndustryPages, ComparisonPages, Testimonials],
   cors: [getServerSideURL()].filter(Boolean),
-  globals: [Header, Footer],
+  globals: [Header, Footer, SiteSettings, AboutPage],
   plugins,
   secret: process.env.PAYLOAD_SECRET,
   sharp,
