@@ -51,10 +51,11 @@ export const AboutPage: GlobalConfig = {
     // ── Origin Story ──
     {
       name: 'story',
-      type: 'richText',
+      type: 'textarea',
       admin: {
         description:
-          '2-3 paragraphs. How UniHop started (2021), the problem it solved, how it has grown. Do NOT mention founder names or ownership transitions.',
+          '2-3 paragraphs separated by blank lines. How UniHop started (2021), the problem it solved, how it has grown. Do NOT mention founder names or ownership transitions.',
+        rows: 8,
       },
     },
 

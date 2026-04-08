@@ -1,5 +1,3 @@
-'use client'
-
 import React from 'react'
 import Link from 'next/link'
 import {
@@ -15,7 +13,6 @@ import {
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
-// Map icon name strings (from CMS) to Lucide components
 const iconMap: Record<string, LucideIcon> = {
   ShieldCheck,
   Eye,
@@ -42,6 +39,7 @@ type AboutData = {
     ctaLink?: string | null
   } | null
   missionStatement?: string | null
+  story?: string | null
   howItWorks?: {
     headline?: string | null
     steps?: Array<{
@@ -78,6 +76,11 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
   )
   const finalCta = data.finalCta
 
+  // Split story into paragraphs on blank lines
+  const storyParagraphs = data.story
+    ? data.story.split(/\n\n+/).filter((p) => p.trim())
+    : []
+
   return (
     <>
       {/* ── 1. Hero ── */}
@@ -110,7 +113,32 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         </section>
       )}
 
-      {/* ── 3. How It Works ── */}
+      {/* ── 3. Story ── */}
+      {storyParagraphs.length > 0 && (
+        <section className="py-20 px-4 bg-white">
+          <div className="mx-auto max-w-5xl grid gap-12 md:grid-cols-2 items-center">
+            <AnimateOnScroll className="space-y-5">
+              {storyParagraphs.map((para, i) => (
+                <p key={i} className="text-gray-600 leading-relaxed">
+                  {para.trim()}
+                </p>
+              ))}
+            </AnimateOnScroll>
+            <AnimateOnScroll delay={150} className="hidden md:flex items-center justify-center">
+              <div className="rounded-2xl bg-gray-50 border border-gray-100 p-10 text-center w-full">
+                <div className="text-5xl font-bold text-[var(--color-uh-blue)] mb-2">2021</div>
+                <div className="text-sm text-gray-500 mb-8">Founded</div>
+                <div className="text-5xl font-bold text-[var(--color-uh-orange)] mb-2">4.98/5</div>
+                <div className="text-sm text-gray-500 mb-8">Customer Rating</div>
+                <div className="text-5xl font-bold text-[var(--color-uh-blue)] mb-2">50</div>
+                <div className="text-sm text-gray-500">US States Served</div>
+              </div>
+            </AnimateOnScroll>
+          </div>
+        </section>
+      )}
+
+      {/* ── 4. How It Works ── */}
       {howItWorks?.steps && howItWorks.steps.length > 0 && (
         <section className="py-20 px-4 bg-gray-50">
           <div className="max-w-4xl mx-auto">
@@ -146,7 +174,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         </section>
       )}
 
-      {/* ── 4. Values ── */}
+      {/* ── 5. Values ── */}
       {values.length > 0 && (
         <section className="py-20 px-4 bg-white">
           <div className="max-w-5xl mx-auto">
@@ -177,7 +205,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         </section>
       )}
 
-      {/* ── 5. Stats Bar ── */}
+      {/* ── 6. Stats Bar ── */}
       {stats.length > 0 && (
         <section className="bg-[var(--color-uh-blue)] py-14 px-4">
           <div className="max-w-5xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-white text-center">
@@ -191,7 +219,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         </section>
       )}
 
-      {/* ── 6. Testimonials ── */}
+      {/* ── 7. Testimonials ── */}
       {testimonials.length > 0 && (
         <section className="py-20 px-4 bg-gray-50">
           <div className="max-w-5xl mx-auto">
@@ -226,7 +254,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         </section>
       )}
 
-      {/* ── 7. Final CTA ── */}
+      {/* ── 8. Final CTA ── */}
       <section className="bg-[var(--color-uh-orange)] py-20 px-4 text-center">
         <AnimateOnScroll className="max-w-2xl mx-auto">
           <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
