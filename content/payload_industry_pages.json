@@ -1,0 +1,777 @@
+[
+  {
+    "industryName": "Restaurant",
+    "slug": "restaurant-delivery",
+    "hero": {
+      "headline": "Delivery That Does Your Food Justice",
+      "subheadline": "Your kitchen works hard to create amazing food. The last mile shouldn't undo that. UniHop gives restaurants a delivery partner that treats every order like it matters \u2014 because to your customer, it does.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "Third-Party Platforms Take Your Margin and Your Customer",
+      "description": "When you hand your deliveries to a marketplace like DoorDash or Uber Eats, you lose 15-30% of every order in commission fees. You lose control over the delivery experience. And worst of all, you lose the customer relationship \u2014 they become the platform's customer, not yours. Meanwhile, the gig driver juggling three apps has no reason to care whether your signature dish arrives at the right temperature."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Restaurants",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tell us your delivery needs",
+          "description": "Share your typical order volume, delivery radius, and any special requirements like catering setups or hot bag requirements."
+        },
+        {
+          "stepNumber": 2,
+          "title": "We build your delivery plan",
+          "description": "You get dedicated drivers who learn your menu, your packaging, and your standards. We set up scheduling that matches your rush hours."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Your customers get a branded experience",
+          "description": "Every delivery is tracked in real time. Our dispatch team monitors each order and handles issues before your customer ever notices."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Restaurants Switch from Gig Platforms to UniHop",
+      "points": [
+        {
+          "title": "Keep 100% of your menu price",
+          "description": "No commission fees. No markup on your food. Your customers pay what you charge, and you keep what you earn."
+        },
+        {
+          "title": "Drivers who know your restaurant",
+          "description": "Dedicated drivers, not random gig workers. They learn your packaging, your timing, and how to represent your brand on the doorstep."
+        },
+        {
+          "title": "Human-monitored dispatch",
+          "description": "A real team watches every delivery. If a driver hits traffic or an order runs late, we're already on it \u2014 not waiting for a complaint."
+        },
+        {
+          "title": "Catering-ready",
+          "description": "From a single lunch order to a 200-person corporate event, we have the vehicles and crew to handle it. Hot bags, setup, the works."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "24/7",
+          "label": "Delivery availability"
+        }
+      ],
+      "testimonial": {
+        "quote": "We switched from DoorDash Drive to UniHop and immediately noticed the difference. Our food arrives hot, our customers are happier, and we're not giving away 30% of every order anymore.",
+        "author": "Restaurant Owner",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "How much does restaurant delivery cost with UniHop?",
+        "answer": "Standard deliveries start at $14.99 with no item markups or service fees. For longer distances (over 15 miles), pricing increases by $1 per mile. Catering and large-vehicle deliveries start at $29.99. We'll give you a custom quote based on your typical order profile."
+      },
+      {
+        "question": "Can UniHop handle catering deliveries?",
+        "answer": "Yes. We handle everything from single-bag lunch orders to full catering setups for 200+ people. Our drivers use insulated bags, and we can coordinate multi-stop deliveries with setup at the destination."
+      },
+      {
+        "question": "Do I need a contract or subscription?",
+        "answer": "No contracts, no subscriptions, no minimums. You use UniHop when you need us, and you stop when you don't. Most restaurants stick with us because the service speaks for itself."
+      },
+      {
+        "question": "How is UniHop different from DoorDash Drive or Uber Direct?",
+        "answer": "Those platforms use gig workers who may be juggling multiple apps at once. UniHop assigns dedicated, professional drivers and has a live dispatch team monitoring every delivery. You also keep 100% of your menu price \u2014 no commission fees."
+      },
+      {
+        "question": "How fast can you pick up an order?",
+        "answer": "Pickups can happen in as little as 60 seconds after requesting. For most restaurant orders, a driver arrives within 15-20 minutes."
+      },
+      {
+        "question": "What hours are available for restaurant delivery?",
+        "answer": "24 hours a day, 7 days a week, 365 days a year. Whether it's a late-night order or an early morning catering setup, we're available."
+      }
+    ],
+    "finalCta": {
+      "headline": "Ready to Take Back Your Delivery?",
+      "subheadline": "Stop paying commissions and start delivering on your terms. Get a free quote and see what UniHop can do for your restaurant.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Restaurant Delivery Service | UniHop for Business",
+      "metaDescription": "Reliable restaurant delivery without the commission fees. Dedicated drivers, real-time tracking, and catering-ready logistics. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Catering",
+    "slug": "catering-delivery",
+    "hero": {
+      "headline": "Catering Delivery That Shows Up Ready",
+      "subheadline": "A 200-person corporate lunch doesn't get a second chance. UniHop provides the drivers, vehicles, and coordination to deliver your catering orders on time, intact, and set up exactly how your client expects.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "One Late Delivery Can Cost You the Account",
+      "description": "Catering is high-stakes. Your client has a room full of people waiting, a tight schedule, and zero tolerance for cold food or a no-show driver. Most delivery platforms aren't built for this \u2014 they optimize for speed on small orders, not reliability on large ones. And when something goes wrong, there's no one to call. You're left apologizing to your best customer for something you couldn't control."
+    },
+    "solution": {
+      "headline": "How UniHop Handles Catering Delivery",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Share the event details",
+          "description": "Tell us the headcount, delivery time, setup requirements, and any special instructions. We'll confirm vehicle type and crew size."
+        },
+        {
+          "stepNumber": 2,
+          "title": "We plan the logistics",
+          "description": "Your order gets a dedicated driver (or two-person crew for large events), insulated transport, and a dispatch coordinator tracking the timeline."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Delivered, set up, confirmed",
+          "description": "Your driver delivers on schedule, sets up according to your instructions, and our team confirms completion. You get real-time tracking the entire way."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Caterers Trust UniHop Over Gig Platforms",
+      "points": [
+        {
+          "title": "Drivers who handle setup",
+          "description": "Our drivers don't just drop and go. For catering orders, they set up according to your instructions \u2014 trays arranged, labels visible, utensils in place."
+        },
+        {
+          "title": "Right-sized vehicles",
+          "description": "From sedans for small orders to cargo vans and box trucks for large events. We match the vehicle to the job, not the other way around."
+        },
+        {
+          "title": "Live dispatch monitoring",
+          "description": "A real person tracks your delivery timeline. If anything changes \u2014 traffic, a kitchen delay, a venue access issue \u2014 we adapt in real time."
+        },
+        {
+          "title": "Multi-stop coordination",
+          "description": "Delivering to three offices in one morning? We route it efficiently and keep each drop-off on schedule."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "24/7",
+          "label": "Delivery availability"
+        }
+      ],
+      "testimonial": {
+        "quote": "We do corporate catering for some of the biggest companies in our city. UniHop is the only delivery service we trust with those orders. They show up on time, set up properly, and our clients never know we didn't deliver it ourselves.",
+        "author": "Catering Business Owner",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "Can UniHop deliver large catering orders?",
+        "answer": "Yes. We handle orders from small lunch trays to full-service events for 200+ people. We'll match the right vehicle and crew size to your order."
+      },
+      {
+        "question": "Do your drivers set up catering orders at the venue?",
+        "answer": "Yes. Our drivers follow your setup instructions \u2014 arranging trays, placing labels, setting out utensils, and confirming the layout matches your specifications."
+      },
+      {
+        "question": "How far in advance do I need to schedule a catering delivery?",
+        "answer": "You can schedule in advance or request same-day. For large events, we recommend scheduling at least 24 hours ahead so we can assign the right vehicle and crew."
+      },
+      {
+        "question": "What vehicles are available for catering delivery?",
+        "answer": "Sedans, SUVs, cargo vans, and box trucks. For large events, we provide two-person crews who can help with loading, transport, and setup."
+      },
+      {
+        "question": "How does pricing work for catering delivery?",
+        "answer": "Pricing depends on order size, distance, and whether setup is required. Standard deliveries start at $14.99. Large-vehicle and setup deliveries start at $29.99. Contact us for a custom quote."
+      },
+      {
+        "question": "Can I schedule recurring catering deliveries?",
+        "answer": "Yes. Many of our catering clients have recurring weekly or monthly deliveries. We can set up a standing schedule with the same drivers who already know your requirements."
+      }
+    ],
+    "finalCta": {
+      "headline": "Stop Worrying About the Last Mile",
+      "subheadline": "Your food is too good to risk on an unreliable driver. Let UniHop handle the delivery so you can focus on the cooking.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Catering Delivery Service | UniHop for Business",
+      "metaDescription": "Professional catering delivery with setup, real-time tracking, and right-sized vehicles. From small trays to 200-person events. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Florist",
+    "slug": "florist-delivery",
+    "hero": {
+      "headline": "Flower Delivery That Arrives as Beautiful as It Left",
+      "subheadline": "You spent hours creating the perfect arrangement. The delivery should honor that work. UniHop provides careful, timely flower delivery that protects your artistry and your reputation.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "A Crushed Arrangement Is a Lost Customer",
+      "description": "Flowers are fragile, time-sensitive, and deeply personal to the recipient. When a gig driver tosses your arrangement in a trunk next to three other deliveries, you're gambling with your reputation on every order. Late deliveries miss the moment entirely \u2014 a birthday surprise that arrives after the party isn't a surprise anymore. And when the customer is upset, they blame your shop, not the driver they never met."
+    },
+    "solution": {
+      "headline": "How UniHop Delivers for Florists",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Share your delivery needs",
+          "description": "Tell us your typical volume, delivery radius, and any handling requirements. We'll set up a plan that matches your shop's rhythm."
+        },
+        {
+          "stepNumber": 2,
+          "title": "We assign careful drivers",
+          "description": "Your arrangements get dedicated drivers who understand fragile handling. No stacking, no trunk tossing, no multi-app juggling."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Delivered with care, on time",
+          "description": "Real-time tracking for you and your customer. Our dispatch team monitors timing so the arrangement arrives at the right moment."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Florists Choose UniHop",
+      "points": [
+        {
+          "title": "Careful handling",
+          "description": "Our drivers are briefed on fragile delivery. Arrangements ride upright, secured, and delivered with the care your work deserves."
+        },
+        {
+          "title": "Time-sensitive delivery",
+          "description": "Birthdays, anniversaries, funerals \u2014 timing matters. Our dispatch team coordinates to ensure on-time arrival for every occasion."
+        },
+        {
+          "title": "No commission fees",
+          "description": "You keep 100% of your sale. No marketplace commission eating into your margins on every delivery."
+        },
+        {
+          "title": "White-label experience",
+          "description": "The customer sees your brand, not ours. We deliver as an extension of your shop, not a third-party platform."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "24/7",
+          "label": "Delivery availability"
+        }
+      ],
+      "testimonial": {
+        "quote": "We tried three different delivery services before UniHop. They're the only ones who treat our arrangements with the same care we put into making them.",
+        "author": "Florist Owner",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "How does UniHop handle fragile flower deliveries?",
+        "answer": "Our drivers are briefed on fragile handling protocols. Arrangements are transported upright and secured. We don't stack orders or make multi-stop detours that risk damage."
+      },
+      {
+        "question": "Can I schedule deliveries for specific time windows?",
+        "answer": "Yes. You can schedule deliveries for a specific date and time, or request same-day delivery with estimated arrival windows. Our dispatch team coordinates timing for time-sensitive occasions."
+      },
+      {
+        "question": "How much does flower delivery cost?",
+        "answer": "Standard deliveries start at $14.99 with no item upcharges. For longer distances, pricing increases by $1 per mile over 15 miles."
+      },
+      {
+        "question": "Do you deliver on holidays and weekends?",
+        "answer": "Yes \u2014 24/7, 365 days a year. We know holidays are your busiest days, and we're fully available for Valentine's Day, Mother's Day, and every occasion in between."
+      },
+      {
+        "question": "Can UniHop handle high-volume days like Valentine's Day?",
+        "answer": "Yes. Let us know your expected volume in advance and we'll ensure enough drivers are available. We regularly handle surge periods for florists during peak holidays."
+      }
+    ],
+    "finalCta": {
+      "headline": "Your Arrangements Deserve Better Delivery",
+      "subheadline": "Stop risking your reputation on careless drivers. Let UniHop deliver your flowers the way you'd deliver them yourself.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Florist Delivery Service | UniHop for Business",
+      "metaDescription": "Careful, on-time flower delivery for florists. No commissions, dedicated drivers, and real-time tracking. Protect your artistry. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Retail",
+    "slug": "retail-delivery",
+    "hero": {
+      "headline": "Same-Day Delivery That Keeps Your Customers Coming Back",
+      "subheadline": "Your customers want their purchase today, not in 3-5 business days. UniHop turns your store into a same-day delivery powerhouse \u2014 no warehouse, no shipping labels, no marketplace fees.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "Amazon Trained Your Customers to Expect Speed. Can You Keep Up?",
+      "description": "Today's shoppers expect fast delivery. If you can't offer it, they'll buy from someone who can \u2014 usually a marketplace that takes a cut of your sale and owns the customer relationship. Building your own delivery fleet is expensive and complicated. And using gig platforms means inconsistent service that doesn't represent your brand well. You need a middle ground: reliable, professional delivery without the overhead of doing it yourself."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Retail",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Customer places an order",
+          "description": "Through your website, in-store, or by phone \u2014 however your customers buy today."
+        },
+        {
+          "stepNumber": 2,
+          "title": "You request a UniHop pickup",
+          "description": "Tell us when the order is ready and where it's going. Takes about 30 seconds."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We deliver with your brand in mind",
+          "description": "A professional driver picks up from your store and delivers to your customer with real-time tracking. They see a great experience; you keep the relationship."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "How UniHop Compares to the Alternatives",
+      "points": [
+        {
+          "title": "vs. In-House Delivery",
+          "description": "No vehicles to maintain, no drivers to employ, no insurance headaches. Just reliable delivery when you need it."
+        },
+        {
+          "title": "vs. Gig Platforms",
+          "description": "Professional drivers who represent your brand, not random gig workers juggling multiple apps. Plus human dispatch monitoring on every delivery."
+        },
+        {
+          "title": "vs. No Delivery at All",
+          "description": "Don't lose sales to Amazon and big-box competitors. Offer same-day delivery from your store without the infrastructure cost."
+        },
+        {
+          "title": "Any size order",
+          "description": "From a small gift bag to a piece of furniture, we match the right vehicle \u2014 sedan, SUV, van, or box truck with a two-person crew."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "50 states",
+          "label": "Delivery coverage"
+        }
+      ],
+      "testimonial": {
+        "quote": "We're a small boutique competing with online retailers. UniHop lets us offer same-day delivery that the big guys can't match \u2014 and our customers love it.",
+        "author": "Retail Store Owner",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "How quickly can UniHop pick up a retail order?",
+        "answer": "Pickups can happen in as little as 60 seconds. Most retail orders are picked up within 15-30 minutes of requesting."
+      },
+      {
+        "question": "Do I need to change my ordering process?",
+        "answer": "No. Customers order however they do today \u2014 your website, in-store, by phone. You just request a UniHop delivery when the order is ready."
+      },
+      {
+        "question": "Can you deliver large or heavy items like furniture?",
+        "answer": "Yes. We have vehicles from sedans to box trucks, and two-person crews for heavy items. Furniture, appliances, large electronics \u2014 we handle it all."
+      },
+      {
+        "question": "How much does retail delivery cost?",
+        "answer": "Standard deliveries start at $14.99. Large-item deliveries requiring bigger vehicles start at $29.99. No hidden fees, no commissions on your sale."
+      },
+      {
+        "question": "Can my customers track their delivery?",
+        "answer": "Yes. Every delivery includes real-time tracking that you can share with your customer. They'll see exactly where their order is and when it will arrive."
+      },
+      {
+        "question": "Do you offer recurring or scheduled deliveries?",
+        "answer": "Yes. Whether you need daily route deliveries or on-demand same-day service, we can set up a schedule that matches your business."
+      }
+    ],
+    "finalCta": {
+      "headline": "Give Your Customers a Reason to Buy Local",
+      "subheadline": "Same-day delivery from your store. No marketplace fees, no shipping delays, no lost customers. See how UniHop can work for your retail business.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Retail Delivery Service | UniHop for Business",
+      "metaDescription": "Same-day delivery for retail stores. No commissions, professional drivers, real-time tracking. Compete with online giants. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Grocery",
+    "slug": "grocery-delivery",
+    "hero": {
+      "headline": "Grocery Delivery Your Customers Can Count On",
+      "subheadline": "Fresh produce, frozen goods, and heavy bags \u2014 grocery delivery has unique challenges. UniHop handles them all with careful drivers, proper transport, and the reliability your shoppers expect.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "Bad Substitutions and Bruised Produce Aren't Just Inconveniences \u2014 They're Lost Trust",
+      "description": "Grocery delivery is personal. When a customer orders fresh strawberries and gets a bag of mushy ones picked by a rushed gig worker, they don't blame the driver \u2014 they blame your store. Marketplace platforms prioritize speed over care, and their drivers are incentivized to grab and go, not to select the best produce or handle frozen items properly. Your store's reputation rides on every bag that reaches the door."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Grocery Stores",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Your team fulfills the order",
+          "description": "Your staff picks and packs the order to your standards. No random gig worker wandering your aisles making substitutions."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Request a UniHop pickup",
+          "description": "When the order is bagged and ready, request a driver. We'll be there fast \u2014 pickups can happen in minutes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Delivered fresh and on time",
+          "description": "Our drivers use insulated bags for temperature-sensitive items. Your customer gets the same quality they'd get shopping in person."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Grocery Stores Choose UniHop",
+      "points": [
+        {
+          "title": "Your staff picks, we deliver",
+          "description": "Unlike Instacart or Shipt, your team handles order fulfillment. We just handle the last mile. Better quality, fewer complaints."
+        },
+        {
+          "title": "Temperature-controlled transport",
+          "description": "Insulated bags for cold and frozen items. Your customer's ice cream arrives frozen, not melted."
+        },
+        {
+          "title": "No platform commissions",
+          "description": "Keep 100% of the sale. No 15-30% marketplace fee eating into already-thin grocery margins."
+        },
+        {
+          "title": "Heavy-load capable",
+          "description": "Multiple cases of water? A full weekly shop? Our drivers handle heavy loads without complaint \u2014 and without damage to your products."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "24/7",
+          "label": "Delivery availability"
+        }
+      ],
+      "testimonial": {
+        "quote": "Our customers trust us for fresh, quality groceries. UniHop lets us extend that trust all the way to their front door.",
+        "author": "Grocery Store Manager",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "Does UniHop handle cold and frozen grocery items?",
+        "answer": "Yes. Our drivers use insulated bags for temperature-sensitive items. Cold stays cold, frozen stays frozen."
+      },
+      {
+        "question": "Who picks the grocery order \u2014 UniHop or my staff?",
+        "answer": "Your staff. Unlike Instacart or Shipt, UniHop is delivery-only. Your team fulfills the order to your standards, and we handle the last mile."
+      },
+      {
+        "question": "Can UniHop handle high-volume delivery days?",
+        "answer": "Yes. Let us know your expected volume and we'll ensure driver availability. We regularly handle surge periods for grocery clients."
+      },
+      {
+        "question": "How much does grocery delivery cost?",
+        "answer": "Standard deliveries start at $14.99 with no item markups. Pricing is based on distance, not order size \u2014 so a full cart costs the same to deliver as a small bag."
+      },
+      {
+        "question": "Do customers get tracking?",
+        "answer": "Yes. Every delivery includes real-time tracking from pickup to drop-off. You can share the tracking link with your customers."
+      }
+    ],
+    "finalCta": {
+      "headline": "Deliver Fresh, Every Time",
+      "subheadline": "Your groceries deserve better than a distracted gig worker. Get reliable, careful delivery that protects your products and your reputation.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Grocery Delivery Service | UniHop for Business",
+      "metaDescription": "Grocery delivery done right. Your team picks, we deliver \u2014 fresh, on time, with insulated transport. No commissions. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Furniture",
+    "slug": "furniture-delivery",
+    "hero": {
+      "headline": "Furniture Delivery Without the Headaches",
+      "subheadline": "Heavy, bulky, fragile, and expensive \u2014 furniture delivery is hard to get right. UniHop provides the right vehicle, the right crew, and the careful handling your products demand.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "One Scratch on a $2,000 Sofa and You've Lost More Than a Delivery Fee",
+      "description": "Furniture is the highest-stakes delivery category. A damaged piece means a return, a refund, an angry review, and a customer who never comes back. Standard gig drivers don't have the vehicle, the crew, or the training to move a sectional sofa up three flights of stairs. And building your own delivery operation means trucks, insurance, employees, and overhead that most furniture businesses can't justify."
+    },
+    "solution": {
+      "headline": "How UniHop Delivers Furniture",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Tell us what's being delivered",
+          "description": "Dimensions, weight, number of pieces, and delivery address. We'll match the right vehicle and crew size."
+        },
+        {
+          "stepNumber": 2,
+          "title": "We send the right team",
+          "description": "Two-person crews with cargo vans or box trucks. They handle the loading, transport, stairs, and placement."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Placed where your customer wants it",
+          "description": "Not just left on the porch. Our crews bring furniture inside and place it in the room of your customer's choice."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Furniture Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Two-person crews",
+          "description": "Heavy items need two people. We provide crews who work together to load, transport, and place furniture safely."
+        },
+        {
+          "title": "Right-sized vehicles",
+          "description": "Cargo vans and box trucks available for oversized items. No trying to fit a mattress in a sedan."
+        },
+        {
+          "title": "In-home placement",
+          "description": "Our crews don't just deliver to the curb. They bring items inside and place them in the room your customer specifies."
+        },
+        {
+          "title": "Insured and careful",
+          "description": "Every delivery is insured. Our crews use moving blankets and straps to protect your merchandise in transit."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "Box trucks",
+          "label": "Large vehicle fleet"
+        }
+      ],
+      "testimonial": {
+        "quote": "We sell high-end furniture and needed a delivery partner that wouldn't embarrass us. UniHop's two-person crews are professional, careful, and our customers consistently give great feedback.",
+        "author": "Furniture Store Owner",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "What size items can UniHop deliver?",
+        "answer": "Everything from small accent pieces to full bedroom sets, sectional sofas, and appliances. We have cargo vans and box trucks with two-person crews for large items."
+      },
+      {
+        "question": "Do your drivers bring furniture inside the home?",
+        "answer": "Yes. Our crews handle in-home placement \u2014 up stairs, through hallways, into the room of your customer's choice. Not just dropped at the curb."
+      },
+      {
+        "question": "How much does furniture delivery cost?",
+        "answer": "Large-item deliveries with a two-person crew start at $29.99. Pricing varies by distance and item count. Contact us for a custom quote for your business."
+      },
+      {
+        "question": "Is furniture insured during delivery?",
+        "answer": "Yes. All deliveries are insured. Our crews use moving blankets and securing straps to protect merchandise during transport."
+      },
+      {
+        "question": "Can I schedule recurring furniture deliveries?",
+        "answer": "Yes. If you have regular delivery days, we can set up a standing schedule with the same crews who know your products and processes."
+      }
+    ],
+    "finalCta": {
+      "headline": "Deliver the Experience Your Furniture Deserves",
+      "subheadline": "Your customers invested in quality furniture. Make sure the delivery matches. Professional crews, right-sized vehicles, in-home placement.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Furniture Delivery Service | UniHop for Business",
+      "metaDescription": "Professional furniture delivery with two-person crews, box trucks, and in-home placement. Insured and careful. Get a free quote."
+    },
+    "published": true
+  },
+  {
+    "industryName": "Pharmacy",
+    "slug": "pharmacy-delivery",
+    "hero": {
+      "headline": "Pharmacy Delivery That Puts Patients First",
+      "subheadline": "When someone needs their medication, they need it now \u2014 not tomorrow. UniHop provides fast, reliable pharmacy delivery so your patients get what they need, when they need it.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "problem": {
+      "headline": "Your Patients Shouldn't Have to Choose Between Their Health and a Trip to the Store",
+      "description": "Elderly patients, people recovering from surgery, busy parents, rural customers \u2014 many of your patients can't easily get to the pharmacy. Mailing prescriptions takes days. Gig delivery platforms aren't designed for the care and discretion that pharmacy items require. Your patients deserve a delivery experience that's as reliable as the care you provide at the counter."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Pharmacies",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Prescription is ready for pickup",
+          "description": "Your team prepares the order as usual. No changes to your fulfillment process."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Request a UniHop delivery",
+          "description": "Submit a delivery request with the patient's address. A driver is assigned within minutes."
+        },
+        {
+          "stepNumber": 3,
+          "title": "Delivered quickly and discreetly",
+          "description": "Our driver picks up from your pharmacy and delivers directly to the patient. Real-time tracking lets them know exactly when to expect it."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Pharmacies Trust UniHop",
+      "points": [
+        {
+          "title": "Fast and reliable",
+          "description": "Pickups in minutes, not hours. When a patient needs medication urgently, speed matters."
+        },
+        {
+          "title": "Discreet delivery",
+          "description": "No branded bags, no logos. Your patient's privacy is respected."
+        },
+        {
+          "title": "Human-monitored",
+          "description": "Our dispatch team watches every delivery. If something comes up, we handle it before the patient has to call."
+        },
+        {
+          "title": "No technology burden",
+          "description": "No app to install, no integration required. Just request a delivery when an order is ready."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": [
+        {
+          "value": "4.98/5",
+          "label": "Average delivery rating"
+        },
+        {
+          "value": "100%",
+          "label": "Pickup completion rate"
+        },
+        {
+          "value": "24/7",
+          "label": "Delivery availability"
+        }
+      ],
+      "testimonial": {
+        "quote": "Many of our patients are elderly or homebound. UniHop gets their prescriptions to them the same day, every time. It's made a real difference in our patient care.",
+        "author": "Pharmacy Manager",
+        "company": "UniHop Customer"
+      }
+    },
+    "faqs": [
+      {
+        "question": "Can UniHop deliver prescription medications?",
+        "answer": "UniHop transports pharmacy-prepared packages. We handle the delivery logistics \u2014 your pharmacy handles the prescription fulfillment and compliance. We do not transport controlled substances."
+      },
+      {
+        "question": "How quickly can a pharmacy delivery be picked up?",
+        "answer": "Pickups can happen in as little as 60 seconds. Most pharmacy orders are picked up within 15 minutes."
+      },
+      {
+        "question": "Is pharmacy delivery available on weekends and holidays?",
+        "answer": "Yes. We deliver 24 hours a day, 7 days a week, 365 days a year."
+      },
+      {
+        "question": "How much does pharmacy delivery cost?",
+        "answer": "Standard deliveries start at $14.99. Volume pricing is available for pharmacies with regular delivery needs."
+      },
+      {
+        "question": "Do patients get tracking information?",
+        "answer": "Yes. Every delivery includes real-time tracking. You can share the tracking link with your patient so they know exactly when their order will arrive."
+      }
+    ],
+    "finalCta": {
+      "headline": "Better Care Doesn't Stop at the Counter",
+      "subheadline": "Extend your pharmacy's reach with fast, reliable delivery. Your patients will thank you.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "seo": {
+      "metaTitle": "Pharmacy Delivery Service | UniHop for Business",
+      "metaDescription": "Fast, discreet pharmacy delivery for independent and retail pharmacies. Same-day service, real-time tracking. Get a free quote."
+    },
+    "published": true
+  }
+]

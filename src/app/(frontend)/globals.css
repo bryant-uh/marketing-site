@@ -3,6 +3,8 @@
 
 @config '../../../tailwind.config.mjs';
 
+@plugin "flowbite/plugin";
+
 @custom-variant dark (&:is([data-theme='dark'] *));
 @custom-variant sm (@media (width >= theme(--breakpoint-sm)));
 @custom-variant md (@media (width >= theme(--breakpoint-md)));
@@ -24,6 +26,7 @@
 
 @plugin "@tailwindcss/typography";
 
+@source "../../../node_modules/flowbite-react/dist";
 @source inline("lg:col-span-4");
 @source inline("lg:col-span-6");
 @source inline("lg:col-span-8");
@@ -44,7 +47,14 @@
   --breakpoint-xl: 80rem;
   --breakpoint-2xl: 86rem;
   --font-mono: var(--font-geist-mono);
-  --font-sans: var(--font-geist-sans);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  /* UniHop brand colors */
+  --color-uh-orange: #F7BA58;
+  --color-uh-green: #92C279;
+  --color-uh-blue: #054554;
+  --color-uh-blue-light: #0a6b80;
+  --color-uh-blue-dark: #033540;
 }
 
 @layer utilities {
@@ -221,4 +231,39 @@ html {
 html[data-theme='dark'],
 html[data-theme='light'] {
   opacity: initial;
+}
+
+/* ── Hero entrance animation ──────────────────────────────────────────────── */
+@keyframes uh-fade-up {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.uh-fade-up   { animation: uh-fade-up 0.6s ease both; }
+.uh-fade-up-1 { animation: uh-fade-up 0.6s 0.15s ease both; }
+.uh-fade-up-2 { animation: uh-fade-up 0.6s 0.30s ease both; }
+.uh-fade-up-3 { animation: uh-fade-up 0.6s 0.45s ease both; }
+
+/* ── Nav dropdown panel animation ─────────────────────────────────────────── */
+@keyframes uh-dropdown-in {
+  from { opacity: 0; transform: translateY(-6px) translateX(-50%); }
+  to   { opacity: 1; transform: translateY(0)   translateX(-50%); }
+}
+
+.uh-dropdown {
+  animation: uh-dropdown-in 150ms ease both;
+  transform-origin: top center;
+}
+
+/* ── Scroll-reveal (AnimateOnScroll) — respect reduced-motion ─────────────── */
+@media (prefers-reduced-motion: reduce) {
+  .uh-fade-up,
+  .uh-fade-up-1,
+  .uh-fade-up-2,
+  .uh-fade-up-3,
+  .uh-dropdown {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }

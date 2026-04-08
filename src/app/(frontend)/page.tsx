@@ -7,7 +7,8 @@ import {
   ShieldCheck,
   Users,
   Truck,
-  Tag,
+  Eye,
+  MapPin,
   Utensils,
   Flower2,
   ShoppingBag,
@@ -16,6 +17,7 @@ import {
   Pill,
   ChefHat,
   DollarSign,
+  Cookie,
 } from 'lucide-react'
 
 import { CtaButton } from '@/components/marketing/CtaButton'
@@ -84,7 +86,7 @@ const differentiators: { title: string; description: string; icon: LucideIcon }[
   {
     title: 'One Point of Contact',
     description:
-      'You submit the order. We handle everything from dispatch to delivery confirmation. No dealing with courier support when something goes wrong.',
+      'You submit the order. We handle everything from dispatch to delivery confirmation — no dealing with courier support when something goes wrong.',
     icon: Users,
   },
   {
@@ -96,25 +98,32 @@ const differentiators: { title: string; description: string; icon: LucideIcon }[
   {
     title: 'Flexible Vehicles',
     description:
-      'Sedans to box trucks. Standard delivery, Special Handling, or recurring Routed routes — choose what fits your operation.',
+      'Sedans to box trucks. Standard delivery, Special Handling, or recurring Routed routes — pick what fits your operation.',
     icon: Truck,
   },
   {
     title: 'Full Delivery Visibility',
     description:
       'Real-time GPS tracking, SMS status updates, and photo confirmation on every delivery. You always know where things stand.',
-    icon: Tag,
+    icon: Eye,
+  },
+  {
+    title: 'Nationwide Coverage',
+    description:
+      'Available everywhere in the US — major metros, suburbs, and rural areas. Orders accepted 24/7 with automated fulfillment around the clock.',
+    icon: MapPin,
   },
 ]
 
 const industries: { name: string; slug: string; description: string; icon: LucideIcon }[] = [
-  { name: 'Restaurants & Catering', slug: 'restaurant-delivery', description: 'Food arrives hot, fresh, and on time. No delivery mishaps. No lost sales.', icon: Utensils },
-  { name: 'Florists & Gifts', slug: 'florist-delivery', description: 'Delicate deliveries handled with care. Same-day service. Happy customers.', icon: Flower2 },
+  { name: 'Restaurants', slug: 'restaurant-delivery', description: 'Food arrives hot, fresh, and on time. No delivery mishaps. No lost sales.', icon: Utensils },
+  { name: 'Catering & Events', slug: 'catering-delivery', description: 'Event-ready delivery. Timing is everything — we get it there on schedule.', icon: ChefHat },
+  { name: 'Florists & Gifts', slug: 'florist-delivery', description: 'Delicate items handled with care. Same-day service. Happy recipients.', icon: Flower2 },
   { name: 'Retail & E-Commerce', slug: 'retail-delivery', description: 'Reliable same-day delivery. Your brand on every drop-off.', icon: ShoppingBag },
-  { name: 'Grocery & Food Service', slug: 'grocery-delivery', description: 'Temperature-controlled transport. Fresh goods guaranteed.', icon: ShoppingCart },
-  { name: 'Furniture & Large Items', slug: 'furniture-delivery', description: 'Heavy goods delivered safely. White-glove service available.', icon: Sofa },
-  { name: 'Pharmacies & Health', slug: 'pharmacy-delivery', description: 'Secure, discreet delivery. Compliance-ready.', icon: Pill },
-  { name: 'Catering', slug: 'catering-delivery', description: 'Event-ready delivery. Timing is everything. We deliver on schedule.', icon: ChefHat },
+  { name: 'Bakery & Meal Prep', slug: 'bakery-delivery', description: 'Recurring routes and on-time delivery for time-sensitive goods.', icon: Cookie },
+  { name: 'Grocery & Food Service', slug: 'grocery-delivery', description: 'Fresh goods delivered on schedule. No spoilage, no complaints.', icon: ShoppingCart },
+  { name: 'Furniture & Large Items', slug: 'furniture-delivery', description: 'Heavy goods delivered safely. Special handling available.', icon: Sofa },
+  { name: 'Pharmacies & Health', slug: 'pharmacy-delivery', description: 'Secure, discreet delivery. Fast turnaround when it matters most.', icon: Pill },
 ]
 
 const testimonials = [
@@ -254,7 +263,7 @@ export default function HomePage() {
             <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Built for Every Local Business</h2>
             <p className="text-gray-600">Whether you're a restaurant, florist, or furniture store—UniHop scales to your industry.</p>
           </AnimateOnScroll>
-          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+          <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
             {industries.map((ind) => (
               <Link
                 key={ind.slug}

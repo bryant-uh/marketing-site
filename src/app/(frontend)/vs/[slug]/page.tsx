@@ -1,0 +1,147 @@
+import type { Metadata } from 'next'
+import { notFound } from 'next/navigation'
+import React from 'react'
+import { getPayload } from 'payload'
+import config from '@payload-config'
+
+import { FaqAccordion } from '@/components/marketing/FaqAccordion'
+import { CtaButton } from '@/components/marketing/CtaButton'
+import { getServerSideURL } from '@/utilities/getURL'
+
+type Args = {
+  params: Promise<{ slug: string }>
+}
+
+async function getComparisonPage(slug: string) {
+  const payload = await getPayload({ config })
+  const result = await payload.find({
+    collection: 'comparison-pages',
+    where: { slug: { equals: slug }, published: { equals: true } },
+    limit: 1,
+  })
+  return result.docs[0] ?? null
+}
+
+async function getSiteSettings() {
+  const payload = await getPayload({ config })
+  return payload.findGlobal({ slug: 'site-settings' })
+}
+
+export async function generateMetadata({ params }: Args): Promise<Metadata> {
+  const { slug } = await params
+  const page = await getComparisonPage(slug)
+  if (!page) return {}
+
+  const title = page.seo?.metaTitle ?? `UniHop vs ${page.competitorName} | Which Is Right for Your Business?`
+  const description = page.seo?.metaDescription ?? `Compare UniHop and ${page.competitorName} for local business delivery. See real differences in drivers, pricing, and reliability.`
+
+  return {
+    title,
+    description,
+    alternates: { canonical: `${getServerSideURL()}/business/vs/${slug}` },
+    openGraph: { title, description },
+  }
+}
+
+export default async function ComparisonPage({ params }: Args) {
+  const { slug } = await params
+  const [page, settings] = await Promise.all([getComparisonPage(slug), getSiteSettings()])
+  if (!page) notFound()
+
+  const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
+  const ctaLink = settings?.defaultCtaLink ?? '/business/contact'
+
+  return (
+    <>
+      {/* Hero */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-dark)] text-white py-20 px-4">
+        <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/10 blur-3xl" />
+        <div className="relative mx-auto max-w-4xl text-center">
+          <h1 className="text-4xl font-bold md:text-5xl mb-4">
+            {page.hero?.headline ??
+              `UniHop vs ${page.competitorName}: Which Is Right for Your Business?`}
+          </h1>
+          {page.hero?.subheadline && (
+            <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
+              {page.hero.subheadline}
+            </p>
+          )}
+          <CtaButton text={ctaText} href={ctaLink} />
+        </div>
+      </section>
+
+      {/* Comparison Table */}
+      {page.comparisonFeatures && page.comparisonFeatures.length > 0 && (
+        <section className="py-16 px-4">
+          <div className="mx-auto max-w-4xl overflow-x-auto">
+            <table className="w-full border-collapse text-sm">
+              <thead>
+                <tr className="bg-gray-50">
+                  <th className="px-4 py-3 text-left font-semibold text-gray-500 w-1/3">Feature</th>
+                  <th className="px-4 py-3 text-left font-semibold text-[var(--color-uh-blue)] w-1/3">
+                    UniHop
+                  </th>
+                  <th className="px-4 py-3 text-left font-semibold text-gray-500 w-1/3">
+                    {page.competitorName}
+                  </th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-100">
+                {page.comparisonFeatures.map((row: any, i: number) => (
+                  <tr key={i} className="hover:bg-gray-50">
+                    <td className="px-4 py-3 text-gray-700 font-medium">{row.feature}</td>
+                    <td className="px-4 py-3 text-[var(--color-uh-blue)]">{row.unihopValue}</td>
+                    <td className="px-4 py-3 text-gray-500">{row.competitorValue}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* Body Content */}
+      {page.bodyContent && (
+        <section className="py-8 px-4">
+          <div
+            className="mx-auto max-w-3xl prose prose-lg"
+            dangerouslySetInnerHTML={{ __html: page.bodyContent as string }}
+          />
+        </section>
+      )}
+
+      {/* FAQ */}
+      {page.faqs && page.faqs.length > 0 && (
+        <section className="py-16 px-4 bg-gray-50">
+          <div className="mx-auto max-w-3xl">
+            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
+              Frequently Asked Questions
+            </h2>
+            <FaqAccordion faqs={page.faqs} pageUrl={`/vs/${slug}`} />
+          </div>
+        </section>
+      )}
+
+      {/* Bottom CTA */}
+      <section className="bg-[var(--color-uh-orange)] py-16 px-4">
+        <div className="mx-auto max-w-2xl text-center">
+          <h2 className="text-2xl font-bold text-[var(--color-uh-blue-dark)] mb-4">
+            Ready to see UniHop in action?
+          </h2>
+          <CtaButton text={ctaText} href={ctaLink} variant="secondary" />
+        </div>
+      </section>
+    </>
+  )
+}
+
+export async function generateStaticParams() {
+  const payload = await getPayload({ config })
+  const result = await payload.find({
+    collection: 'comparison-pages',
+    where: { published: { equals: true } },
+    limit: 100,
+    select: { slug: true },
+  })
+  return result.docs.map((doc) => ({ slug: doc.slug }))
+}

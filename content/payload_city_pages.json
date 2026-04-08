@@ -1,0 +1,1922 @@
+[
+  {
+    "cityName": "Baton Rouge",
+    "stateName": "Louisiana",
+    "slug": "baton-rouge-louisiana",
+    "hero": {
+      "headline": "Delivery Your Customers Can Count On in Baton Rouge",
+      "subheadline": "Stop losing orders to unreliable drivers. UniHop connects your business with dedicated delivery professionals across the LSU corridor and beyond.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Baton Rouge's food and retail scene thrives along Government Street and in the vibrant Mid City district, where LSU's economy fuels constant demand for fast, reliable delivery. From the growing number of restaurants around Beauregard Town to e-commerce shops serving the university market, businesses struggle with inconsistent delivery partners and missed customer windows.</p><p>UniHop's dedicated drivers understand the unique rhythm of Baton Rouge\u2014the lunch rush downtown, the student deliveries near campus, the weekend catering orders. We eliminate the hassle of platform markups and no-show drivers so you can focus on growing your business.</p><p>Whether you're catering to LSU events, delivering fresh flowers across neighborhoods, or moving furniture for growing families, UniHop provides the local delivery muscle Baton Rouge businesses deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep hot food hot and cold food cold with our temperature-controlled delivery for restaurants, bars, and catering businesses.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "From boutique shops to online sellers, we handle same-day delivery for retail orders across Baton Rouge.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Surprise deliveries on time, every time. Our drivers handle flowers, gifts, and special occasion items with care.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move sofas, tables, appliances, and other bulky items safely with our vehicle options and professional handling.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Baton Rouge Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Dedicated Drivers You Know",
+          "description": "No rotating strangers. Your driver learns your business, your customers' needs, and the best routes across Baton Rouge."
+        },
+        {
+          "title": "No Surge Pricing Surprises",
+          "description": "Predictable costs mean you can promise delivery windows to customers without worrying about platform fees spiking on busy days."
+        },
+        {
+          "title": "Real Human Dispatch",
+          "description": "Our local team knows Baton Rouge streets, traffic patterns, and neighborhoods. We route smarter and adapt faster than algorithms."
+        },
+        {
+          "title": "Flexible, Scalable Vehicles",
+          "description": "From compact cars for restaurant orders to box trucks for furniture moves, we match the vehicle to your load."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "How fast can you deliver in Baton Rouge?",
+        "answer": "Most deliveries within Baton Rouge proper complete in 30-60 minutes. Same-day delivery is available for orders placed by 2 PM for most areas."
+      },
+      {
+        "question": "What areas of Baton Rouge do you service?",
+        "answer": "We cover Baton Rouge and surrounding areas including LSU campus, downtown, Mid City, Beauregard Town, and major commercial zones. Contact us to confirm your exact location."
+      },
+      {
+        "question": "How much does delivery cost?",
+        "answer": "Pricing depends on distance, vehicle type, and delivery volume. We offer flat-rate monthly plans with no surge fees, saving most businesses 20-30% versus platform-based delivery."
+      },
+      {
+        "question": "Can you handle restaurant delivery with temperature control?",
+        "answer": "Yes. Our drivers use insulated bags and our own vehicles ensure food quality from kitchen to customer door."
+      },
+      {
+        "question": "Do you have experience with LSU event catering orders?",
+        "answer": "Absolutely. We've handled everything from dormitory food deliveries to large catering events on and around campus. Our drivers know the LSU layout and timing needs."
+      },
+      {
+        "question": "What if I need recurring daily deliveries?",
+        "answer": "We specialize in recurring routes. Many Baton Rouge restaurants, florists, and retailers contract with us for predictable daily pickups and deliveries."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop cut our delivery costs in half while actually improving our customer satisfaction. No more explaining late orders or surcharges.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Same-Day Delivery in Baton Rouge | UniHop",
+      "metaDescription": "Reliable local delivery for Baton Rouge restaurants, retail, and catering. No surge pricing, dedicated drivers, flexible pricing."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "floral-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "San Francisco",
+    "stateName": "California",
+    "slug": "san-francisco-california",
+    "hero": {
+      "headline": "Navigate the Hills With Delivery Built for San Francisco",
+      "subheadline": "The city's steep terrain, fog, and packed streets challenge ordinary delivery. UniHop drivers know SF's neighborhoods inside out.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>San Francisco's Mission District, Marina, and Financial District pulse with restaurants, tech offices, and startups demanding speed and reliability. The city's famous hills, traffic congestion, and weather make standard delivery unreliable\u2014your customers in Pacific Heights can't wait, and your Bernal Heights orders can't be left to algorithms.</p><p>UniHop drivers navigate SF's street grid, parking challenges, and diverse neighborhoods (from SOMA to the Castro) with familiarity. We eliminate the unpredictability of platform-based delivery and the high fees that eat into margins on $12 lattes and $30 retail orders.</p><p>Whether you're a Mission burrito shop, a Marina flower delivery service, or a SoMa tech office with furniture to move, UniHop handles the city's toughest delivery challenges affordably and reliably.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep meals at the right temperature across San Francisco's diverse neighborhoods and steep terrain.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "From boutiques to online fulfillment, we deliver same-day to San Francisco's most demanding customers.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Time-sensitive flower and gift deliveries to any San Francisco neighborhood, even on steep streets.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through San Francisco's tight spaces and up steep hills with experienced drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why San Francisco Businesses Trust UniHop",
+      "points": [
+        {
+          "title": "Drivers Who Know Every Neighborhood",
+          "description": "SF's neighborhoods aren't just names\u2014they're different worlds. Our drivers know the parking, foot traffic, and fastest routes in each."
+        },
+        {
+          "title": "No Commission-Based Platform Fees",
+          "description": "Restaurant owners lose 20-30% to third-party apps. We charge flat rates, protecting your margins on every order."
+        },
+        {
+          "title": "Vehicle Options for Any Load",
+          "description": "From compact cars for takeout to larger vehicles for office furniture, we match transport to need."
+        },
+        {
+          "title": "Real Dispatch Intelligence",
+          "description": "Our team understands SF traffic patterns, weather impacts, and neighborhood logistics. We adjust in real-time, not with delayed algorithms."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can you deliver to all San Francisco neighborhoods?",
+        "answer": "We cover the Mission, Marina, Financial District, SoMa, Castro, Noe Valley, and other major neighborhoods. Some outlying residential areas may require discussion."
+      },
+      {
+        "question": "How do you handle San Francisco's traffic and parking?",
+        "answer": "Our drivers are SF natives or long-term residents. They know side streets, parking realities, and timing. We build realistic windows into delivery promises."
+      },
+      {
+        "question": "What's the typical delivery time in the city?",
+        "answer": "Within most neighborhoods, 45 minutes to 90 minutes depending on load and starting point. Peak hours may extend that window slightly."
+      },
+      {
+        "question": "Do you deliver during fog or rain?",
+        "answer": "Absolutely. San Francisco weather is normal to us. Our drivers and vehicles are equipped to handle any condition."
+      },
+      {
+        "question": "Can you handle office furniture and large items on steep streets?",
+        "answer": "Yes. We have experience navigating San Francisco's terrain with larger vehicles. Many tech offices and retailers use us for furniture moves."
+      },
+      {
+        "question": "How much cheaper is UniHop than restaurant delivery apps?",
+        "answer": "Most restaurants save 20-30% monthly by switching from apps to our service. Cost depends on volume, but we offer flat-rate contracts with no surge pricing."
+      }
+    ],
+    "testimonial": {
+      "quote": "Finally, a delivery partner that understands San Francisco. Our customers get their orders faster, and our margins are way better.",
+      "author": "Retail Store Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "San Francisco Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery for SF restaurants, retail, furniture. No surge fees, drivers who know the city, reliable service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "furniture-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Chicago",
+    "stateName": "Illinois",
+    "slug": "chicago-illinois",
+    "hero": {
+      "headline": "Delivery Built for Chicago's Endless Lunch Rush",
+      "subheadline": "From the Loop to Lincoln Park, Chicago's winters and downtown crowds demand delivery partners who handle chaos calmly.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Chicago's Loop lunch rush packs downtown with office workers craving pizza, sushi, and salads. Meanwhile, neighborhoods like Wicker Park, Pilsen, Hyde Park, and Lincoln Park each have thriving restaurant and retail scenes with customers who expect speed. Winter adds complexity\u2014snow, cold, and treacherous sidewalks\u2014but Chicago businesses can't pause delivery.</p><p>UniHop drivers thrive in Chicago's chaos. We understand the Loop's one-way streets, the neighborhoods' personality differences, and the pace required to keep customers fed and businesses profitable. Platform-based delivery means high fees and no-shows during peak season. UniHop means reliability when your business matters most.</p><p>Whether you're downtown catering to corporate offices, running a South Side flower shop, or moving furniture in a Wicker Park loft conversion, UniHop's Chicago team knows how to deliver.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Handle the Loop's lunch rush and neighborhood dinner demand with drivers who know Chicago's restaurant culture.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery from independent shops across Chicago's diverse neighborhoods to customers who expect speed.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Chicago's neighborhoods on time, even during brutal winters.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture through Chicago apartments and condos with experience navigating tight buildings and loading docks.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Chicago Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Neighborhood Specialists, Not Algorithm Strangers",
+          "description": "Our drivers know the Loop's one-way streets, Pilsen's shortcuts, and Lincoln Park's parking. Consistency beats randomness."
+        },
+        {
+          "title": "No Surge Pricing in Peak Hours",
+          "description": "Lunch rush doesn't trigger price hikes. Your cost stays the same whether it's 11:45 AM or 1:15 PM."
+        },
+        {
+          "title": "Winter-Ready Delivery",
+          "description": "Chicago's weather stops unreliable drivers. UniHop's team keeps delivering safely and on schedule all year round."
+        },
+        {
+          "title": "Flexible Contracts, Real Economics",
+          "description": "Scale with us as you grow. Monthly minimums, flat rates, no per-delivery surcharges eating margins."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver throughout Chicago, including the Loop?",
+        "answer": "Yes. We cover downtown, all major neighborhoods (Wicker Park, Pilsen, Lincoln Park, Hyde Park, etc.), and suburban areas. Some far-north or far-south locations may require confirmation."
+      },
+      {
+        "question": "How do you handle Chicago winters?",
+        "answer": "Winter is our normal. Our drivers and vehicles are prepared for snow, ice, and cold. We maintain delivery schedules year-round."
+      },
+      {
+        "question": "What's the average delivery time in Chicago?",
+        "answer": "Within Chicago proper, expect 45 minutes to 2 hours depending on neighborhood and traffic. Loop deliveries during lunch rush take longer by nature."
+      },
+      {
+        "question": "Can you handle large catering orders for corporate offices downtown?",
+        "answer": "Absolutely. We specialize in bulk food delivery to office buildings in the Loop and throughout downtown Chicago."
+      },
+      {
+        "question": "Do you work with furniture stores and movers?",
+        "answer": "Yes. Many furniture retailers and moving companies partner with us for customer delivery and large-item moves across Chicago."
+      },
+      {
+        "question": "How much can I save switching from DoorDash or Uber Eats?",
+        "answer": "Most Chicago restaurants save 25-35% annually by switching from apps. We offer competitive monthly rates with zero surge pricing."
+      }
+    ],
+    "testimonial": {
+      "quote": "We switched from third-party apps and immediately freed up 30% more margin per order. The drivers actually care, too.",
+      "author": "Restaurant Operations Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Chicago Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery for Chicago restaurants, retail, catering. Neighborhood specialists, no surge pricing, winter-ready."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Miami",
+    "stateName": "Florida",
+    "slug": "miami-florida",
+    "hero": {
+      "headline": "Delivery That Thrives in Miami's Heat and Tourism",
+      "subheadline": "Brickell's office workers, Wynwood's creative class, and seasonal tourism surge demand delivery partners who don't break during peak season.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Miami's Brickell financial district, Wynwood arts scene, and Coral Gables upscale retail create constant delivery demand\u2014made harder by heat, humidity, and seasonal tourism waves. Latin American food culture means restaurants competing hard on delivery speed and quality. E-commerce businesses can't survive without reliable same-day options. Platform-based delivery fails when it matters: tourists expect speed, office workers expect reliability, and restaurants lose customers when orders arrive cold.</p><p>UniHop drivers understand Miami's neighborhoods\u2014from the bay-side Brickell towers to the colorful Wynwood streets to the established Coral Gables. We handle Miami's heat without melting, adapt to seasonal surges without raising prices, and keep your customers happy year-round.</p><p>Whether you're a Wynwood flower shop, a Brickell restaurant serving lunch to investment banks, or a Coral Gables retailer shipping gifts, UniHop is built for Miami's pace and weather.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Deliver fresh food across Miami neighborhoods without letting heat compromise quality. Our vehicles handle the humidity.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Miami's wealthiest and most demanding neighborhoods.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Keep cut flowers fresh in Miami's heat. Same-day delivery to any neighborhood, tourist area, or office.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Miami condos, offices, and homes with professional handling.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Miami Businesses Partner With UniHop",
+      "points": [
+        {
+          "title": "Heat-Proof Delivery",
+          "description": "Our drivers and vehicles are equipped for Miami humidity. Food stays hot or cold. No sweat-damaged flowers or melted groceries."
+        },
+        {
+          "title": "Bilingual Driver Base",
+          "description": "Miami's Hispanic business community deserves drivers who speak and understand the culture. Most UniHop Miami drivers are bilingual."
+        },
+        {
+          "title": "Predictable Pricing Year-Round",
+          "description": "No surge pricing when tourism peaks. Your costs stay flat whether it's February's high season or September's slow season."
+        },
+        {
+          "title": "Neighborhood Navigation Experts",
+          "description": "Brickell to Wynwood to Coral Gables\u2014we know each area's personality, traffic patterns, and customer expectations."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Can you deliver in Miami's heat without damaging food or flowers?",
+        "answer": "Yes. Our vehicles have temperature control, and our drivers understand heat management. Food arrives hot or cold as intended."
+      },
+      {
+        "question": "How quickly can you deliver across Miami?",
+        "answer": "Most Miami deliveries complete in 45 minutes to 90 minutes depending on distance and traffic. Peak rush hours may extend windows slightly."
+      },
+      {
+        "question": "Do you service Wynwood, Brickell, and Coral Gables?",
+        "answer": "All of it. We also cover Midtown, Design District, and most of Miami-Dade. Ask about service in specific neighborhoods."
+      },
+      {
+        "question": "How do you handle seasonal tourism surges?",
+        "answer": "Our capacity scales for peak season. Winter months don't trigger price hikes\u2014we maintain flat rates regardless of demand."
+      },
+      {
+        "question": "Do you have drivers who speak Spanish?",
+        "answer": "Most of our Miami driver base is bilingual (English/Spanish). Important for our community and for customer service."
+      },
+      {
+        "question": "What's the cost advantage over Uber Eats or DoorDash in Miami?",
+        "answer": "Miami restaurants typically save 25-30% switching to our service. We eliminate high platform commissions and surge pricing."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop's drivers understand Miami. Food quality stays intact, delivery is fast, and we finally have margins that make sense.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Miami Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery in Miami, Wynwood, Brickell. Heat-proof vehicles, bilingual drivers, no surge pricing."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "catering-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Las Vegas",
+    "stateName": "Nevada",
+    "slug": "las-vegas-nevada",
+    "hero": {
+      "headline": "The Delivery Partner Las Vegas Hospitality Businesses Deserve",
+      "subheadline": "24/7 city demands 24/7 reliability. UniHop delivers around the clock for the Strip, downtown, and beyond.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Las Vegas never sleeps, and neither do its businesses. Hotels, restaurants, and retailers on the Strip and downtown demand 24/7 delivery that goes where platforms won't go and operates at hours when traditional drivers disappear. The city's sprawling geography\u2014from the Strip corridor to Henderson residential areas to downtown's vintage vibe\u2014requires local knowledge and vehicles ready for anything.</p><p>UniHop's Las Vegas team understands hospitality logistics. We handle 3 AM room service deliveries, convention supply runs, and retail same-day orders during conventions when demand spikes unpredictably. No surge pricing means your costs stay predictable even when tourist season brings chaos.</p><p>Whether you're running a restaurant on the Strip, operating a boutique downtown, or managing a hotel's concierge delivery needs, UniHop delivers around the clock without the headaches of platform-based services.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep food hot from kitchens to hotel rooms, conventions, or restaurants across Las Vegas.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders from Strip boutiques to residential Las Vegas neighborhoods.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts 24/7 for anniversaries, proposals, and special moments across Las Vegas.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Las Vegas homes and hospitality venues with professional drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Las Vegas Businesses Trust UniHop",
+      "points": [
+        {
+          "title": "24/7 Delivery, 24/7 Support",
+          "description": "Your business doesn't close. Neither do we. We deliver overnight, around conventions, and during peak tourism."
+        },
+        {
+          "title": "Strip-Savvy Drivers",
+          "description": "Our drivers know hotel loading docks, convention centers, restricted zones, and where to park in the chaos."
+        },
+        {
+          "title": "Predictable Pricing During Convention Season",
+          "description": "When tourism surges, your costs don't. Flat-rate contracts keep you profitable even during CES, boxing, or major events."
+        },
+        {
+          "title": "Vehicle Options for Hospitality Demands",
+          "description": "Room service orders, bulk convention supplies, furniture moves\u2014we have the vehicle and experience for it."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver 24/7 in Las Vegas?",
+        "answer": "Yes. We offer around-the-clock delivery for hotels, restaurants, and retail. Late-night or early-morning orders are our specialty."
+      },
+      {
+        "question": "Can you deliver to hotel rooms and convention centers?",
+        "answer": "Absolutely. Many of our Las Vegas customers are hotels and convention operators. Our drivers understand hospitality logistics."
+      },
+      {
+        "question": "What areas of Las Vegas do you service?",
+        "answer": "The Strip, downtown, Summerlin, Henderson, and most of greater Las Vegas. Contact us to confirm exact service areas."
+      },
+      {
+        "question": "How do you handle convention season surges?",
+        "answer": "We scale capacity for CES, boxing, and other events. Your pricing stays the same\u2014no surge charges when demand peaks."
+      },
+      {
+        "question": "Can you deliver restaurant food during peak hours?",
+        "answer": "Yes. High-volume restaurant delivery is our core service. We handle lunch rushes, dinner service, and late-night orders."
+      },
+      {
+        "question": "What's faster and cheaper\u2014using you or UberEats?",
+        "answer": "We're typically faster (because our drivers specialize in your area) and much cheaper. Most restaurants save 25-30% with us."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop solved our biggest problem: reliable delivery at 2 AM when other services won't even answer the phone.",
+      "author": "Hotel Operations Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Las Vegas 24/7 Delivery | UniHop",
+      "metaDescription": "Round-the-clock delivery for Las Vegas restaurants, hotels, retail. Strip specialists, no surge pricing, always available."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Tampa",
+    "stateName": "Florida",
+    "slug": "tampa-florida",
+    "hero": {
+      "headline": "Reliable Delivery for Tampa's Growing Hospitality and Retail Scene",
+      "subheadline": "From Ybor City's hip restaurants to downtown's offices, Tampa businesses need delivery partners who actually show up.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Tampa's transformation\u2014from quiet city to vibrant hub\u2014brings constant pressure on businesses to deliver faster and cheaper. Ybor City's restaurants, Hyde Park's boutiques, and downtown's corporate offices all compete for delivery speed and reliability. Florida heat complicates everything, and seasonal tourism from cruise-goers and beach visitors creates unpredictable demand spikes.</p><p>UniHop handles Tampa's growth pains. Our drivers navigate Ybor's narrow streets, know downtown loading docks, and understand the neighborhoods from South Tampa residential to bustling waterfront. We keep your costs predictable even as demand fluctuates seasonally.</p><p>Whether you're a Ybor City restaurant catering to Friday night crowds, a downtown coffee roaster needing reliable morning delivery, or a retail shop moving inventory, UniHop keeps Tampa businesses competitive without draining margins.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Tampa's restaurant scene moving with reliable delivery from Ybor to downtown to suburbs.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail businesses across Tampa's neighborhoods and shopping districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Tampa without letting heat compromise quality.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Tampa homes and businesses with experienced drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Tampa Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Ybor City to Downtown Specialists",
+          "description": "We know every Tampa neighborhood\u2014its parking quirks, traffic patterns, and customer expectations."
+        },
+        {
+          "title": "Florida Heat Management",
+          "description": "Temperature-controlled vehicles and drivers trained in heat logistics keep your deliveries fresh and reliable."
+        },
+        {
+          "title": "Flat Rates, No Seasonal Surprises",
+          "description": "Whether it's quiet June or busy tourist season, your per-delivery cost stays the same."
+        },
+        {
+          "title": "Predictable Logistics for Growing Businesses",
+          "description": "As you expand, our service scales. Monthly contracts beat per-delivery variable costs."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver throughout Tampa including Ybor City?",
+        "answer": "Yes. We service Ybor, downtown, Hyde Park, South Tampa, and most of greater Tampa Bay area."
+      },
+      {
+        "question": "How quickly do you deliver in Tampa?",
+        "answer": "Most Tampa deliveries complete in 45 minutes to 90 minutes depending on distance. Heavy traffic periods may extend windows."
+      },
+      {
+        "question": "Can you handle restaurant delivery during lunch and dinner rushes?",
+        "answer": "Absolutely. High-volume restaurant delivery is core to our service. We specialize in peak-hour reliability."
+      },
+      {
+        "question": "How do you handle Tampa's summer heat and humidity?",
+        "answer": "Our vehicles have climate control, and drivers understand food and flower preservation in Florida heat."
+      },
+      {
+        "question": "Do you work with furniture stores and home delivery?",
+        "answer": "Yes. We handle furniture delivery and other large items across Tampa for retailers and moving companies."
+      },
+      {
+        "question": "How much can restaurants save switching from DoorDash?",
+        "answer": "Most Tampa restaurants save 20-25% monthly by switching to our flat-rate service with no surge pricing."
+      }
+    ],
+    "testimonial": {
+      "quote": "Service matters. UniHop drivers actually care about getting orders right, and our costs are finally manageable.",
+      "author": "Ybor City Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Tampa Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery for Tampa restaurants, retail, Ybor City. Flat rates, heat-proof vehicles, reliable service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "catering-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Houston",
+    "stateName": "Texas",
+    "slug": "houston-texas",
+    "hero": {
+      "headline": "Houston-Sized Delivery For Texas Businesses",
+      "subheadline": "From Montrose restaurants to Energy Corridor offices, Houston businesses need delivery partners who get the size and pace.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Houston's sprawl challenges every delivery service. The Montrose dining scene, Midtown nightlife, Energy Corridor offices, and Med Center hospitals all demand fast, reliable service across a city where nothing is close together. Traffic congestion and heat add pressure. Restaurant owners, retail shops, and corporate operations struggle with unreliable platform-based delivery that doesn't understand Houston's unique geography.</p><p>UniHop thrives in Houston's sprawl. Our drivers know the neighborhoods\u2014Montrose's eclectic vibe, Midtown's energy, the Energy Corridor's corporate needs, and beyond. We eliminate high platform fees and no-shows with dedicated routes and vehicles built for distance. Your Houston business can finally compete on delivery without watching margins disappear.</p><p>Whether you're a Montrose restaurant, a Med Center medical supply distributor, or a Midtown retail shop, UniHop understands Houston's scale and pace.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Handle Houston's sprawling restaurant scene with reliable delivery across neighborhoods and long distances.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Houston's diverse neighborhoods and sprawling metro area.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Houston's neighborhoods without compromise, even in summer heat.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across Houston's sprawling geography with professional drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Houston Businesses Partner With UniHop",
+      "points": [
+        {
+          "title": "Built for Houston's Sprawl",
+          "description": "Montrose to Energy Corridor to Med Center\u2014our drivers navigate Houston's size and distances efficiently."
+        },
+        {
+          "title": "No Surge Pricing in Heat or Traffic",
+          "description": "Flat rates mean summer heat and rush-hour congestion don't trigger price hikes that kill your margins."
+        },
+        {
+          "title": "Dedicated Routes Save Time",
+          "description": "Instead of algorithms, real drivers learn your patterns and optimize routes. You get faster delivery and consistency."
+        },
+        {
+          "title": "Medical, Corporate, and Retail Expertise",
+          "description": "We serve Houston's Med Center hospitals, Energy Corridor offices, and neighborhood retailers with equal professionalism."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Houston and surrounding areas?",
+        "answer": "Yes. We cover Montrose, Midtown, Energy Corridor, Med Center, Heights, and most of greater Houston. Outlying areas require discussion."
+      },
+      {
+        "question": "How long does delivery take in Houston?",
+        "answer": "Within Houston, expect 60-90 minutes depending on distance and traffic. Further routes scale accordingly."
+      },
+      {
+        "question": "Can you handle large catering orders for corporate offices?",
+        "answer": "Absolutely. We specialize in bulk delivery to Energy Corridor offices, medical facilities, and convention venues."
+      },
+      {
+        "question": "How do you manage Houston summer heat?",
+        "answer": "Our vehicles have climate control and drivers are trained in heat management. Food and flowers arrive in perfect condition."
+      },
+      {
+        "question": "Do you work with restaurants or only corporate clients?",
+        "answer": "Both. We serve everything from small neighborhood restaurants to large catering operations and corporate clients."
+      },
+      {
+        "question": "What's cheaper\u2014UniHop or third-party delivery apps?",
+        "answer": "Most Houston restaurants save 25-30% by switching to us. We eliminate high app commissions and surge pricing."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop made sense for our restaurant. We save 25% monthly and our delivery is actually faster and more reliable.",
+      "author": "Restaurant Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Houston Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery across Houston\u2014Montrose, Energy Corridor, Med Center. No surge pricing, flat rates, professional service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Atlanta",
+    "stateName": "Georgia",
+    "slug": "atlanta-georgia",
+    "hero": {
+      "headline": "Delivery That Keeps Atlanta's Booming Business Scene Moving",
+      "subheadline": "Midtown's offices, Virginia Highland's restaurants, and Downtown's hospitality demand partners who get it.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Atlanta's booming economy pulls businesses toward delivery partners who handle rapid growth without collapsing under pressure. Midtown's corporate offices, Virginia Highland's upscale restaurants, Downtown's hotels and convention centers, and neighborhoods like East Atlanta all compete for customer attention with speed and reliability. Transportation Hub status means constant tourism and business travel\u2014channels that default to unreliable platform delivery.</p><p>UniHop understands Atlanta's momentum. Our drivers navigate Midtown's corporate scene, know Virginia Highland's restaurant expectations, and handle Downtown convention logistics. We eliminate the overhead of platform-based services so you keep more revenue. Your business can scale with Atlanta's growth instead of getting dragged down by delivery chaos.</p><p>Whether you're an Atlanta restaurant expanding, a Midtown office supply distributor, or a Virginia Highland retail shop, UniHop supports the growth Atlanta businesses deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Atlanta's expanding restaurant scene moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Atlanta's booming neighborhoods and business districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Atlanta neighborhoods with reliability and care.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Atlanta homes and offices with experienced professional drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Atlanta Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Neighborhood Experts Across the City",
+          "description": "Midtown to Virginia Highland to East Atlanta\u2014we know each area's character and delivery demands."
+        },
+        {
+          "title": "Corporate and Hospitality Specialists",
+          "description": "We serve Midtown offices, Downtown hotels, and Convention Center operators with equal expertise and reliability."
+        },
+        {
+          "title": "Predictable Pricing for Scaling Businesses",
+          "description": "As your business grows, our flat-rate service keeps costs manageable. No surge pricing squeezes your expansion."
+        },
+        {
+          "title": "Atlanta-Native Driver Base",
+          "description": "Our drivers live here. They get Atlanta culture, traffic, neighborhoods, and what customers expect."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Atlanta?",
+        "answer": "Yes. We cover Midtown, Virginia Highland, East Atlanta, Downtown, Buckhead, and most of greater Atlanta. Ask about specific areas."
+      },
+      {
+        "question": "How quickly can you deliver in Atlanta?",
+        "answer": "Most Atlanta deliveries complete in 45-90 minutes depending on distance and traffic conditions."
+      },
+      {
+        "question": "Can you handle restaurant delivery during weeknight and weekend peaks?",
+        "answer": "Yes. We specialize in high-volume restaurant delivery. Weekend dinner service and peak hours are our specialty."
+      },
+      {
+        "question": "Do you deliver to hotels and convention centers Downtown?",
+        "answer": "Absolutely. Many of our Atlanta customers are hotels, convention operators, and corporate catering services."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash for restaurants?",
+        "answer": "Most Atlanta restaurants save 20-25% monthly by switching to our service with flat rates and no surge pricing."
+      },
+      {
+        "question": "Can you handle furniture delivery and large items?",
+        "answer": "Yes. We provide furniture delivery, appliance moves, and large-item logistics across Atlanta."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop understands Atlanta. Our delivery is faster, our margins are better, and customer satisfaction improved immediately.",
+      "author": "Operations Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Atlanta Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery across Atlanta, Midtown, Virginia Highland. Flat rates, corporate expertise, fast service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "New York",
+    "stateName": "New York",
+    "slug": "new-york-new-york",
+    "hero": {
+      "headline": "The Delivery Partner New York's Fastest Businesses Deserve",
+      "subheadline": "From Midtown offices to Brooklyn's creative scene, New York businesses demand speed and reliability that only local knowledge provides.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>New York moves at a pace that breaks ordinary delivery services. Midtown's lunch rush packs restaurants with office workers. Brooklyn's coffee shops, flower shops, and retail stores compete fiercely on delivery speed. Manhattan's offices generate constant supply and catering demands. Platforms promise speed but deliver chaos\u2014and their commissions eat 20-30% of already-thin margins.</p><p>UniHop's New York team thrives in the chaos. We navigate Manhattan's one-way streets, Brooklyn's neighborhood personalities, and Queens' emerging scenes with local expertise. Our drivers know which streets move, where to park, and how to beat the clock. You get faster delivery, happier customers, and healthier margins.</p><p>Whether you're a Midtown restaurant, a Brooklyn caf\u00e9, a Manhattan flower shop, or a Queens retail operation, UniHop delivers with the speed and expertise New York businesses expect.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Handle Midtown's lunch rush and neighborhood dinner demand with drivers who know every block.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Manhattan, Brooklyn, Queens, and beyond.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across New York neighborhoods with the speed and care New Yorkers expect.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through New York buildings and apartments with expert logistics.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why New York Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Manhattan and Brooklyn Street Expertise",
+          "description": "One-way streets, bike lanes, pedestrian zones, restricted delivery hours\u2014we know it all and route accordingly."
+        },
+        {
+          "title": "30-35% Savings vs. Third-Party Apps",
+          "description": "Restaurants lose huge margins to DoorDash. We cut costs dramatically while maintaining delivery speed."
+        },
+        {
+          "title": "Midtown Office and Catering Specialists",
+          "description": "Bulk office delivery, building restrictions, loading dock logistics\u2014we handle Manhattan's corporate demands."
+        },
+        {
+          "title": "The Pace New York Demands",
+          "description": "Your customers expect fast delivery. We deliver consistently without sacrificing reliability for speed."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver throughout Manhattan and Brooklyn?",
+        "answer": "Yes. We cover all of Manhattan, Brooklyn, Queens, and parts of the Bronx. Some outer areas may require discussion."
+      },
+      {
+        "question": "How quickly do you deliver in New York?",
+        "answer": "Within most neighborhoods, 30-60 minutes. Manhattan office delivery often faster. Brooklyn deliveries depend on distance."
+      },
+      {
+        "question": "Can you navigate Manhattan's restricted delivery zones and hours?",
+        "answer": "Absolutely. Our drivers know restrictions by zone and time of day. We work within rules and maximize efficiency."
+      },
+      {
+        "question": "Do you handle large catering orders for offices?",
+        "answer": "Yes. We specialize in bulk food delivery to office buildings, corporate events, and catering operations."
+      },
+      {
+        "question": "How much can New York restaurants save switching from DoorDash?",
+        "answer": "Most New York restaurants save 30-35% monthly. We eliminate app commissions and surge pricing."
+      },
+      {
+        "question": "Can you move furniture through New York apartments?",
+        "answer": "Yes. We have experience with New York building logistics, elevator coordination, and apartment deliveries."
+      }
+    ],
+    "testimonial": {
+      "quote": "Finally a partner that gets New York. Faster delivery, better margins, and drivers who actually know the city.",
+      "author": "Manhattan Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "New York Same-Day Delivery | UniHop",
+      "metaDescription": "Fast delivery across NYC\u2014Manhattan, Brooklyn, Queens. No surge fees, 30% savings vs. apps, neighborhood experts."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Denver",
+    "stateName": "Colorado",
+    "slug": "denver-colorado",
+    "hero": {
+      "headline": "Reliable Delivery for Denver's Mountain-Altitude Demands",
+      "subheadline": "Tech startups, restaurants, and retailers in LoDo and Cherry Creek need delivery partners who understand Denver's pace and geography.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Denver's tech boom and thriving restaurant scene bring intense competition for customer attention. LoDo's historic district houses trendy restaurants and galleries. Cherry Creek draws upscale retail shoppers. Capitol Hill neighborhoods host a younger, food-focused demographic. The city's high altitude and mountain weather complicate standard delivery logistics\u2014but for businesses focused on Colorado's quality of life, customers expect the same reliability.</p><p>UniHop understands Denver's character and pace. Our drivers navigate LoDo's brick streets, know Cherry Creek's expectations, and handle Capitol Hill's density. We eliminate the overhead of platform services, letting Denver restaurants and retailers compete on quality instead of worrying about delivery costs squeezing margins.</p><p>Whether you're a LoDo restaurant, a Cherry Creek boutique, or a Capitol Hill coffee roaster, UniHop supports the growth and reliability Denver businesses deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Denver's restaurant scene moving with reliable delivery from LoDo to Cherry Creek neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Denver's neighborhoods and shopping districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Denver neighborhoods even in mountain weather.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Denver homes and offices with experienced drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Denver Businesses Partner With UniHop",
+      "points": [
+        {
+          "title": "LoDo to Cherry Creek Specialists",
+          "description": "We know Denver's distinctive neighborhoods and what drives customer expectations in each area."
+        },
+        {
+          "title": "Tech-Forward, People-Focused Service",
+          "description": "We understand Denver's startup culture\u2014flexibility, reliability, and transparent economics matter."
+        },
+        {
+          "title": "Mountain Weather Ready",
+          "description": "Snow, elevation, and weather don't stop us. Our drivers and vehicles are prepared year-round."
+        },
+        {
+          "title": "Sustainable Pricing for Growing Businesses",
+          "description": "Flat rates let you scale confidently. Your delivery costs stay predictable as your business grows."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Denver including LoDo and Cherry Creek?",
+        "answer": "Yes. We cover LoDo, Cherry Creek, Capitol Hill, South Denver, and most of greater Denver."
+      },
+      {
+        "question": "How quickly can you deliver in Denver?",
+        "answer": "Most Denver deliveries complete in 45-75 minutes depending on distance and neighborhood."
+      },
+      {
+        "question": "Can you handle Denver's snow and mountain weather?",
+        "answer": "Yes. Our drivers and vehicles are equipped for Colorado weather. Winter doesn't disrupt our service."
+      },
+      {
+        "question": "Do you work with tech startups and growing companies?",
+        "answer": "Absolutely. Many Denver tech companies use us for employee lunch delivery, supply runs, and office logistics."
+      },
+      {
+        "question": "How much can Denver restaurants save switching from DoorDash?",
+        "answer": "Most restaurants save 20-25% monthly. Our flat-rate service eliminates app commissions and surge pricing."
+      },
+      {
+        "question": "Can you handle furniture delivery and large items?",
+        "answer": "Yes. We provide furniture delivery for retailers and customers across Denver neighborhoods."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop gets Denver. The service is reliable, the pricing is fair, and our customers get faster delivery.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Denver Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery in Denver, LoDo, Cherry Creek. Weather-ready, flat rates, local expertise."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "catering-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Philadelphia",
+    "stateName": "Pennsylvania",
+    "slug": "philadelphia-pennsylvania",
+    "hero": {
+      "headline": "Delivery Built for Philadelphia's Historic Neighborhoods",
+      "subheadline": "From Center City offices to Fishtown's creative scene, Philadelphia businesses need reliable partners who understand neighborhood culture.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Philadelphia's neighborhood diversity\u2014Center City's corporate energy, Fishtown's trendy restaurants, Old City's galleries, University City's academic market\u2014demands delivery services that respect local character. Each neighborhood has distinct expectations and traffic patterns. Platform-based delivery ignores nuance and costs restaurants 25-30% in commissions that Philadelphia's competitive market can't afford to lose.</p><p>UniHop operates as a Philadelphia local. Our drivers navigate Center City's one-way streets, know Fishtown's restaurant expectations, understand Old City's tourist traffic, and serve University City's academic clientele. We eliminate overhead so your margins stay healthy and your delivery stays reliable.</p><p>Whether you're a Center City catering operation, a Fishtown restaurant expanding, or a University City coffee shop, UniHop delivers with the local expertise Philadelphia businesses deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Handle Philadelphia's diverse restaurant scenes with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Philadelphia's neighborhoods and shopping districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Philadelphia neighborhoods with care and reliability.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Philadelphia's historic neighborhoods with professional drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Philadelphia Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Neighborhood Specialists",
+          "description": "Center City to Fishtown to Old City\u2014we know what drives customer expectations in each Philadelphia community."
+        },
+        {
+          "title": "Historic Street Navigation",
+          "description": "One-way streets, narrow lanes, and parking challenges are daily reality. Our drivers handle them efficiently."
+        },
+        {
+          "title": "Save 25-30% vs. Third-Party Apps",
+          "description": "Philadelphia's competitive market demands efficiency. We eliminate app commissions that drain margins."
+        },
+        {
+          "title": "University City and Corporate Markets",
+          "description": "We serve academic institutions, corporate catering, and office supply needs with equal expertise."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across Philadelphia neighborhoods?",
+        "answer": "Yes. We cover Center City, Fishtown, Old City, University City, Rittenhouse Square, and most of Philadelphia."
+      },
+      {
+        "question": "How do you navigate Philadelphia's old street layout?",
+        "answer": "Our drivers know the one-way streets, parking realities, and traffic patterns. Experience beats GPS alone."
+      },
+      {
+        "question": "How quickly can you deliver?",
+        "answer": "Most Philadelphia deliveries complete in 45-75 minutes depending on distance and neighborhood."
+      },
+      {
+        "question": "Can you handle restaurant delivery during peak hours?",
+        "answer": "Yes. High-volume restaurant delivery is our core service, especially during lunch and dinner peaks."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash?",
+        "answer": "Most Philadelphia restaurants save 25-30% monthly by switching to our flat-rate service."
+      },
+      {
+        "question": "Do you work with university catering and offices?",
+        "answer": "Absolutely. We serve academic institutions, corporate offices, and event catering across Philadelphia."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop's Philadelphia team gets our neighborhood. Delivery is fast, pricing is reasonable, and service is professional.",
+      "author": "Restaurant Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Philadelphia Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery in Philadelphia\u2014Center City, Fishtown, Old City. Flat rates, neighborhood experts, reliable service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Columbus",
+    "stateName": "Ohio",
+    "slug": "columbus-ohio",
+    "hero": {
+      "headline": "Delivery That Keeps Up With Columbus",
+      "subheadline": "Columbus is one of the fastest-growing cities in the Midwest, and your business needs a delivery partner that can grow with it. UniHop provides reliable, professional delivery without the gig-platform headaches.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Columbus has quietly become one of the most dynamic business cities in the Midwest. From the Short North Arts District to the revitalized Franklinton neighborhood, small businesses are thriving \u2014 and their customers increasingly expect delivery. Whether you run a bakery in German Village, a boutique on High Street, or a catering company serving corporate clients in the Arena District, getting your products to customers quickly and reliably matters.</p><p>The challenge for Columbus businesses is that most delivery platforms treat your city like an afterthought compared to coastal markets. Gig drivers are inconsistent, surge pricing spikes during Ohio State game days, and you end up paying platform commissions that eat into already-tight margins. UniHop operates differently \u2014 with dedicated drivers who know Columbus neighborhoods and flat-rate pricing that doesn't change when demand spikes.</p><p>From Easton Town Center to the Brewery District, we handle delivery for restaurants, retailers, florists, and any local business that needs reliable last-mile logistics without the overhead of building an in-house fleet.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Hot food delivered hot, catering setups handled with care. From campus lunch orders to corporate events downtown.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for local retailers competing with Amazon's convenience. Your products, your packaging, your brand.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Careful handling for arrangements and gifts. Time-sensitive deliveries for birthdays, holidays, and corporate occasions.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Vehicles from sedans to box trucks for oversized deliveries. White-glove service available for furniture and appliances.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Columbus Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Consistent drivers, not gig roulette",
+          "description": "Your deliveries are handled by dedicated professionals who learn your business, your packaging, and your standards \u2014 not a revolving door of app workers."
+        },
+        {
+          "title": "Flat pricing that doesn't spike on game days",
+          "description": "No surge pricing during Ohio State games, festivals, or holiday rushes. The price you're quoted is the price you pay."
+        },
+        {
+          "title": "Real people watching every delivery",
+          "description": "Our dispatch team monitors deliveries in real time. If something goes wrong, we're already working on it before you even know."
+        },
+        {
+          "title": "Every vehicle size you need",
+          "description": "From a bicycle courier for a small package to a box truck for a furniture delivery, we match the right vehicle to every order."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "How much does delivery cost in Columbus?",
+        "answer": "Standard deliveries start at $14.99 with no hidden fees or commissions. Longer distances and large-vehicle deliveries are priced higher. We'll provide a custom quote based on your typical order profile."
+      },
+      {
+        "question": "What areas of Columbus do you cover?",
+        "answer": "We cover all of Columbus and the surrounding metro area, including Dublin, Westerville, Gahanna, Grove City, and beyond. There's no delivery radius \u2014 we go wherever your customers are."
+      },
+      {
+        "question": "How fast can you pick up an order?",
+        "answer": "Pickups can happen as quickly as 5 minutes after you request one. You can also schedule deliveries in advance for a specific date and time."
+      },
+      {
+        "question": "Do prices go up during Ohio State game days?",
+        "answer": "No. UniHop doesn't use surge pricing. Your rate stays the same whether it's a quiet Tuesday or the biggest game weekend of the year."
+      },
+      {
+        "question": "Can you handle catering deliveries for corporate events?",
+        "answer": "Absolutely. We regularly handle catering for corporate offices in the Arena District and Downtown. Our drivers can set up food stations, manage multiple drop-off points, and handle large orders with care."
+      },
+      {
+        "question": "Do you deliver on weekends and holidays?",
+        "answer": "Yes. UniHop operates 24 hours a day, 7 days a week, 365 days a year \u2014 including holidays."
+      }
+    ],
+    "testimonial": {
+      "quote": "We tried three different delivery services before UniHop. The difference is night and day \u2014 consistent drivers, no surge pricing during football season, and a team that actually picks up the phone when something comes up.",
+      "author": "Operations Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Same-Day Delivery in Columbus, OH | UniHop",
+      "metaDescription": "Professional delivery for Columbus businesses. Dedicated drivers, flat pricing, and no surge fees \u2014 even on game days. Get a free quote."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Dallas",
+    "stateName": "Texas",
+    "slug": "dallas-texas",
+    "hero": {
+      "headline": "Delivery That Matches Dallas's Ambition and Scale",
+      "subheadline": "Downtown offices to Uptown restaurants to Bishop Arts District\u2014Dallas businesses need delivery partners who scale with them.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Dallas's economic energy and ambitious growth create relentless delivery demand across sprawling geography. Downtown's corporate towers, Uptown's upscale restaurants, the Bishop Arts District's creative businesses, and Deep Ellum's nightlife all depend on reliable same-day delivery to compete. Platform-based services charge 25-30% commissions that strangle margins, especially in competitive markets where every percentage point matters.</p><p>UniHop understands Dallas ambition. Our drivers navigate from downtown to Uptown to Bishop Arts with equal proficiency. We handle the scale\u2014big orders, multiple stops, professional timing\u2014that growing Dallas businesses demand. Flat-rate pricing means your costs stay predictable as your business expands.</p><p>Whether you're a Downtown corporate catering operation, an Uptown restaurant, or a Bishop Arts retail shop, UniHop supports Dallas's growth with reliable, affordable delivery.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Dallas's restaurants and catering businesses moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Dallas's neighborhoods and business districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Dallas neighborhoods with reliability and care.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across Dallas with experienced, professional drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Dallas Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Downtown to Uptown Specialists",
+          "description": "We know Dallas neighborhoods and what drives customer expectations in each business district."
+        },
+        {
+          "title": "Scale as You Grow",
+          "description": "Our flexible contracts grow with your business. Volume discounts and sustainable pricing support expansion."
+        },
+        {
+          "title": "Corporate and Catering Expertise",
+          "description": "Downtown office delivery, bulk catering, and event logistics are core to our service."
+        },
+        {
+          "title": "Eliminate Platform Fee Burden",
+          "description": "Flat rates free up 25-30% margins. Reinvest in quality instead of paying platform commissions."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Dallas?",
+        "answer": "Yes. We cover Downtown, Uptown, Bishop Arts, Deep Ellum, and most of greater Dallas."
+      },
+      {
+        "question": "How quickly can you deliver in Dallas?",
+        "answer": "Most Dallas deliveries complete in 45-90 minutes depending on distance and traffic patterns."
+      },
+      {
+        "question": "Can you handle large catering orders for corporations?",
+        "answer": "Absolutely. Corporate catering and bulk delivery to office buildings is a core service."
+      },
+      {
+        "question": "Do you work with restaurants and bars?",
+        "answer": "Yes. We specialize in restaurant delivery and can handle peak lunch, dinner, and late-night hours."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash or Uber Eats?",
+        "answer": "Most Dallas restaurants save 25-30% monthly by switching to our flat-rate service with no surge pricing."
+      },
+      {
+        "question": "Can you move furniture and large items?",
+        "answer": "Yes. We handle furniture delivery, appliance moves, and large-item logistics across Dallas."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop supports our growth. As we expanded, we needed delivery to scale with us\u2014and it does, without the overhead.",
+      "author": "Business Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Dallas Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery across Dallas\u2014Downtown, Uptown, Bishop Arts. Flat rates, scalable service, corporate expertise."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Los Angeles",
+    "stateName": "California",
+    "slug": "los-angeles-california",
+    "hero": {
+      "headline": "Navigate LA's Sprawl With Delivery Built for the City",
+      "subheadline": "From Santa Monica to Downtown to the Valleys, LA restaurants and retailers need delivery partners who understand scale and geography.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Los Angeles sprawl defeats ordinary delivery services. Santa Monica's beachfront dining, Downtown's growing restaurant scene, the San Fernando Valley's emerging food culture, and West Hollywood's upscale retail all require fast, reliable service across impossible distances. Standard delivery algorithms fail at LA scale. Platform-based commissions (25-30%) drain already-thin restaurant margins in a market where price competition never stops.</p><p>UniHop handles LA's sprawl. Our drivers navigate from coast to valley to downtown with efficiency that algorithms can't match. We specialize in the distances, traffic patterns, and neighborhood diversity that make LA delivery complex. Flat-rate pricing keeps your costs predictable whether you're booked solid or in a slow week.</p><p>Whether you're a Santa Monica restaurant, a Downtown catering operation, or a Valley retail shop, UniHop delivers with the expertise LA's scale demands.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Handle LA's sprawling restaurant scene with reliable delivery across neighborhoods and distances.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across LA's diverse neighborhoods and shopping districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across LA neighborhoods with reliability and Southern California style.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across LA's sprawling geography with experienced drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Los Angeles Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Built for LA's Scale and Sprawl",
+          "description": "Santa Monica to Downtown to the Valleys\u2014our routes handle LA's distances and traffic efficiently."
+        },
+        {
+          "title": "No Commission Drain on Tight Margins",
+          "description": "Save 25-30% by eliminating app commissions. Competitive LA market demands healthy margins."
+        },
+        {
+          "title": "Neighborhood Specialists",
+          "description": "Santa Monica's beach culture, Downtown's growth, Valley diversity\u2014we understand each area's character."
+        },
+        {
+          "title": "Entertainment Industry and Catering Expertise",
+          "description": "We handle event catering, production company deliveries, and entertainment industry logistics."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Los Angeles?",
+        "answer": "We cover Santa Monica, Downtown LA, West Hollywood, the San Fernando Valley, and most of greater LA. Some outlying areas require discussion."
+      },
+      {
+        "question": "How quickly can you deliver across LA's sprawl?",
+        "answer": "Within neighborhood zones, 45-75 minutes. Cross-LA deliveries (Santa Monica to Valley, etc.) take 90-120 minutes depending on distance."
+      },
+      {
+        "question": "How do you handle LA traffic?",
+        "answer": "Our drivers know LA traffic patterns, side streets, and timing. Real experience beats GPS predictions."
+      },
+      {
+        "question": "Can you handle restaurant delivery during peak hours?",
+        "answer": "Yes. We specialize in high-volume restaurant delivery during lunch and dinner peaks."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash or UberEats?",
+        "answer": "Most LA restaurants save 25-30% monthly by switching to our service with flat rates and no surge pricing."
+      },
+      {
+        "question": "Do you handle entertainment industry catering and events?",
+        "answer": "Absolutely. We serve production companies, event planners, and entertainment venues across LA."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop gets LA delivery. Our orders arrive faster than apps, our costs are way lower, and service is consistent.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Los Angeles Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery across LA\u2014Santa Monica, Downtown, Valley. Flat rates, fast service, restaurant specialists."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Austin",
+    "stateName": "Texas",
+    "slug": "austin-texas",
+    "hero": {
+      "headline": "Delivery That Keeps Up With Austin's Energy",
+      "subheadline": "Downtown's food scene, East Austin's culture, and the growing tech corridor all need delivery partners who move as fast as the city.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Austin's food culture and entrepreneurial energy create relentless delivery demand. Downtown's restaurants, food trucks, and bars cater to locals and tourists at all hours. East Austin's emerging food scene attracts adventurous eaters. The tech corridor demands lunch delivery to startup offices. Austin's rapid growth means businesses compete harder than ever for customer attention\u2014and delivery reliability determines who wins.</p><p>UniHop thrives in Austin energy. Our drivers navigate Downtown's unpredictable crowds, know East Austin's character and community, understand the tech corridor's timing needs. We eliminate platform overhead so Austin businesses can compete on quality rather than worrying about delivery costs. Flat rates mean your costs stay predictable as the city explodes with growth.</p><p>Whether you're a food truck, a Downtown restaurant, an East Austin chef, or a tech corridor office supply operation, UniHop supports Austin's ambitious, creative business community.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Austin's famous food scene moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Austin's growing neighborhoods and districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Austin with reliability and Austin creativity.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across Austin with professional, friendly drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Austin Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Downtown, East Austin, and Tech Corridor Specialists",
+          "description": "We know Austin's neighborhoods and what drives customer expectations in each culture and scene."
+        },
+        {
+          "title": "Support Austin's Entrepreneurial Energy",
+          "description": "Startups, food trucks, and small restaurants get the same attention and expertise as larger operations."
+        },
+        {
+          "title": "Keep Costs Predictable as Austin Grows",
+          "description": "Flat-rate pricing supports your growth. Your delivery costs stay manageable during rapid expansion."
+        },
+        {
+          "title": "Food Culture Champions",
+          "description": "We understand Austin food\u2014from trucks to high-end restaurants to late-night tacos."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Austin?",
+        "answer": "Yes. We cover Downtown, East Austin, South Austin, West Austin, the tech corridor, and growing suburbs."
+      },
+      {
+        "question": "How quickly can you deliver in Austin?",
+        "answer": "Most Austin deliveries complete in 30-75 minutes depending on neighborhood and distance."
+      },
+      {
+        "question": "Can you handle food truck delivery and non-traditional restaurants?",
+        "answer": "Absolutely. Austin's food culture is our culture. We work with trucks, small restaurants, and experimental food."
+      },
+      {
+        "question": "Do you deliver to tech startup offices?",
+        "answer": "Yes. Lunch delivery and office supply runs to downtown and tech corridor offices are regular work for us."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash?",
+        "answer": "Most Austin restaurants save 20-25% monthly. Our flat rates eliminate app commissions eating your margins."
+      },
+      {
+        "question": "Can you handle late-night and early-morning deliveries?",
+        "answer": "Yes. Austin never sleeps, and neither do we. We support food trucks and restaurants at any hour."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop gets Austin. They support food culture, understand the startup hustle, and keep costs reasonable.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Austin Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery in Austin\u2014Downtown, East Austin, tech corridor. Flat rates, food culture specialists, startup-friendly."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "San Antonio",
+    "stateName": "Texas",
+    "slug": "san-antonio-texas",
+    "hero": {
+      "headline": "Reliable Delivery for San Antonio's Historic and Growing Neighborhoods",
+      "subheadline": "From the River Walk to Southtown to Alamo Heights, San Antonio businesses deserve delivery partners who understand local culture.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>San Antonio's character\u2014blending historic traditions with modern growth\u2014demands delivery services that respect neighborhoods and serve diverse customer expectations. River Walk restaurants compete intensely on speed and quality. Southtown's arts and culture scene supports creative businesses. Alamo Heights' upscale market expects premium service. Downtown's mixed-use development brings new dining and retail. Local food culture means restaurants can't compete on low prices\u2014they compete on reliability and delivery quality.</p><p>UniHop understands San Antonio's neighborhoods and values. Our drivers navigate River Walk's tourist dynamics, know Southtown's character, respect Alamo Heights' expectations, and serve Downtown's growth. We keep your costs predictable without sacrificing local expertise that algorithms can't replicate.</p><p>Whether you're a River Walk restaurant, a Southtown gallery or caf\u00e9, an Alamo Heights boutique, or a Downtown startup, UniHop supports San Antonio's distinctive business community.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep San Antonio's restaurant scene moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across San Antonio's distinctive neighborhoods.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across San Antonio with care and local understanding.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across San Antonio homes and businesses professionally.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why San Antonio Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "River Walk, Southtown, and Alamo Heights Specialists",
+          "description": "We know San Antonio neighborhoods, their character, and what drives customer expectations locally."
+        },
+        {
+          "title": "Cultural Respect and Local Commitment",
+          "description": "San Antonio's culture matters. We're committed to serving local businesses with integrity."
+        },
+        {
+          "title": "Predictable Pricing for Local Growth",
+          "description": "Flat rates support neighborhood businesses. Your costs stay manageable as you grow."
+        },
+        {
+          "title": "Food Culture Understanding",
+          "description": "San Antonio's food traditions run deep. We understand what makes local restaurants special."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of San Antonio?",
+        "answer": "Yes. We cover the River Walk, Southtown, Alamo Heights, Downtown, and most of San Antonio."
+      },
+      {
+        "question": "How quickly can you deliver in San Antonio?",
+        "answer": "Most San Antonio deliveries complete in 45-75 minutes depending on distance and neighborhood."
+      },
+      {
+        "question": "Can you handle River Walk restaurant delivery during peak tourist season?",
+        "answer": "Absolutely. Peak season doesn't trigger price hikes. Our costs stay flat year-round."
+      },
+      {
+        "question": "Do you work with arts and cultural venues in Southtown?",
+        "answer": "Yes. We serve caf\u00e9s, galleries, and cultural businesses throughout Southtown and the arts district."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash or Uber Eats?",
+        "answer": "Most San Antonio restaurants save 20-25% monthly by switching to our flat-rate service."
+      },
+      {
+        "question": "Can you deliver to multiple locations or handle bulk orders?",
+        "answer": "Yes. We specialize in multi-stop delivery and bulk catering orders for events and venues."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop respects San Antonio's culture and understands our neighborhood. Delivery is reliable and costs are fair.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "San Antonio Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery in San Antonio\u2014River Walk, Southtown, Alamo Heights. Fair rates, cultural respect, reliable service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Boston",
+    "stateName": "Massachusetts",
+    "slug": "boston-massachusetts",
+    "hero": {
+      "headline": "Delivery Built for Boston's Pace and Neighborhoods",
+      "subheadline": "Back Bay, Beacon Hill, Cambridge\u2014Boston's historic neighborhoods and fast-paced business culture demand delivery partners who get it.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Boston's economic density, historic neighborhoods, and competitive business culture create intense delivery demand across tight streets. Back Bay's restaurants and shops, Beacon Hill's upscale market, Seaport's emerging hospitality scene, Cambridge's university and tech ecosystem\u2014each area has distinct expectations and logistics challenges. Platform-based delivery charges 25-30% commissions that Boston's competitive market can't afford.</p><p>UniHop thrives in Boston's complexity. Our drivers navigate historic streets, understand neighborhood character, and handle the distances and traffic of greater Boston. We eliminate overhead so your business competes on quality instead of worrying about delivery killing margins. Flat rates keep costs predictable even as demand fluctuates seasonally.</p><p>Whether you're a Back Bay restaurant, a Beacon Hill boutique, a Seaport hospitality business, or a Cambridge startup, UniHop delivers with the expertise Boston's distinctive neighborhoods deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Boston's restaurant scene moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Boston's historic and growing neighborhoods.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Boston neighborhoods with New England reliability.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through Boston's historic buildings and neighborhoods.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Boston Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Back Bay, Beacon Hill, Seaport, Cambridge Specialists",
+          "description": "We know Boston's distinctive neighborhoods and their unique customer expectations."
+        },
+        {
+          "title": "Historic Street Navigation",
+          "description": "Narrow lanes, one-way streets, and parking challenges are daily reality. Our drivers handle them expertly."
+        },
+        {
+          "title": "Eliminate Commission Drain",
+          "description": "Save 25-30% by switching from apps. Competitive Boston market demands healthy margins."
+        },
+        {
+          "title": "University and Corporate Expertise",
+          "description": "Cambridge tech companies, corporate catering, academic institutions\u2014we serve them all professionally."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across Boston and Cambridge?",
+        "answer": "Yes. We cover Back Bay, Beacon Hill, Seaport, Cambridge, and most of greater Boston."
+      },
+      {
+        "question": "How do you handle Boston's historic streets and narrow neighborhoods?",
+        "answer": "Experience. Our drivers know parking challenges, one-way streets, and logistics of each neighborhood."
+      },
+      {
+        "question": "How quickly can you deliver in Boston?",
+        "answer": "Most Boston deliveries complete in 45-90 minutes depending on distance and traffic conditions."
+      },
+      {
+        "question": "Can you handle restaurant delivery during peak lunch and dinner rushes?",
+        "answer": "Yes. High-volume restaurant delivery during peak hours is core to our service."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash or Uber Eats?",
+        "answer": "Most Boston restaurants save 25-30% monthly by switching to our flat-rate service."
+      },
+      {
+        "question": "Do you work with universities and corporate catering?",
+        "answer": "Absolutely. Cambridge universities and corporate offices rely on us for catering and delivery logistics."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop understands Boston. Service is fast, pricing is fair, and they treat us like partners, not just customers.",
+      "author": "Restaurant Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Boston Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery across Boston\u2014Back Bay, Beacon Hill, Seaport, Cambridge. Flat rates, historic expertise, local partners."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "Mobile",
+    "stateName": "Alabama",
+    "slug": "mobile-alabama",
+    "hero": {
+      "headline": "Local Delivery for Mobile's Growing Business Community",
+      "subheadline": "From downtown's revitalization to neighborhoods throughout the port city, Mobile businesses deserve delivery partners who are invested locally.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>Mobile's historic character and growing economy create opportunity for restaurants, retailers, and service businesses that deliver reliably. Downtown's revitalization brings new dining and cultural venues. The Beltline's commercial growth supports retail and delivery demand. Neighborhoods throughout the port city offer both established customer bases and new growth opportunities. Local businesses need delivery partners who understand Mobile's pace and invest in the community long-term.</p><p>UniHop is Mobile-committed. Our drivers know the city's neighborhoods, understand local business culture, and deliver with reliability that builds trust. We keep pricing fair and transparent\u2014no surge pricing or hidden fees. Your growth is our growth, and we're invested in Mobile's long-term success.</p><p>Whether you're a downtown restaurant, a Beltline retailer, a neighborhood coffee shop, or a service business, UniHop supports Mobile's distinctive business community with local expertise and commitment.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep Mobile's restaurants moving with reliable delivery across the city and neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Mobile's growing business districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across Mobile neighborhoods with care and Southern hospitality.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across Mobile with professional, community-focused drivers.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Mobile Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Locally Invested and Committed",
+          "description": "We're part of Mobile's business community, not a faceless algorithm. Your success matters to us."
+        },
+        {
+          "title": "Fair Pricing, No Surprises",
+          "description": "Transparent rates, no surge pricing, no hidden fees. We believe in honest, sustainable business."
+        },
+        {
+          "title": "Neighborhood Knowledge",
+          "description": "Our drivers know Mobile. We understand each area's character and customer expectations."
+        },
+        {
+          "title": "Support Local Growth",
+          "description": "As Mobile grows, we grow with you. Flexible contracts support your expansion."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of Mobile?",
+        "answer": "Yes. We cover downtown, the Beltline, neighborhoods throughout Mobile, and surrounding areas."
+      },
+      {
+        "question": "How quickly can you deliver in Mobile?",
+        "answer": "Most Mobile deliveries complete in 30-60 minutes depending on distance and area."
+      },
+      {
+        "question": "Can you handle restaurant delivery?",
+        "answer": "Absolutely. We specialize in restaurant delivery and understand food quality and timing requirements."
+      },
+      {
+        "question": "Do you offer recurring daily delivery service?",
+        "answer": "Yes. Many Mobile restaurants, retailers, and service businesses use us for predictable daily routes."
+      },
+      {
+        "question": "What's the advantage of UniHop versus national app platforms?",
+        "answer": "We're local and invested in your success. Our rates are fair, no surge pricing, and drivers care about quality."
+      },
+      {
+        "question": "Can you handle furniture and large-item delivery?",
+        "answer": "Yes. We provide furniture delivery and large-item logistics across Mobile neighborhoods."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop feels like a partner, not a vendor. They're invested in Mobile's success and our business specifically.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "Mobile Delivery Service | UniHop",
+      "metaDescription": "Local same-day delivery in Mobile, Alabama. Community-invested, fair pricing, restaurant specialists, neighborhood experts."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "catering-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "New Orleans",
+    "stateName": "Louisiana",
+    "slug": "new-orleans-louisiana",
+    "hero": {
+      "headline": "Delivery That Celebrates New Orleans Culture",
+      "subheadline": "French Quarter's restaurants, Central Business District's offices, and neighborhoods throughout\u2014New Orleans businesses deserve delivery partners who respect the culture.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>New Orleans' legendary food culture, vibrant neighborhoods, and unique character demand delivery services that respect tradition while serving modern business needs. The French Quarter's iconic restaurants, the Central Business District's office demand, Warehouse District's growing food scene, and Marigny's creative businesses all depend on reliable same-day delivery. Mardi Gras and festival season bring unpredictable spikes that challenge standard logistics. Local food traditions mean restaurants compete on quality and cultural authenticity, not just price.</p><p>UniHop understands New Orleans deeply. Our drivers navigate the Quarter's narrow streets, know neighborhood character from St. Charles to Treme, and deliver with respect for local culture. We handle seasonal surges without price hikes. Your delivery partner believes in New Orleans traditions and invests in the city's unique business community.</p><p>Whether you're a French Quarter restaurant serving locals and tourists, a Warehouse District caf\u00e9, a Central Business District catering operation, or any neighborhood business, UniHop delivers with the cultural respect New Orleans deserves.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep New Orleans' legendary food culture moving with reliable delivery across neighborhoods.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across New Orleans' distinctive neighborhoods and districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across New Orleans with Southern grace and cultural understanding.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances through New Orleans neighborhoods with professional, respectful service.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why New Orleans Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Cultural Respect and Local Investment",
+          "description": "We celebrate New Orleans culture. Our service reflects respect for traditions and community values."
+        },
+        {
+          "title": "French Quarter Navigation Experts",
+          "description": "Historic streets, foot traffic, tourist dynamics\u2014we handle French Quarter logistics expertly."
+        },
+        {
+          "title": "Festival Season Without Price Spikes",
+          "description": "Mardi Gras and festival demand doesn't trigger surge pricing. Your costs stay predictable year-round."
+        },
+        {
+          "title": "Food Culture Champions",
+          "description": "New Orleans food traditions run deep. We understand what makes local restaurants special and authentic."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver throughout New Orleans and all neighborhoods?",
+        "answer": "Yes. We cover the French Quarter, Warehouse District, Marigny, Central Business District, and most of New Orleans."
+      },
+      {
+        "question": "How do you navigate the French Quarter's tight streets?",
+        "answer": "Experience and local knowledge. We know parking, foot traffic, and optimal delivery windows for each Quarter location."
+      },
+      {
+        "question": "How quickly can you deliver in New Orleans?",
+        "answer": "Most deliveries complete in 45-75 minutes depending on neighborhood and distance."
+      },
+      {
+        "question": "Do you deliver during Mardi Gras and festival season?",
+        "answer": "Absolutely. Festival season doesn't disrupt service or trigger price spikes. We're prepared for seasonal demand."
+      },
+      {
+        "question": "Can you handle restaurant delivery for local food culture?",
+        "answer": "Yes. We understand New Orleans food traditions and specialize in restaurant delivery that honors local authenticity."
+      },
+      {
+        "question": "How much cheaper is UniHop versus national app platforms?",
+        "answer": "Most New Orleans restaurants save 20-25% by switching to our service with fair, predictable rates."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop gets New Orleans. They respect our culture and understand why authentic delivery service matters to our community.",
+      "author": "Restaurant Owner",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "New Orleans Same-Day Delivery | UniHop",
+      "metaDescription": "Local delivery in New Orleans\u2014French Quarter, Warehouse District, Marigny. Respectful service, no surge pricing, community-invested."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "catering-delivery",
+      "retail-delivery"
+    ],
+    "published": true
+  },
+  {
+    "cityName": "San Diego",
+    "stateName": "California",
+    "slug": "san-diego-california",
+    "hero": {
+      "headline": "Reliable Delivery for San Diego's Neighborhoods and Lifestyle",
+      "subheadline": "Downtown to beach towns to North County, San Diego businesses need delivery partners who understand coastal communities.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/business/contact"
+    },
+    "cityDescription": "<p>San Diego's geography\u2014from downtown's urban energy to coastal neighborhoods to North County's sprawl\u2014challenges standard delivery logistics. Downtown's office workers, Mission Beach's restaurants and shops, Pacific Beach's year-round tourism, Gaslamp Quarter's nightlife, and North County's growing retail all demand reliable same-day delivery. Perfect weather year-round means customers expect consistent service every day. Platform-based delivery charges 25-30% commissions that squeeze already-thin restaurant and retail margins.</p><p>UniHop navigates San Diego's coastal spread efficiently. Our drivers understand downtown density, beach town character, and North County geography. We keep your costs flat all year\u2014no surge pricing during summer tourism. Your San Diego business can compete on quality and service instead of losing margin percentage to platforms.</p><p>Whether you're a downtown restaurant, a beach town caf\u00e9, a Gaslamp Quarter bar, or a North County retail shop, UniHop delivers with the local expertise San Diego's distinctive communities deserve.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Keep San Diego's restaurant scene moving with reliable delivery across neighborhoods and beach towns.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across San Diego's neighborhoods and shopping districts.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Deliver flowers and gifts across San Diego neighborhoods with Southern California reliability.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "Move furniture and appliances across San Diego with professional drivers who handle coastal logistics.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why San Diego Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Downtown to Beach Communities Specialists",
+          "description": "We know San Diego's distinct neighborhoods from urban downtown to coastal communities to North County."
+        },
+        {
+          "title": "Year-Round Service Consistency",
+          "description": "Perfect weather doesn't mean perfect delivery\u2014we maintain excellent service daily, summer tourism or not."
+        },
+        {
+          "title": "Eliminate App Commission Drain",
+          "description": "Save 25-30% by switching from apps. San Diego's competitive market demands healthy margins."
+        },
+        {
+          "title": "Tourism and Local Service Expertise",
+          "description": "We handle both tourist season service and neighborhood regular delivery with equal professionalism."
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Do you deliver across all of San Diego?",
+        "answer": "Yes. We cover downtown, Mission Beach, Pacific Beach, Gaslamp Quarter, North County, and most of San Diego."
+      },
+      {
+        "question": "How quickly can you deliver across San Diego?",
+        "answer": "Most deliveries complete in 45-90 minutes depending on distance and location."
+      },
+      {
+        "question": "How do you handle summer tourism surges?",
+        "answer": "Peak season doesn't trigger price spikes. Our costs stay flat whether it's slow season or busy summer."
+      },
+      {
+        "question": "Can you handle restaurant delivery along the coast?",
+        "answer": "Absolutely. Beach restaurants and coastal businesses rely on us for consistent delivery service."
+      },
+      {
+        "question": "How much cheaper is UniHop than DoorDash or UberEats?",
+        "answer": "Most San Diego restaurants save 25-30% monthly by switching to our flat-rate service."
+      },
+      {
+        "question": "Can you move furniture and handle large items?",
+        "answer": "Yes. We provide furniture delivery and large-item logistics across San Diego neighborhoods."
+      }
+    ],
+    "testimonial": {
+      "quote": "UniHop feels like a San Diego business. They understand our communities and deliver with consistent professionalism.",
+      "author": "Restaurant Manager",
+      "company": "UniHop Customer"
+    },
+    "seo": {
+      "metaTitle": "San Diego Same-Day Delivery | UniHop",
+      "metaDescription": "Reliable delivery across San Diego\u2014downtown, beaches, North County. Flat rates, community experts, consistent service."
+    },
+    "relatedIndustries": [
+      "restaurant-delivery",
+      "retail-delivery",
+      "catering-delivery"
+    ],
+    "published": true
+  }
+]
