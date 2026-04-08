@@ -60,12 +60,12 @@ function DropdownPanel({
 }) {
   return (
     <div
-      className="uh-dropdown absolute top-full left-1/2 -translate-x-1/2 mt-0 w-max min-w-48 rounded-xl bg-white shadow-xl ring-1 ring-black/8 py-2 z-50"
+      className="uh-dropdown absolute top-full left-0 mt-0 w-max min-w-48 rounded-xl bg-white shadow-xl ring-1 ring-black/8 py-2 z-50"
       onMouseEnter={onMouseEnter}
       onMouseLeave={onMouseLeave}
     >
-      {/* Invisible bridge to close the gap between trigger and panel */}
-      <div className="absolute -top-2 left-0 right-0 h-2" />
+      {/* Invisible bridge — covers any gap between trigger and panel */}
+      <div className="absolute -top-3 left-0 right-0 h-3" />
       <div className={columns === 2 ? 'grid grid-cols-2 gap-x-4 px-3 py-1' : 'px-2 py-1'}>
         {items.map((item) => (
           <Link
@@ -104,7 +104,7 @@ function NavDropdown({
 
   const scheduleClose = useCallback(() => {
     cancelClose()
-    closeTimer.current = setTimeout(() => setOpen(false), 100)
+    closeTimer.current = setTimeout(() => setOpen(false), 250)
   }, [cancelClose])
 
   const open_ = useCallback(() => {

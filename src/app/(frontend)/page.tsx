@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
 import React from 'react'
 import type { LucideIcon } from 'lucide-react'
 import {
@@ -18,6 +17,7 @@ import {
   ChefHat,
   DollarSign,
   Cookie,
+  Zap,
 } from 'lucide-react'
 
 import { CtaButton } from '@/components/marketing/CtaButton'
@@ -27,7 +27,7 @@ import { AnimatedCounter } from '@/components/marketing/AnimatedCounter'
 export const metadata: Metadata = {
   title: 'UniHop | B2B Delivery for Local Businesses',
   description:
-    'Reliable last-mile delivery for restaurants, florists, retail, and more. No platform commissions. Dedicated drivers. Human dispatch.',
+    'Reliable last-mile delivery for restaurants, florists, retail, and more. No platform commissions. Human dispatch. Nationwide.',
 }
 
 const trustStats = [
@@ -72,7 +72,7 @@ const steps = [
     stepNumber: 3,
     title: 'Your Customers Win',
     description:
-      'Dedicated professional drivers deliver fast, friendly service. You keep the margin. Your customers come back.',
+      'Professional drivers deliver fast, friendly service. You keep the margin. Your customers come back.',
   },
 ]
 
@@ -126,6 +126,15 @@ const industries: { name: string; slug: string; description: string; icon: Lucid
   { name: 'Pharmacies & Health', slug: 'pharmacy-delivery', description: 'Secure, discreet delivery. Fast turnaround when it matters most.', icon: Pill },
 ]
 
+const integrations = [
+  { name: 'Toast POS', category: 'Restaurant' },
+  { name: 'Square', category: 'Retail / Café' },
+  { name: 'ezCater', category: 'Catering' },
+  { name: 'Shopify', category: 'E-commerce' },
+  { name: 'WooCommerce', category: 'E-commerce' },
+  { name: 'Custom API', category: 'Any Platform' },
+]
+
 const testimonials = [
   {
     quote: "UniHop cut our delivery costs by 40% compared to DoorDash Drive. Our customers kept getting great service. That's the point.",
@@ -162,35 +171,115 @@ export default function HomePage() {
   return (
     <>
       {/* ── Hero ── */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-uh-blue)] via-[var(--color-uh-blue)] to-[var(--color-uh-blue-dark)] text-white py-24 px-4 min-h-[520px] flex items-center">
-        <Image
-          src="https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?w=1600&q=80"
-          alt="Professional delivery driver with packages"
-          fill
-          className="object-cover opacity-15"
-          priority
-          sizes="100vw"
-        />
-        <div className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-[var(--color-uh-orange)]/10 blur-3xl" />
-        <div className="pointer-events-none absolute bottom-0 left-0 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/10 blur-3xl" />
-        <div className="relative mx-auto max-w-4xl text-center w-full">
-          <div className="uh-fade-up mb-4 inline-block rounded-full bg-[var(--color-uh-orange)]/20 px-4 py-1 text-sm font-medium text-[var(--color-uh-orange)]">
-            B2B Delivery for Local Businesses
-          </div>
-          <h1 className="uh-fade-up-1 text-4xl font-bold leading-tight md:text-6xl mb-6">
-            Stop Losing Customers<br className="hidden sm:block" /> to Bad Delivery
-          </h1>
-          <p className="uh-fade-up-2 text-lg text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed">
-            Your customers expect fast, reliable, friendly delivery. UniHop delivers it—without destroying your margin. Dedicated drivers and human dispatch, nationwide.
-          </p>
-          <div className="uh-fade-up-3 flex flex-col sm:flex-row gap-4 justify-center">
-            <CtaButton text="Get a Free Quote" href="/contact" />
-            <Link
-              href="/industries/restaurant-delivery"
-              className="rounded-lg border-2 border-white/30 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all"
-            >
-              See How It Works →
-            </Link>
+      <section className="uh-hero-gradient relative overflow-hidden text-white py-24 px-4">
+        {/* dot pattern overlay */}
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />
+        {/* decorative orbs */}
+        <div className="pointer-events-none absolute -top-32 -right-32 h-96 w-96 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-16 -left-16 h-80 w-80 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
+
+        <div className="relative mx-auto max-w-7xl">
+          <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center min-h-[480px]">
+
+            {/* Left: Copy */}
+            <div className="text-center lg:text-left">
+              {/* badge with pulsing green dot */}
+              <div className="uh-fade-up mb-5 inline-flex items-center gap-2.5 rounded-full bg-white/10 backdrop-blur border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
+                <span className="relative flex h-2.5 w-2.5 shrink-0">
+                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-uh-green)] opacity-75" />
+                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[var(--color-uh-green)]" />
+                </span>
+                Delivering in all 50 states
+              </div>
+              <h1 className="uh-fade-up-1 text-4xl font-bold leading-tight md:text-6xl mb-6">
+                Stop Losing Customers<br className="hidden sm:block" /> to Bad Delivery
+              </h1>
+              <p className="uh-fade-up-2 text-lg text-white/80 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                Your customers expect fast, reliable delivery. UniHop delivers it — without destroying your margin. Human dispatch and professional drivers, nationwide.
+              </p>
+              <div className="uh-fade-up-3 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                <CtaButton text="Get a Free Quote" href="/contact" />
+                <Link
+                  href="/industries/restaurant-delivery"
+                  className="rounded-lg border-2 border-white/30 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all"
+                >
+                  See How It Works →
+                </Link>
+              </div>
+              <p className="uh-fade-up-3 mt-4 text-xs text-white/40 font-medium">
+                No contracts &nbsp;·&nbsp; No minimums &nbsp;·&nbsp; Pay per delivery
+              </p>
+            </div>
+
+            {/* Right: Live Deliveries dashboard card */}
+            <div className="hidden lg:block relative">
+              <div className="uh-scale-in rounded-3xl bg-white/[0.08] backdrop-blur-lg border border-white/15 p-6 max-w-sm ml-auto">
+                <div className="flex items-center justify-between mb-5">
+                  <h3 className="text-white font-bold text-base">Live Deliveries</h3>
+                  <span className="flex items-center gap-1.5 text-xs font-semibold text-[var(--color-uh-green)] bg-[var(--color-uh-green)]/15 px-2.5 py-1 rounded-full">
+                    <span className="relative flex h-2 w-2">
+                      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-uh-green)] opacity-75" />
+                      <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-uh-green)]" />
+                    </span>
+                    8 active
+                  </span>
+                </div>
+                <div className="space-y-3">
+                  <div className="rounded-2xl bg-white/[0.07] p-4">
+                    <div className="flex items-center justify-between mb-2">
+                      <div>
+                        <p className="text-white text-sm font-semibold">Catering — 12 trays</p>
+                        <p className="text-white/40 text-xs mt-0.5">Houston Convention Center</p>
+                      </div>
+                      <span className="px-2.5 py-1 bg-[var(--color-uh-green)]/15 text-[var(--color-uh-green)] text-xs font-bold rounded-full">En Route</span>
+                    </div>
+                    <div className="w-full bg-white/10 rounded-full h-1.5 overflow-hidden">
+                      <div className="bg-gradient-to-r from-[var(--color-uh-green)] to-[var(--color-uh-green)]/60 h-1.5 rounded-full w-[72%]" />
+                    </div>
+                  </div>
+                  <div className="rounded-2xl bg-white/[0.07] p-4">
+                    <div className="flex items-center justify-between mb-2">
+                      <div>
+                        <p className="text-white text-sm font-semibold">Flower arrangements (×8)</p>
+                        <p className="text-white/40 text-xs mt-0.5">Routed — 5 of 8 stops done</p>
+                      </div>
+                      <span className="px-2.5 py-1 bg-[var(--color-uh-orange)]/15 text-[var(--color-uh-orange)] text-xs font-bold rounded-full">63%</span>
+                    </div>
+                    <div className="w-full bg-white/10 rounded-full h-1.5 overflow-hidden">
+                      <div className="bg-gradient-to-r from-[var(--color-uh-orange)] to-[var(--color-uh-orange)]/60 h-1.5 rounded-full w-[63%]" />
+                    </div>
+                  </div>
+                  <div className="rounded-2xl bg-white/[0.07] p-4 flex items-center justify-between">
+                    <div>
+                      <p className="text-white text-sm font-semibold">Furniture — sectional sofa</p>
+                      <p className="text-white/40 text-xs mt-0.5">White-glove, 2-person team</p>
+                    </div>
+                    <span className="px-2.5 py-1 bg-white/10 text-white/60 text-xs font-bold rounded-full">Pickup</span>
+                  </div>
+                </div>
+                <div className="mt-5 pt-4 border-t border-white/10 flex items-center gap-2">
+                  {['S', 'M', 'J'].map((initial, i) => (
+                    <div key={i} className="h-7 w-7 rounded-full bg-white/15 border-2 border-[var(--color-uh-blue)] flex items-center justify-center text-[10px] text-white font-bold">{initial}</div>
+                  ))}
+                  <p className="text-xs text-white/40 ml-1">Ops team monitoring all deliveries</p>
+                </div>
+              </div>
+
+              {/* Floating confirmation notification */}
+              <div className="uh-float absolute -left-8 top-14 rounded-2xl bg-white/[0.08] backdrop-blur-lg border border-white/15 p-3.5 max-w-[200px]">
+                <div className="flex items-start gap-2.5">
+                  <div className="w-8 h-8 rounded-xl bg-[var(--color-uh-green)]/20 flex items-center justify-center shrink-0">
+                    <svg className="w-4 h-4 text-[var(--color-uh-green)]" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p className="text-white text-xs font-bold">Delivery confirmed</p>
+                    <p className="text-white/40 text-[10px] mt-0.5 leading-relaxed">Photo proof uploaded · Signed by recipient</p>
+                  </div>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -208,8 +297,9 @@ export default function HomePage() {
       <section className="py-20 px-4 bg-gray-50">
         <div className="mx-auto max-w-5xl">
           <AnimateOnScroll className="text-center mb-12">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">The problem</p>
             <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
-              Delivery Shouldn't Cost You More Than It Makes
+              Delivery Shouldn&apos;t Cost You More Than It Makes
             </h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
               Businesses are caught between impossible choices: use expensive gig platforms that eat 15–30% of your margin, hire drivers you can't afford, or risk a bad experience that damages your brand.
@@ -218,7 +308,7 @@ export default function HomePage() {
           <div className="grid gap-6 sm:grid-cols-3">
             {painPoints.map((point, i) => (
               <AnimateOnScroll key={point.title} delay={i * 100}>
-                <div className="rounded-xl bg-white p-6 shadow-sm border-t-4 border-red-300 h-full">
+                <div className="rounded-xl bg-white p-6 shadow-sm border-t-4 border-[var(--color-uh-blue)]/30 h-full">
                   <h3 className="font-semibold text-gray-900 mb-2">{point.title}</h3>
                   <p className="text-sm text-gray-600">{point.description}</p>
                 </div>
@@ -228,29 +318,45 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* ── Solution ── */}
+      {/* ── How It Works ── */}
       <section className="py-20 px-4">
-        <div className="mx-auto max-w-4xl">
-          <AnimateOnScroll className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">A Better Way to Deliver</h2>
+        <div className="mx-auto max-w-5xl">
+          <AnimateOnScroll className="text-center mb-16">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
+            <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Start Delivering in Minutes, Not Months</h2>
             <p className="text-gray-600 max-w-xl mx-auto">
-              UniHop puts you in control. Dedicated drivers, transparent pricing, and human dispatch—so your customers get a great experience and your business keeps the margin.
+              No complex onboarding. No software to install. No fleet to manage.
             </p>
           </AnimateOnScroll>
-          <ol className="space-y-8">
-            {steps.map((step) => (
-              <li key={step.stepNumber} className="flex gap-6 items-start">
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-[var(--color-uh-orange)] font-bold text-lg text-[var(--color-uh-blue-dark)]">
-                  {step.stepNumber}
-                </span>
-                <div className="pt-2">
-                  <h3 className="font-semibold text-gray-900 text-lg">{step.title}</h3>
-                  <p className="text-gray-600 mt-1">{step.description}</p>
+
+          {/* Horizontal steps */}
+          <div className="relative grid md:grid-cols-3 gap-10 md:gap-6">
+            {/* Connecting gradient line (desktop only) */}
+            <div className="hidden md:block absolute top-10 left-[20%] w-[60%] h-0.5 bg-gradient-to-r from-[var(--color-uh-blue)]/20 via-[var(--color-uh-orange)]/40 to-[var(--color-uh-green)]/30 pointer-events-none" />
+
+            {steps.map((step, i) => (
+              <AnimateOnScroll key={step.stepNumber} delay={i * 120} className="text-center relative">
+                {/* Step number square — slight rotation, hover straightens */}
+                <div
+                  className={[
+                    'w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6 shadow-xl transition-transform duration-300 hover:rotate-0',
+                    i === 2
+                      ? 'bg-gradient-to-br from-[var(--color-uh-orange)] to-yellow-400 shadow-[var(--color-uh-orange)]/20 rotate-2'
+                      : 'bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-light)] shadow-[var(--color-uh-blue)]/20',
+                    i === 0 ? 'rotate-3' : i === 1 ? '-rotate-2' : '',
+                  ].join(' ')}
+                >
+                  <span className={`text-3xl font-black ${i === 2 ? 'text-[var(--color-uh-blue)]' : 'text-[var(--color-uh-orange)]'}`}>
+                    {step.stepNumber}
+                  </span>
                 </div>
-              </li>
+                <h3 className="font-bold text-gray-900 text-lg mb-2">{step.title}</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">{step.description}</p>
+              </AnimateOnScroll>
             ))}
-          </ol>
-          <div className="mt-10 text-center">
+          </div>
+
+          <div className="mt-12 text-center">
             <CtaButton text="Get a Free Quote" href="/contact" />
           </div>
         </div>
@@ -260,35 +366,44 @@ export default function HomePage() {
       <section className="py-20 px-4 bg-gray-50">
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll className="text-center mb-12">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Industries</p>
             <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Built for Every Local Business</h2>
-            <p className="text-gray-600">Whether you're a restaurant, florist, or furniture store—UniHop scales to your industry.</p>
+            <p className="text-gray-600">Whether you&apos;re a restaurant, florist, or furniture store—UniHop scales to your industry.</p>
           </AnimateOnScroll>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {industries.map((ind) => (
-              <Link
-                key={ind.slug}
-                href={`/industries/${ind.slug}`}
-                className="group rounded-xl bg-white p-5 shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)] hover:shadow-md transition-all"
-              >
-                <ind.icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />
-                <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{ind.name}</h3>
-                <p className="text-sm text-gray-500">{ind.description}</p>
-              </Link>
+            {industries.map((ind, i) => (
+              <AnimateOnScroll key={ind.slug} delay={i * 50}>
+                <Link
+                  href={`/industries/${ind.slug}`}
+                  className="uh-lift group block rounded-xl bg-white p-5 shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full"
+                >
+                  <ind.icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />
+                  <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{ind.name}</h3>
+                  <p className="text-sm text-gray-500 mb-4">{ind.description}</p>
+                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
+                    Learn more →
+                  </span>
+                </Link>
+              </AnimateOnScroll>
             ))}
           </div>
         </div>
       </section>
 
       {/* ── Differentiators ── */}
-      <section className="py-20 px-4 bg-[var(--color-uh-blue)] text-white">
-        <div className="mx-auto max-w-5xl">
-          <AnimateOnScroll>
-            <h2 className="text-3xl font-bold text-center mb-12">Why UniHop Wins</h2>
+      <section className="py-20 px-4 bg-[var(--color-uh-blue)] text-white relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-60" />
+        <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-[var(--color-uh-green)]/[0.04] blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-[var(--color-uh-orange)]/[0.04] blur-3xl" />
+        <div className="relative mx-auto max-w-5xl">
+          <AnimateOnScroll className="text-center mb-12">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">Why UniHop</p>
+            <h2 className="text-3xl font-bold">Not Just Another Courier App</h2>
           </AnimateOnScroll>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {differentiators.map((d, i) => (
               <AnimateOnScroll key={d.title} delay={i * 80}>
-                <div className="rounded-xl bg-white/10 p-6 backdrop-blur-sm border border-white/10 h-full">
+                <div className="uh-lift rounded-xl bg-white/[0.07] p-6 backdrop-blur-sm border border-white/10 h-full">
                   <d.icon className="h-8 w-8 text-[var(--color-uh-orange)] mb-3" />
                   <h3 className="font-semibold text-white mb-2">{d.title}</h3>
                   <p className="text-sm text-white/70">{d.description}</p>
@@ -299,17 +414,78 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ── Integrations ── */}
+      <section className="py-20 px-4 bg-gray-950 text-white relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-40" />
+        <div className="pointer-events-none absolute top-0 right-0 h-64 w-64 rounded-full bg-[var(--color-uh-blue)]/20 blur-3xl" />
+        <div className="relative mx-auto max-w-6xl">
+          <div className="grid lg:grid-cols-2 gap-12 items-center">
+            {/* Left */}
+            <AnimateOnScroll>
+              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-4">Integrations</p>
+              <h2 className="text-3xl font-bold mb-5 leading-snug">Plug into Your Existing Stack</h2>
+              <p className="text-white/60 mb-8 leading-relaxed">
+                Connect UniHop to your POS, e-commerce platform, or custom app via our REST API. Orders can flow in automatically — no manual entry, no extra tools.
+              </p>
+              <div className="grid grid-cols-2 gap-3 mb-8">
+                {integrations.map((int) => (
+                  <div key={int.name} className="flex items-center gap-3 rounded-xl bg-white/[0.06] border border-white/10 px-4 py-3">
+                    <div className="h-2 w-2 rounded-full bg-[var(--color-uh-green)] shrink-0" />
+                    <div>
+                      <p className="text-sm font-semibold text-white">{int.name}</p>
+                      <p className="text-xs text-white/40">{int.category}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              <Link href="/contact" className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-uh-orange)] hover:underline">
+                <Zap className="h-4 w-4" />
+                Talk to us about API integration →
+              </Link>
+            </AnimateOnScroll>
+
+            {/* Right: macOS code window */}
+            <AnimateOnScroll delay={150}>
+              <div className="rounded-2xl overflow-hidden shadow-2xl border border-white/10">
+                {/* macOS window chrome */}
+                <div className="flex items-center gap-2 bg-gray-800 px-4 py-3">
+                  <div className="h-3 w-3 rounded-full bg-red-500" />
+                  <div className="h-3 w-3 rounded-full bg-yellow-500" />
+                  <div className="h-3 w-3 rounded-full bg-green-500" />
+                  <span className="ml-3 text-xs text-gray-400 font-mono">POST /v1/delivery/order</span>
+                </div>
+                {/* code body */}
+                <div className="bg-gray-950 p-5 font-mono text-xs leading-[1.8] overflow-x-auto">
+                  <p><span className="text-gray-500">// Create a new delivery order</span></p>
+                  <p className="mt-1"><span className="text-purple-400">const</span> <span className="text-blue-300">order</span> <span className="text-white">=</span> <span className="text-yellow-300">await</span> <span className="text-blue-300">unihop</span><span className="text-white">.</span><span className="text-green-400">createOrder</span><span className="text-white">({"{"}</span></p>
+                  <p className="pl-5"><span className="text-orange-300">pickup</span><span className="text-white">:</span> <span className="text-green-300">&quot;123 Oak St, Baton Rouge LA&quot;</span><span className="text-white">,</span></p>
+                  <p className="pl-5"><span className="text-orange-300">dropoff</span><span className="text-white">:</span> <span className="text-green-300">&quot;456 Elm Ave, Baton Rouge LA&quot;</span><span className="text-white">,</span></p>
+                  <p className="pl-5"><span className="text-orange-300">vehicle</span><span className="text-white">:</span> <span className="text-green-300">&quot;sedan&quot;</span><span className="text-white">,</span></p>
+                  <p className="pl-5"><span className="text-orange-300">items</span><span className="text-white">: [{"{"}</span></p>
+                  <p className="pl-10"><span className="text-orange-300">description</span><span className="text-white">:</span> <span className="text-green-300">&quot;Restaurant Order #4821&quot;</span></p>
+                  <p className="pl-5"><span className="text-white">{"}"}],</span></p>
+                  <p className="pl-5"><span className="text-orange-300">notify_recipient</span><span className="text-white">:</span> <span className="text-blue-300">true</span></p>
+                  <p><span className="text-white">{"}"});</span></p>
+                  <p className="mt-3 text-gray-500">// → {"{"} id: &quot;ord_8k2x&quot;, status: &quot;dispatched&quot;, eta: &quot;14 min&quot; {"}"}</p>
+                </div>
+              </div>
+            </AnimateOnScroll>
+          </div>
+        </div>
+      </section>
+
       {/* ── Testimonials ── */}
       <section className="py-20 px-4 bg-gray-50">
         <div className="mx-auto max-w-5xl">
-          <AnimateOnScroll>
-            <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] text-center mb-12">What Our Partners Say</h2>
+          <AnimateOnScroll className="text-center mb-12">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">Partners</p>
+            <h2 className="text-3xl font-bold text-[var(--color-uh-blue)]">What Our Partners Say</h2>
           </AnimateOnScroll>
           <div className="grid gap-6 sm:grid-cols-3">
             {testimonials.map((t, i) => (
               <AnimateOnScroll key={i} delay={i * 100}>
-                <div className="rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full">
-                  <p className="text-gray-700 italic mb-5 leading-relaxed">"{t.quote}"</p>
+                <div className="uh-lift rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full">
+                  <p className="text-gray-700 italic mb-5 leading-relaxed">&ldquo;{t.quote}&rdquo;</p>
                   <div className="border-t pt-4">
                     <div className="font-semibold text-gray-900">{t.author}</div>
                     <div className="text-sm text-gray-500">{t.company} · {t.industry}</div>
@@ -333,19 +509,25 @@ export default function HomePage() {
               <Link
                 key={city.slug}
                 href={`/delivery/${city.slug}`}
-                className="group rounded-xl border border-gray-200 p-4 text-center hover:border-[var(--color-uh-blue)] hover:shadow-sm transition-all"
+                className="uh-lift group rounded-xl border border-gray-200 p-4 text-center hover:border-[var(--color-uh-blue)] transition-colors"
               >
                 <div className="font-semibold text-[var(--color-uh-blue)]">{city.name}</div>
                 <div className="text-xs text-gray-400 mt-0.5">{city.state}</div>
               </Link>
             ))}
           </div>
+          <div className="mt-8 text-center">
+            <Link href="/cities" className="text-sm font-semibold text-[var(--color-uh-blue)] hover:underline">
+              View all cities →
+            </Link>
+          </div>
         </div>
       </section>
 
       {/* ── Final CTA ── */}
-      <section className="bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-dark)] text-white py-20 px-4">
-        <AnimateOnScroll className="mx-auto max-w-2xl text-center">
+      <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
+        <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
           <h2 className="text-3xl font-bold mb-4">Ready to Upgrade Your Delivery?</h2>
           <p className="text-white/80 mb-8 text-lg">
             Get a free quote in 24 hours. No long-term contracts. No minimums. Just better delivery.

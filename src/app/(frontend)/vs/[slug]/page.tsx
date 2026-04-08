@@ -54,19 +54,25 @@ export default async function ComparisonPage({ params }: Args) {
   return (
     <>
       {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-dark)] text-white py-20 px-4">
-        <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/10 blur-3xl" />
+      <section className="uh-hero-gradient relative overflow-hidden text-white py-20 px-4">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />
+        <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
         <div className="relative mx-auto max-w-4xl text-center">
-          <h1 className="text-4xl font-bold md:text-5xl mb-4">
+          <div className="uh-fade-up mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
+            Side-by-side comparison
+          </div>
+          <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
             {page.hero?.headline ??
               `UniHop vs ${page.competitorName}: Which Is Right for Your Business?`}
           </h1>
           {page.hero?.subheadline && (
-            <p className="text-lg text-white/80 mb-8 max-w-2xl mx-auto">
+            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl mx-auto">
               {page.hero.subheadline}
             </p>
           )}
-          <CtaButton text={ctaText} href={ctaLink} />
+          <div className="uh-fade-up-3">
+            <CtaButton text={ctaText} href={ctaLink} />
+          </div>
         </div>
       </section>
 

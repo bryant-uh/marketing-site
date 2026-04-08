@@ -8,6 +8,7 @@ import Image from 'next/image'
 
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { CtaButton } from '@/components/marketing/CtaButton'
+import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { getServerSideURL } from '@/utilities/getURL'
 
 type Args = {
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const title = page.seo?.metaTitle ?? `${page.industryName} Delivery Solutions | UniHop`
   const description =
     page.seo?.metaDescription ??
-    `Dedicated delivery for ${page.industryName} businesses. Professional drivers, real-time tracking, no surge pricing.`
+    `Dedicated delivery for ${page.industryName} businesses. Professional drivers, real-time tracking, transparent pricing.`
 
   return {
     title,
@@ -47,7 +48,6 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   }
 }
 
-// Curated Unsplash photos per industry slug
 const heroImages: Record<string, { src: string; alt: string }> = {
   'restaurant-delivery': {
     src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80',
@@ -87,7 +87,6 @@ export default async function IndustryPage({ params }: Args) {
   const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
   const ctaLink = settings?.defaultCtaLink ?? '/business/contact'
 
-  // Service JSON-LD
   const serviceJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -97,6 +96,8 @@ export default async function IndustryPage({ params }: Args) {
     url: `${getServerSideURL()}/business/industries/${slug}`,
   }
 
+  const relatedCities = (page.relatedCities as any[] | undefined) ?? []
+
   return (
     <>
       <script
@@ -104,169 +105,210 @@ export default async function IndustryPage({ params }: Args) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
       />
 
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-dark)] text-white py-20 px-4 min-h-[380px] flex items-center">
+      {/* ── Hero ── */}
+      <section className="uh-hero-gradient relative overflow-hidden text-white py-20 px-4 min-h-[380px] flex items-center">
         {heroImages[slug] && (
           <Image
             src={heroImages[slug].src}
             alt={heroImages[slug].alt}
             fill
-            className="object-cover opacity-20"
+            className="object-cover opacity-[0.12]"
             priority
             sizes="100vw"
           />
         )}
-        <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/10 blur-3xl" />
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />
+        <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
+        <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
         <div className="relative mx-auto max-w-4xl w-full">
-          <h1 className="text-4xl font-bold md:text-5xl mb-4">
+          <div className="uh-fade-up mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
+            <span className="relative flex h-2 w-2 shrink-0">
+              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-uh-green)] opacity-75" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-uh-green)]" />
+            </span>
+            Industry-Specific Delivery
+          </div>
+          <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
             {page.hero?.headline ?? `Delivery Solutions for ${page.industryName} Businesses`}
           </h1>
           {page.hero?.subheadline && (
-            <p className="text-lg text-white/80 mb-8 max-w-2xl">{page.hero.subheadline}</p>
+            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl">{page.hero.subheadline}</p>
           )}
-          <CtaButton text={page.hero?.ctaText ?? ctaText} href={page.hero?.ctaLink ?? ctaLink} />
+          <div className="uh-fade-up-3">
+            <CtaButton text={page.hero?.ctaText ?? ctaText} href={page.hero?.ctaLink ?? ctaLink} />
+          </div>
         </div>
       </section>
 
-      {/* Problem */}
+      {/* ── Problem ── */}
       {page.problem?.headline && (
         <section className="py-16 px-4">
-          <div className="mx-auto max-w-3xl">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-6">
+          <AnimateOnScroll className="mx-auto max-w-3xl">
+            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">The challenge</p>
+            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-4">
               {page.problem.headline}
             </h2>
             {page.problem.description && (
-              <p className="text-gray-600 leading-relaxed">{page.problem.description as string}</p>
+              <p className="text-gray-600 leading-relaxed text-lg">{page.problem.description as string}</p>
             )}
-          </div>
+          </AnimateOnScroll>
         </section>
       )}
 
-      {/* Solution */}
+      {/* ── Solution / Steps ── */}
       {page.solution?.steps && page.solution.steps.length > 0 && (
         <section className="bg-gray-50 py-16 px-4">
           <div className="mx-auto max-w-4xl">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] text-center mb-10">
-              {page.solution.headline ?? 'How It Works'}
-            </h2>
-            <ol className="space-y-6">
-              {page.solution.steps.map((step: any, i: number) => (
-                <li key={i} className="flex gap-5">
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--color-uh-orange)] font-bold text-[var(--color-uh-blue-dark)]">
-                    {step.stepNumber ?? i + 1}
-                  </span>
-                  <div>
-                    <h3 className="font-semibold text-gray-900">{step.title}</h3>
-                    <p className="text-sm text-gray-600 mt-1">{step.description}</p>
-                  </div>
-                </li>
-              ))}
-            </ol>
+            <AnimateOnScroll className="text-center mb-12">
+              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
+              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+                {page.solution.headline ?? 'How It Works'}
+              </h2>
+            </AnimateOnScroll>
+            <div className="relative grid md:grid-cols-3 gap-10 md:gap-6">
+              {/* Connecting line */}
+              {page.solution.steps.length >= 3 && (
+                <div className="hidden md:block absolute top-10 left-[20%] w-[60%] h-0.5 bg-gradient-to-r from-[var(--color-uh-blue)]/20 via-[var(--color-uh-orange)]/40 to-[var(--color-uh-green)]/30 pointer-events-none" />
+              )}
+              {page.solution.steps.map((step: any, i: number) => {
+                const num = step.stepNumber ?? i + 1
+                const isLast = i === page.solution.steps.length - 1
+                return (
+                  <AnimateOnScroll key={i} delay={i * 120} className="text-center relative">
+                    <div
+                      className={[
+                        'w-20 h-20 mx-auto rounded-2xl flex items-center justify-center mb-6 shadow-xl transition-transform duration-300 hover:rotate-0',
+                        isLast
+                          ? 'bg-gradient-to-br from-[var(--color-uh-orange)] to-yellow-400 shadow-[var(--color-uh-orange)]/20 rotate-2'
+                          : 'bg-gradient-to-br from-[var(--color-uh-blue)] to-[var(--color-uh-blue-light)] shadow-[var(--color-uh-blue)]/20',
+                        i === 0 ? 'rotate-3' : i === 1 ? '-rotate-2' : '',
+                      ].join(' ')}
+                    >
+                      <span className={`text-3xl font-black ${isLast ? 'text-[var(--color-uh-blue)]' : 'text-[var(--color-uh-orange)]'}`}>
+                        {num}
+                      </span>
+                    </div>
+                    <h3 className="font-bold text-gray-900 text-lg mb-2">{step.title}</h3>
+                    <p className="text-gray-500 text-sm leading-relaxed">{step.description}</p>
+                  </AnimateOnScroll>
+                )
+              })}
+            </div>
           </div>
         </section>
       )}
 
-      {/* Differentiators */}
+      {/* ── Differentiators ── */}
       {page.differentiators?.points && page.differentiators.points.length > 0 && (
         <section className="py-16 px-4">
           <div className="mx-auto max-w-4xl">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] text-center mb-10">
-              {page.differentiators.headline ?? 'Why Not Just Use DoorDash or Uber?'}
-            </h2>
+            <AnimateOnScroll className="text-center mb-10">
+              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Why UniHop</p>
+              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+                {page.differentiators.headline ?? 'Why Not Just Use DoorDash or Uber?'}
+              </h2>
+            </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
               {page.differentiators.points.map((point: any, i: number) => (
-                <div key={i} className="rounded-xl border border-gray-200 p-6">
-                  <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{point.title}</h3>
-                  <p className="text-sm text-gray-600">{point.description}</p>
-                </div>
+                <AnimateOnScroll key={i} delay={i * 80}>
+                  <div className="uh-lift rounded-xl border border-gray-200 p-6 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full">
+                    <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{point.title}</h3>
+                    <p className="text-sm text-gray-600">{point.description}</p>
+                  </div>
+                </AnimateOnScroll>
               ))}
             </div>
           </div>
         </section>
       )}
 
-      {/* Social Proof */}
+      {/* ── Social Proof ── */}
       {((page.socialProof?.stats?.length ?? 0) > 0 || page.socialProof?.testimonial?.quote) && (
         <section className="bg-[var(--color-uh-blue-dark)] text-white py-16 px-4">
           <div className="mx-auto max-w-5xl">
             {page.socialProof?.stats && page.socialProof.stats.length > 0 && (
               <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 mb-12">
                 {page.socialProof.stats.map((stat: any, i: number) => (
-                  <div key={i} className="text-center">
-                    <div className="text-3xl font-bold text-[var(--color-uh-orange)]">
-                      {stat.value}
-                    </div>
+                  <AnimateOnScroll key={i} delay={i * 80} className="text-center">
+                    <div className="text-3xl font-bold text-[var(--color-uh-orange)]">{stat.value}</div>
                     <div className="text-sm text-white/70 mt-1">{stat.label}</div>
-                  </div>
+                  </AnimateOnScroll>
                 ))}
               </div>
             )}
             {page.socialProof?.testimonial?.quote && (
-              <blockquote className="text-center max-w-2xl mx-auto">
-                <p className="text-xl italic mb-4">"{page.socialProof.testimonial.quote}"</p>
-                <cite className="not-italic text-sm text-white/70">
-                  — {page.socialProof.testimonial.author}
-                  {page.socialProof.testimonial.company &&
-                    `, ${page.socialProof.testimonial.company}`}
-                </cite>
-              </blockquote>
+              <AnimateOnScroll>
+                <blockquote className="text-center max-w-2xl mx-auto">
+                  <p className="text-xl italic mb-4">&ldquo;{page.socialProof.testimonial.quote}&rdquo;</p>
+                  <cite className="not-italic text-sm text-white/70">
+                    — {page.socialProof.testimonial.author}
+                    {page.socialProof.testimonial.company && `, ${page.socialProof.testimonial.company}`}
+                  </cite>
+                </blockquote>
+              </AnimateOnScroll>
             )}
           </div>
         </section>
       )}
 
-      {/* FAQ */}
+      {/* ── FAQ ── */}
       {page.faqs && page.faqs.length > 0 && (
         <section className="py-16 px-4">
           <div className="mx-auto max-w-3xl">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
-              Frequently Asked Questions
-            </h2>
+            <AnimateOnScroll>
+              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
+                Frequently Asked Questions
+              </h2>
+            </AnimateOnScroll>
             <FaqAccordion faqs={page.faqs} pageUrl={`/industries/${slug}`} />
           </div>
         </section>
       )}
 
-      {/* Final CTA */}
-      <section className="bg-[var(--color-uh-orange)] py-16 px-4">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold text-[var(--color-uh-blue-dark)] mb-2">
-            {page.finalCta?.headline ?? `Ready to upgrade your ${page.industryName} delivery?`}
-          </h2>
-          {page.finalCta?.subheadline && (
-            <p className="text-sm text-[var(--color-uh-blue-dark)]/80 mb-6">
-              {page.finalCta.subheadline}
-            </p>
-          )}
-          <CtaButton
-            text={page.finalCta?.ctaText ?? ctaText}
-            href={page.finalCta?.ctaLink ?? ctaLink}
-            variant="secondary"
-          />
-        </div>
-      </section>
-
-      {/* Related Cities */}
-      {page.relatedCities && (page.relatedCities as any[]).length > 0 && (
-        <section className="py-12 px-4 border-t">
+      {/* ── Related Cities ── */}
+      {relatedCities.length > 0 && (
+        <section className="py-16 px-4 bg-gray-50">
           <div className="mx-auto max-w-5xl">
-            <h3 className="text-sm font-semibold uppercase tracking-wide text-gray-500 mb-4">
-              Delivery by City
-            </h3>
-            <div className="flex flex-wrap gap-3">
-              {(page.relatedCities as any[]).map((city: any, i: number) => (
+            <AnimateOnScroll className="mb-8">
+              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Where we operate</p>
+              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+                {page.industryName} Delivery by City
+              </h2>
+            </AnimateOnScroll>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {relatedCities.map((city: any, i: number) => (
                 <Link
                   key={i}
                   href={`/delivery/${city.slug ?? city}`}
-                  className="rounded-full border border-[var(--color-uh-blue)] px-4 py-1.5 text-sm text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white transition-colors"
+                  className="uh-lift group rounded-xl border border-gray-200 bg-white p-4 text-center hover:border-[var(--color-uh-blue)]/40 transition-colors"
                 >
-                  {city.cityName ?? city}
+                  <div className="font-semibold text-[var(--color-uh-blue)] text-sm">{city.cityName ?? city}</div>
+                  <div className="text-xs text-gray-400 mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
+                    View →
+                  </div>
                 </Link>
               ))}
             </div>
           </div>
         </section>
       )}
+
+      {/* ── Final CTA ── */}
+      <section className="uh-hero-gradient text-white py-16 px-4 relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
+        <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
+          <h2 className="text-2xl font-bold mb-2">
+            {page.finalCta?.headline ?? `Ready to upgrade your ${page.industryName} delivery?`}
+          </h2>
+          {page.finalCta?.subheadline && (
+            <p className="text-white/80 mb-6">{page.finalCta.subheadline}</p>
+          )}
+          <CtaButton
+            text={page.finalCta?.ctaText ?? ctaText}
+            href={page.finalCta?.ctaLink ?? ctaLink}
+          />
+        </AnimateOnScroll>
+      </section>
     </>
   )
 }
