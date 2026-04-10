@@ -61,7 +61,10 @@ export function FaqAccordion({ faqs, pageUrl }: Props) {
                 style={{ gridTemplateRows: isOpen ? '1fr' : '0fr' }}
               >
                 <div className="overflow-hidden">
-                  <p className="pb-4 text-sm text-gray-600 leading-relaxed">{faq.answer}</p>
+                  <p
+                    className="pb-4 text-sm text-gray-600 leading-relaxed [&_a]:text-[var(--color-uh-blue)] [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-[var(--color-uh-orange)]"
+                    dangerouslySetInnerHTML={{ __html: faq.answer }}
+                  />
                 </div>
               </div>
             </div>

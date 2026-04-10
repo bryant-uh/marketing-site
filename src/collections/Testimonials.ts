@@ -52,6 +52,14 @@ export const Testimonials: CollectionConfig = {
       ],
     },
     { name: 'companyLogo', type: 'upload', relationTo: 'media' },
+    {
+      name: 'photo',
+      type: 'upload',
+      relationTo: 'media',
+      admin: {
+        description: 'Headshot or photo of the person giving the testimonial. Optional.',
+      },
+    },
     { name: 'rating', type: 'number', min: 1, max: 5, defaultValue: 5 },
     {
       name: 'featured',

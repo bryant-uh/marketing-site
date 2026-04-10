@@ -17,7 +17,7 @@ export const Logo = ({ className, loading = 'eager', dark = false }: Props) => {
       decoding="async"
       fetchPriority={loading === 'eager' ? 'high' : undefined}
       className={clsx('h-10 w-auto object-contain', dark && 'brightness-0 invert', className)}
-      src="/business/images/unihop-wave-logo.png"
+      src="/images/unihop-wave-logo.png"
     />
   )
 }

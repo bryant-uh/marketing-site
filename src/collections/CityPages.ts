@@ -20,8 +20,16 @@ export const CityPages: CollectionConfig = {
         { name: 'headline', type: 'text' },
         { name: 'subheadline', type: 'textarea' },
         { name: 'ctaText', type: 'text', defaultValue: 'Get a Free Quote' },
-        { name: 'ctaLink', type: 'text', defaultValue: '/business/contact' },
+        { name: 'ctaLink', type: 'text', defaultValue: '/contact' },
       ],
+    },
+    {
+      name: 'heroImage',
+      type: 'upload',
+      relationTo: 'media',
+      admin: {
+        description: 'Optional hero/section image for this city page. Appears alongside the city description.',
+      },
     },
 
     // ── City Description Section ──
@@ -64,6 +72,13 @@ export const CityPages: CollectionConfig = {
           fields: [
             { name: 'title', type: 'text' },
             { name: 'description', type: 'textarea' },
+            {
+              name: 'icon',
+              type: 'text',
+              admin: {
+                description: 'Lucide icon name (e.g., "eye", "file-check", "palette", "truck"). See lucide.dev/icons',
+              },
+            },
           ],
         },
       ],

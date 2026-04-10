@@ -4,25 +4,66 @@ import React from 'react'
 import { getPayload } from 'payload'
 import config from '@payload-config'
 import Link from 'next/link'
+import Image from 'next/image'
 import {
   Utensils, ChefHat, Flower2, ShoppingBag, Cookie,
-  ShoppingCart, Sofa, Pill, type LucideIcon,
+  ShoppingCart, Sofa, Pill, Package, Truck, UtensilsCrossed,
+  Bike, Box, Gift, Eye, FileCheck, Palette, ShieldCheck,
+  Clock, MapPin, Headset, Users, Zap, BarChart3, Heart,
+  type LucideIcon,
 } from 'lucide-react'
 
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
+import { AnimatedCounter } from '@/components/marketing/AnimatedCounter'
 import { getServerSideURL } from '@/utilities/getURL'
 
 type Args = {
   params: Promise<{ slug: string }>
 }
 
-// Icon lookup so Related Industries cards get their icon
+// Icon lookup for delivery type cards
+const deliveryTypeIcons: Record<string, LucideIcon> = {
+  utensils: Utensils,
+  'chef-hat': ChefHat,
+  flower: Flower2,
+  'shopping-bag': ShoppingBag,
+  cookie: Cookie,
+  'shopping-cart': ShoppingCart,
+  sofa: Sofa,
+  pill: Pill,
+  package: Package,
+  truck: Truck,
+  'utensils-crossed': UtensilsCrossed,
+  bike: Bike,
+  box: Box,
+  gift: Gift,
+}
+
+// Icon lookup for Why UniHop points
+const whyIcons: Record<string, LucideIcon> = {
+  eye: Eye,
+  'file-check': FileCheck,
+  palette: Palette,
+  'shield-check': ShieldCheck,
+  clock: Clock,
+  'map-pin': MapPin,
+  headset: Headset,
+  users: Users,
+  zap: Zap,
+  'bar-chart': BarChart3,
+  heart: Heart,
+  truck: Truck,
+  package: Package,
+}
+
+// Icon lookup for Related Industries cards
 const industryIcons: Record<string, LucideIcon> = {
   'restaurant-delivery': Utensils,
   'catering-delivery': ChefHat,
   'florist-delivery': Flower2,
+  'floral-delivery': Flower2,
   'retail-delivery': ShoppingBag,
   'bakery-delivery': Cookie,
   'grocery-delivery': ShoppingCart,
@@ -45,6 +86,24 @@ async function getSiteSettings() {
   return payload.findGlobal({ slug: 'site-settings' })
 }
 
+async function getTestimonial(cityName: string) {
+  const payload = await getPayload({ config })
+  // Try city-tagged first, fall back to any featured testimonial
+  const cityResult = await payload.find({
+    collection: 'testimonials',
+    where: { cityTag: { equals: cityName } },
+    limit: 1,
+  })
+  if (cityResult.docs[0]) return cityResult.docs[0]
+
+  const featuredResult = await payload.find({
+    collection: 'testimonials',
+    where: { featured: { equals: true } },
+    limit: 1,
+  })
+  return featuredResult.docs[0] ?? null
+}
+
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const { slug } = await params
   const page = await getCityPage(slug)
@@ -53,12 +112,12 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const title = page.seo?.metaTitle ?? `Same-Day Delivery in ${page.cityName}, ${page.stateName} | UniHop`
   const description =
     page.seo?.metaDescription ??
-    `Reliable same-day delivery for ${page.cityName} businesses. Dedicated drivers, real-time tracking, 24/7 availability.`
+    `Reliable same-day delivery for ${page.cityName} businesses. Dispatch team monitoring every order. No contracts, no minimums.`
 
   return {
     title,
     description,
-    alternates: { canonical: `${getServerSideURL()}/business/delivery/${slug}` },
+    alternates: { canonical: `${getServerSideURL()}/delivery/${slug}` },
     openGraph: { title, description },
   }
 }
@@ -79,7 +138,23 @@ export default async function CityPage({ params }: Args) {
       : (settings?.defaultCityFaqs ?? [])
 
   const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
-  const ctaLink = settings?.defaultCtaLink ?? '/business/contact'
+  const ctaLink = settings?.defaultCtaLink ?? '/contact'
+
+  const trustStats = settings?.trustStats ?? []
+  const testimonial = await getTestimonial(page.cityName as string)
+
+  const heroImage = (page as any).heroImage
+  const heroImageUrl = heroImage?.url ?? heroImage?.filename
+    ? `/api/media/file/${heroImage.filename}`
+    : null
+
+  // Grid column count: 4→2×2, 3→3col, 6→3×2
+  const dtCount = deliveryTypes.length
+  const dtGrid =
+    dtCount === 4 ? 'sm:grid-cols-2 lg:grid-cols-4'
+    : dtCount === 3 ? 'sm:grid-cols-3'
+    : dtCount >= 5 ? 'sm:grid-cols-2 lg:grid-cols-3'
+    : 'sm:grid-cols-2'
 
   const localBusinessJsonLd = {
     '@context': 'https://schema.org',
@@ -87,10 +162,16 @@ export default async function CityPage({ params }: Args) {
     name: 'UniHop',
     description: `Same-day delivery service in ${page.cityName}, ${page.stateName}`,
     areaServed: { '@type': 'City', name: page.cityName },
-    url: `${getServerSideURL()}/business/delivery/${slug}`,
+    url: `${getServerSideURL()}/delivery/${slug}`,
   }
 
   const relatedIndustries = (page.relatedIndustries as any[] | undefined) ?? []
+
+  // Testimonial photo
+  const testimonialPhoto = (testimonial as any)?.photo
+  const testimonialPhotoUrl = testimonialPhoto?.url ?? (testimonialPhoto?.filename
+    ? `/api/media/file/${testimonialPhoto.filename}`
+    : null)
 
   return (
     <>
@@ -100,11 +181,24 @@ export default async function CityPage({ params }: Args) {
       />
 
       {/* ── Hero ── */}
-      <section className="uh-hero-gradient relative overflow-hidden text-white py-20 px-4">
+      <section className="uh-hero-gradient relative overflow-hidden text-white">
+        {/* Hero image as background when available */}
+        {heroImageUrl && (
+          <div className="absolute inset-0">
+            <Image
+              src={heroImageUrl}
+              alt={`Delivery in ${page.cityName}`}
+              fill
+              className="object-cover opacity-20"
+              priority
+            />
+            <div className="absolute inset-0 bg-gradient-to-b from-[var(--color-uh-blue)]/80 to-[var(--color-uh-blue)]" />
+          </div>
+        )}
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />
         <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
-        <div className="relative mx-auto max-w-4xl text-center">
+        <div className="relative mx-auto max-w-4xl text-center py-20 px-4">
           <div className="uh-fade-up mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
             <span className="relative flex h-2 w-2 shrink-0">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-uh-green)] opacity-75" />
@@ -124,13 +218,31 @@ export default async function CityPage({ params }: Args) {
         </div>
       </section>
 
+      {/* ── Trust Stats Bar ── */}
+      {trustStats.length > 0 && (
+        <section className="bg-[var(--color-uh-blue)] py-8 px-4">
+          <div className={`mx-auto max-w-4xl grid gap-6 grid-cols-2 ${trustStats.length >= 4 ? 'md:grid-cols-4' : 'md:grid-cols-3'}`}>
+            {trustStats.map((stat: any, i: number) => (
+              <AnimatedCounter key={i} value={stat.value} label={stat.label} />
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* ── City Description ── */}
       {page.cityDescription && (
         <section className="py-16 px-4">
-          <div
-            className="mx-auto max-w-3xl prose prose-lg"
-            dangerouslySetInnerHTML={{ __html: page.cityDescription as string }}
-          />
+          <div className="mx-auto max-w-3xl">
+            <AnimateOnScroll className="mb-6">
+              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)]">
+                Delivery in {page.cityName}
+              </p>
+            </AnimateOnScroll>
+            <div
+              className="prose prose-base max-w-none text-gray-600 [&>p]:mb-4 [&>p]:leading-relaxed [&_a]:text-[var(--color-uh-blue)] [&_a]:underline [&_a]:underline-offset-2"
+              dangerouslySetInnerHTML={{ __html: page.cityDescription as string }}
+            />
+          </div>
         </section>
       )}
 
@@ -144,15 +256,23 @@ export default async function CityPage({ params }: Args) {
                 Delivery Services in {page.cityName}
               </h2>
             </AnimateOnScroll>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-              {deliveryTypes.map((dt: any, i: number) => (
-                <AnimateOnScroll key={i} delay={i * 60}>
-                  <div className="uh-lift rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full">
-                    <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{dt.title}</h3>
-                    <p className="text-sm text-gray-600">{dt.description}</p>
-                  </div>
-                </AnimateOnScroll>
-              ))}
+            <div className={`grid gap-6 ${dtGrid}`}>
+              {deliveryTypes.map((dt: any, i: number) => {
+                const Icon = dt.icon ? deliveryTypeIcons[dt.icon] : null
+                return (
+                  <AnimateOnScroll key={i} delay={i * 60}>
+                    <div className="uh-lift rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full">
+                      {Icon && (
+                        <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)]/10">
+                          <Icon className="h-5 w-5 text-[var(--color-uh-orange)]" />
+                        </div>
+                      )}
+                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{dt.title}</h3>
+                      <p className="text-sm text-gray-600">{dt.description}</p>
+                    </div>
+                  </AnimateOnScroll>
+                )
+              })}
             </div>
           </div>
         </section>
@@ -169,30 +289,55 @@ export default async function CityPage({ params }: Args) {
               </h2>
             </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
-              {page.whyUniHop.points.map((point: any, i: number) => (
-                <AnimateOnScroll key={i} delay={i * 80}>
-                  <div className="flex gap-4">
-                    <div className="mt-1 h-5 w-5 shrink-0 rounded-full bg-[var(--color-uh-green)]" />
-                    <div>
-                      <h3 className="font-semibold text-gray-900 mb-1">{point.title}</h3>
-                      <p className="text-sm text-gray-600">{point.description}</p>
+              {page.whyUniHop.points.map((point: any, i: number) => {
+                const Icon = point.icon ? whyIcons[point.icon] : null
+                return (
+                  <AnimateOnScroll key={i} delay={i * 80}>
+                    <div className="flex gap-4">
+                      <div className="mt-0.5 shrink-0">
+                        {Icon ? (
+                          <div className="h-10 w-10 rounded-lg bg-[var(--color-uh-green)]/10 flex items-center justify-center">
+                            <Icon className="h-5 w-5 text-[var(--color-uh-green)]" />
+                          </div>
+                        ) : (
+                          <div className="mt-1 h-5 w-5 rounded-full bg-[var(--color-uh-green)]" />
+                        )}
+                      </div>
+                      <div>
+                        <h3 className="font-semibold text-gray-900 mb-1">{point.title}</h3>
+                        <p className="text-sm text-gray-600">{point.description}</p>
+                      </div>
                     </div>
-                  </div>
-                </AnimateOnScroll>
-              ))}
+                  </AnimateOnScroll>
+                )
+              })}
             </div>
           </div>
         </section>
       )}
 
-      {/* ── Testimonial ── */}
-      {page.testimonial?.quote && (
-        <section className="bg-[var(--color-uh-blue-dark)] text-white py-16 px-4">
+      {/* ── Testimonial (from Testimonials collection) ── */}
+      {testimonial?.quote && (
+        <section className="bg-[var(--color-uh-blue)] text-white py-16 px-4">
           <AnimateOnScroll className="mx-auto max-w-2xl text-center">
-            <blockquote className="text-xl italic mb-4">&ldquo;{page.testimonial.quote}&rdquo;</blockquote>
+            {testimonialPhotoUrl && (
+              <div className="mx-auto mb-6 h-16 w-16 rounded-full overflow-hidden border-2 border-white/20">
+                <Image
+                  src={testimonialPhotoUrl}
+                  alt={testimonial.author as string}
+                  width={64}
+                  height={64}
+                  className="h-full w-full object-cover"
+                />
+              </div>
+            )}
+            <blockquote className="text-xl italic mb-4">
+              &ldquo;{testimonial.quote}&rdquo;
+            </blockquote>
             <cite className="not-italic text-sm text-white/70">
-              — {page.testimonial.author}
-              {page.testimonial.company && `, ${page.testimonial.company}`}
+              — {testimonial.author}
+              {(testimonial as any).authorTitle && `, ${(testimonial as any).authorTitle}`}
+              {testimonial.company && ` · ${testimonial.company}`}
             </cite>
           </AnimateOnScroll>
         </section>
@@ -208,7 +353,7 @@ export default async function CityPage({ params }: Args) {
                 Delivery by Industry in {page.cityName}
               </h2>
               <p className="text-gray-600">
-                Industry-specific delivery solutions for {page.cityName} businesses.
+                Industry-specific delivery for {page.cityName} businesses.
               </p>
             </AnimateOnScroll>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
@@ -225,7 +370,7 @@ export default async function CityPage({ params }: Args) {
                       {Icon && <Icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />}
                       <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">{indName}</h3>
                       <p className="text-sm text-gray-500 mb-3">
-                        Same-day delivery solutions for {indName.toLowerCase()} businesses in {page.cityName}.
+                        Same-day delivery for {indName.toLowerCase()} businesses in {page.cityName}.
                       </p>
                       <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
                         Learn more →

@@ -809,6 +809,10 @@ export interface CityPage {
     ctaLink?: string | null;
   };
   /**
+   * Optional hero/section image for this city page. Appears alongside the city description.
+   */
+  heroImage?: (number | null) | Media;
+  /**
    * 2-3 paragraphs about what makes delivery in this city unique. HTML is supported. Avoid keyword stuffing.
    */
   cityDescription?: string | null;
@@ -829,6 +833,10 @@ export interface CityPage {
       | {
           title?: string | null;
           description?: string | null;
+          /**
+           * Lucide icon name (e.g., "eye", "file-check", "palette", "truck"). See lucide.dev/icons
+           */
+          icon?: string | null;
           id?: string | null;
         }[]
       | null;
@@ -1013,6 +1021,10 @@ export interface Testimonial {
   cityTag?: string | null;
   deliveryStyleTag?: ('standard' | 'hybrid' | 'special-handling' | 'routed')[] | null;
   companyLogo?: (number | null) | Media;
+  /**
+   * Headshot or photo of the person giving the testimonial. Optional.
+   */
+  photo?: (number | null) | Media;
   rating?: number | null;
   /**
    * Show in featured spots (homepage, About page rotation)
@@ -1628,6 +1640,7 @@ export interface CityPagesSelect<T extends boolean = true> {
         ctaText?: T;
         ctaLink?: T;
       };
+  heroImage?: T;
   cityDescription?: T;
   deliveryTypes?:
     | T
@@ -1646,6 +1659,7 @@ export interface CityPagesSelect<T extends boolean = true> {
           | {
               title?: T;
               description?: T;
+              icon?: T;
               id?: T;
             };
       };
@@ -1818,6 +1832,7 @@ export interface TestimonialsSelect<T extends boolean = true> {
   cityTag?: T;
   deliveryStyleTag?: T;
   companyLogo?: T;
+  photo?: T;
   rating?: T;
   featured?: T;
   updatedAt?: T;
