@@ -1,0 +1,707 @@
+[
+  {
+    "id": 266887823551,
+    "path": "/pages/services-page",
+    "target": "/pages/deliver-page"
+  },
+  {
+    "id": 268299239615,
+    "path": "/products/mit-connect",
+    "target": "/products/massachusetts-institute-of-technology-connect"
+  },
+  {
+    "id": 268855705791,
+    "path": "/collections/shopping",
+    "target": "/collections/shop"
+  },
+  {
+    "id": 268933988543,
+    "path": "/products/item-delivery",
+    "target": "/products/campus-delivery"
+  },
+  {
+    "id": 268934086847,
+    "path": "/products/usps-ups-fedex-delivery",
+    "target": "/products/package-drop-off-returns"
+  },
+  {
+    "id": 269609795775,
+    "path": "/products/campus-delivery",
+    "target": "/products/campus-hop"
+  },
+  {
+    "id": 269634961599,
+    "path": "/products/24-pack-of-water",
+    "target": "/products/40-pack-of-water"
+  },
+  {
+    "id": 269776158911,
+    "path": "/products/package-drop-off-returns",
+    "target": "/products/ship-out"
+  },
+  {
+    "id": 308883161305,
+    "path": "/products/copy-of-seaav-athletics",
+    "target": "/products/seaav-athletics-mens"
+  },
+  {
+    "id": 308883357913,
+    "path": "/products/seaav-athletics",
+    "target": "/products/seaav-athletics-womens"
+  },
+  {
+    "id": 364671893721,
+    "path": "/products/grocery-drug-store-subscription",
+    "target": "/products/grocery-subscription"
+  },
+  {
+    "id": 364671992025,
+    "path": "/products/copy-of-flintts-mints",
+    "target": "/products/ripple"
+  },
+  {
+    "id": 365113344217,
+    "path": "/products/baked-305-cookie-dough",
+    "target": "/products/challah"
+  },
+  {
+    "id": 366517879001,
+    "path": "/collections/food",
+    "target": "/collections/grocery"
+  },
+  {
+    "id": 367206858969,
+    "path": "/products/finals-surprise-basket",
+    "target": "/products/valentines-day-basket"
+  },
+  {
+    "id": 367574319321,
+    "path": "/products/grocery",
+    "target": "/products/cvs"
+  },
+  {
+    "id": 367721119961,
+    "path": "/collections/grocery-store",
+    "target": "/collections/grocery-local-store"
+  },
+  {
+    "id": 368104014041,
+    "path": "/pages/paying-unihop-for-goods-and-products",
+    "target": "/pages/venmo-paypal-links"
+  },
+  {
+    "id": 368567025881,
+    "path": "/pages/venmo-paypal-links",
+    "target": "/pages/pay-link"
+  },
+  {
+    "id": 368592322777,
+    "path": "/products/food-truck",
+    "target": "/products/sweets-treats-and-baked-goods"
+  },
+  {
+    "id": 370461376729,
+    "path": "/products/depsi-phantom-collection",
+    "target": "/products/depsi"
+  },
+  {
+    "id": 372619739353,
+    "path": "/products/private-chef-unihop",
+    "target": "https://app.joinmaslo.com/food_order/1649177217791x529774865182621700"
+  },
+  {
+    "id": 372710736089,
+    "path": "/products/amazon",
+    "target": "/products/amazhop"
+  },
+  {
+    "id": 373886386393,
+    "path": "/pages/fulfilled-by-unihop-fbu",
+    "target": "/pages/pre-semester-shopping"
+  },
+  {
+    "id": 374008971481,
+    "path": "/collections/delivery",
+    "target": "/collections/parcel-delivery"
+  },
+  {
+    "id": 374009004249,
+    "path": "/collections/parcel-delivery",
+    "target": "/collections/parcel-delivery-shipping"
+  },
+  {
+    "id": 374820241625,
+    "path": "/pages/pay-link",
+    "target": "/pages/pay-links"
+  },
+  {
+    "id": 374827450585,
+    "path": "/products/ship-out",
+    "target": "/products/ship-a-package"
+  },
+  {
+    "id": 375915053273,
+    "path": "/collections/parcel-delivery-shipping",
+    "target": "/collections/parcel"
+  },
+  {
+    "id": 375915118809,
+    "path": "/collections/grocery-local-store",
+    "target": "/collections/same-day-delivery"
+  },
+  {
+    "id": 375915151577,
+    "path": "/collections/shop",
+    "target": "/collections/unihop-shop"
+  },
+  {
+    "id": 375958241497,
+    "path": "/products/copy-of-homemade-meals",
+    "target": "/products/at-home-sti-tests"
+  },
+  {
+    "id": 375958372569,
+    "path": "/products/at-home-sti-tests",
+    "target": "/products/juna-sti-tests"
+  },
+  {
+    "id": 376000282841,
+    "path": "/products/parcel-hop",
+    "target": "/products/package-delivery"
+  },
+  {
+    "id": 376000315609,
+    "path": "/products/parcel-hop-subscription",
+    "target": "/products/package-delivery-subscription"
+  },
+  {
+    "id": 376000348377,
+    "path": "/products/pre-fall-semester-store-and-delivery",
+    "target": "/products/pre-semester-package-delivery"
+  },
+  {
+    "id": 376008868057,
+    "path": "/pages/%e2%9c%8c%ef%b8%8f%e2%9c%8c%ef%b8%8f",
+    "target": "/pages/pickup-form"
+  },
+  {
+    "id": 376019583193,
+    "path": "/pages/juna",
+    "target": "/pages/juna-register-test"
+  },
+  {
+    "id": 376022761689,
+    "path": "/links",
+    "target": "https://unihop.app/pages/unihop-links"
+  },
+  {
+    "id": 376035999961,
+    "path": "/pages/chat-with-us",
+    "target": "/pages/chat"
+  },
+  {
+    "id": 376104354009,
+    "path": "/products/grocery-subscription",
+    "target": "/products/same-day-subscription"
+  },
+  {
+    "id": 376104386777,
+    "path": "/collections/grocery",
+    "target": "/collections/grocery-delivery"
+  },
+  {
+    "id": 376104419545,
+    "path": "/collections/health-more",
+    "target": "/collections/health-more-delivery"
+  },
+  {
+    "id": 378111885529,
+    "path": "/pages/small-business-delivery",
+    "target": "/pages/local-business-delivery"
+  },
+  {
+    "id": 378114277593,
+    "path": "/products/40-pack-of-water",
+    "target": "/products/large-case-of-water"
+  },
+  {
+    "id": 378283884761,
+    "path": "/cathys-cooking-delights",
+    "target": "https://unihop.app/products/cathys-cooking-delights"
+  },
+  {
+    "id": 378318913753,
+    "path": "/door-qr",
+    "target": "https://calendly.com/d/dn4-yqf-s7g"
+  },
+  {
+    "id": 378441695449,
+    "path": "/products/brunch-your-way",
+    "target": "/products/brunch-your-way-for-you"
+  },
+  {
+    "id": 378441728217,
+    "path": "/products/build-your-own",
+    "target": "/products/brunch-your-way-to-share"
+  },
+  {
+    "id": 378442350809,
+    "path": "/products/brunch-your-way-for-you",
+    "target": "/products/brunch-your-way-for-one"
+  },
+  {
+    "id": 378442383577,
+    "path": "/products/cathys-favorites-for-1",
+    "target": "/products/cathys-favorites-for-one"
+  },
+  {
+    "id": 378442416345,
+    "path": "/products/cathys-favorites",
+    "target": "/products/cathys-favorites-to-share"
+  },
+  {
+    "id": 378453164249,
+    "path": "/products/too-sweet-to-share",
+    "target": "/products/too-sweet"
+  },
+  {
+    "id": 380008333529,
+    "path": "/products/package-delivery-subscription",
+    "target": "/products/package-delivery-bundle"
+  },
+  {
+    "id": 380077211865,
+    "path": "/sweetlichs",
+    "target": "https://unihop.app/products/sweet-lichs"
+  },
+  {
+    "id": 380147564761,
+    "path": "/pages/feedback-and-reviews",
+    "target": "/pages/feedback"
+  },
+  {
+    "id": 380874522841,
+    "path": "/collections/unihop-shop",
+    "target": "/collections/services"
+  },
+  {
+    "id": 383222546649,
+    "path": "/products/hyp",
+    "target": "/products/hyp-sneakers-streetwear"
+  },
+  {
+    "id": 383248302297,
+    "path": "/pages/add-to-home-screen",
+    "target": "/pages/download-app"
+  },
+  {
+    "id": 385215037657,
+    "path": "/pages/delivery-form",
+    "target": "/pages/delivery-portal"
+  },
+  {
+    "id": 385215070425,
+    "path": "/pages/pickup-form",
+    "target": "/pages/pickup-portal"
+  },
+  {
+    "id": 385329758425,
+    "path": "/products/cupcake-box",
+    "target": "/products/mishas-cupcakes-cupcake-box"
+  },
+  {
+    "id": 385329823961,
+    "path": "/products/brownies-bars-more",
+    "target": "/products/mishas-cupcakes-brownies-bars-more"
+  },
+  {
+    "id": 385329856729,
+    "path": "/products/cupcake-assorted-favorites",
+    "target": "/products/mishas-cupcakes-cupcake-assorted-favorites"
+  },
+  {
+    "id": 385329889497,
+    "path": "/products/mallow-sandwhich-box",
+    "target": "/products/sweet-lichs-mallow-sandwhich-box"
+  },
+  {
+    "id": 385329922265,
+    "path": "/products/cookie-box",
+    "target": "/products/sweet-lichs-cookie-box"
+  },
+  {
+    "id": 385329955033,
+    "path": "/products/pies-sampler",
+    "target": "/products/sweet-lichs-pies-sampler"
+  },
+  {
+    "id": 385330020569,
+    "path": "/products/brunch-board",
+    "target": "/products/cathys-cooking-delights-brunch-board"
+  },
+  {
+    "id": 385330053337,
+    "path": "/products/brunch-your-way-for-one",
+    "target": "/products/cathys-cooking-delights-brunch-your-way-for-one"
+  },
+  {
+    "id": 385330086105,
+    "path": "/products/brunch-your-way-to-share",
+    "target": "/products/cathys-cooking-delights-brunch-your-way-to-share"
+  },
+  {
+    "id": 385330118873,
+    "path": "/products/cathys-favorites-for-one",
+    "target": "/products/cathys-cooking-delights-cathys-favorites-for-one"
+  },
+  {
+    "id": 385330151641,
+    "path": "/products/cathys-favorites-to-share",
+    "target": "/products/cathys-cooking-delights-cathys-favorites-to-share"
+  },
+  {
+    "id": 385330184409,
+    "path": "/products/too-sweet",
+    "target": "/products/cathys-cooking-delights-too-sweet"
+  },
+  {
+    "id": 385419051225,
+    "path": "/pages/%e2%9c%8c%ef%b8%8f%e2%9c%8c%ef%b8%8f%e2%9c%8c%ef%b8%8f%e2%9c%8c%ef%b8%8f",
+    "target": "/pages/delivery-portal-hyp"
+  },
+  {
+    "id": 387341910233,
+    "path": "/schedule-portal",
+    "target": "https://unihop.app/pages/scheduling-portal"
+  },
+  {
+    "id": 387399090393,
+    "path": "/pages/package-tracking-form",
+    "target": "/pages/package-tracking-portal"
+  },
+  {
+    "id": 387933339865,
+    "path": "/pages/pickup-portal",
+    "target": "/pages/miami-pickup-portal"
+  },
+  {
+    "id": 387933634777,
+    "path": "/pages/delivery-portal",
+    "target": "/pages/miami-delivery-portal"
+  },
+  {
+    "id": 388107108569,
+    "path": "/pages/meet-the-fluffle",
+    "target": "/pages/about-us"
+  },
+  {
+    "id": 388191879385,
+    "path": "/pages/business-concierge",
+    "target": "/pages/fractional-concierge"
+  },
+  {
+    "id": 388207804633,
+    "path": "/pages/browser-extension",
+    "target": "/pages/shopping-cart-extension"
+  },
+  {
+    "id": 388313055449,
+    "path": "/pages/page",
+    "target": "/pages/anywhere-delivery-portal"
+  },
+  {
+    "id": 388886855897,
+    "path": "/collections/miami-parcel",
+    "target": "/collections/parcel"
+  },
+  {
+    "id": 388886888665,
+    "path": "/collections/miami-big-box-tech-more",
+    "target": "/collections/big-box-tech-more"
+  },
+  {
+    "id": 388886921433,
+    "path": "/collections/miami-supplies",
+    "target": "/collections/supplies"
+  },
+  {
+    "id": 388886954201,
+    "path": "/collections/miami-care-and-beauty",
+    "target": "/collections/care-and-beauty"
+  },
+  {
+    "id": 388886986969,
+    "path": "/collections/miami-retail-delivery",
+    "target": "/collections/retail-delivery"
+  },
+  {
+    "id": 388887052505,
+    "path": "/collections/miami-grocery-delivery",
+    "target": "/collections/grocery-delivery"
+  },
+  {
+    "id": 388887085273,
+    "path": "/collections/miami-same-day-delivery",
+    "target": "/collections/same-day-delivery"
+  },
+  {
+    "id": 388887150809,
+    "path": "/collections/miami-clothing-accessories",
+    "target": "/collections/clothing-accessories"
+  },
+  {
+    "id": 388887183577,
+    "path": "/collections/miami-health-more-delivery",
+    "target": "/collections/health-more-delivery"
+  },
+  {
+    "id": 388887216345,
+    "path": "/collections/miami-occasions",
+    "target": "/collections/occasions"
+  },
+  {
+    "id": 388887249113,
+    "path": "/collections/miami-services",
+    "target": "/collections/services"
+  },
+  {
+    "id": 388896587993,
+    "path": "/pages/unihop-status-page",
+    "target": "/pages/unihop-status"
+  },
+  {
+    "id": 389890900185,
+    "path": "/cities",
+    "target": "https://unihop.app/collections"
+  },
+  {
+    "id": 389923569881,
+    "path": "/pages/pre-semester-shopping",
+    "target": "/pages/pre-semester-shopping-move-in"
+  },
+  {
+    "id": 390010470617,
+    "path": "/pages/dlivery-request",
+    "target": "/pages/delivery-request"
+  },
+  {
+    "id": 390050021593,
+    "path": "/pages/miami-delivery-portal",
+    "target": "/pages/scheduling-portal"
+  },
+  {
+    "id": 390053789913,
+    "path": "/feedback",
+    "target": "https://unihop.app/pages/feedback"
+  },
+  {
+    "id": 392730607833,
+    "path": "/collections/same-day-delivery",
+    "target": "/collections/grocery-shopping"
+  },
+  {
+    "id": 393957310681,
+    "path": "/pages/faq-unihop",
+    "target": "/pages/faq"
+  },
+  {
+    "id": 395047829721,
+    "path": "/qr",
+    "target": "https://forms.zohopublic.com/unihopllc/form/Tabling/formperma/Ezkf1PpEhRDeMcFRk5d9XnpFTNsWbiL2R7CfRSUqijE"
+  },
+  {
+    "id": 397291684057,
+    "path": "/products/walgreens-pharmacy",
+    "target": "/products/prescriptions"
+  },
+  {
+    "id": 398845051097,
+    "path": "/products/seasonings-sweeteners",
+    "target": "/products/verde-market-seasonings-sweetener"
+  },
+  {
+    "id": 398845477081,
+    "path": "/products/reusable-products",
+    "target": "/products/verde-market-reusable-products"
+  },
+  {
+    "id": 398845706457,
+    "path": "/products/beverages-coffee-tea",
+    "target": "/products/verde-market-beverages-coffee-tea"
+  },
+  {
+    "id": 398846623961,
+    "path": "/products/soap-shampoo-conditioner-lotion",
+    "target": "/products/verde-market-soap-shampoo-conditioner-lotion"
+  },
+  {
+    "id": 398847246553,
+    "path": "/products/cbd-wellness",
+    "target": "/products/verde-market-cbd-wellness"
+  },
+  {
+    "id": 398855307481,
+    "path": "/products/eco-living",
+    "target": "/products/verde-market-eco-living"
+  },
+  {
+    "id": 398977106137,
+    "path": "/surf-turf-meat-market",
+    "target": "https://unihop.app/products/surf-turf-meat-market"
+  },
+  {
+    "id": 399129215193,
+    "path": "/verde-market",
+    "target": "https://unihop.app/products/verde-market"
+  },
+  {
+    "id": 401197039833,
+    "path": "/add-a-tip",
+    "target": "https://buy.stripe.com/aEUaF7dup7h242AdQQ"
+  },
+  {
+    "id": 401631641817,
+    "path": "/products/package-delivery",
+    "target": "https://unihop.app/"
+  },
+  {
+    "id": 404550713561,
+    "path": "/home",
+    "target": "https://unihop.app/"
+  },
+  {
+    "id": 404905001177,
+    "path": "/portal",
+    "target": "https://unihop.app/pages/delivery-request-portal"
+  },
+  {
+    "id": 404905099481,
+    "path": "/tracking",
+    "target": "https://unihop.app/pages/live-tracking"
+  },
+  {
+    "id": 405393801433,
+    "path": "/local-delivery",
+    "target": "https://unihop.app/pages/local-business-delivery"
+  },
+  {
+    "id": 408251465945,
+    "path": "/billing-setup",
+    "target": "https://buy.stripe.com/dR6dRj761bxiaqY6oq"
+  },
+  {
+    "id": 410100760793,
+    "path": "/collections/unihop-front-page",
+    "target": "/collections/all"
+  },
+  {
+    "id": 410354909401,
+    "path": "/products/copy-of-foot-locker",
+    "target": "/products/finish-line"
+  },
+  {
+    "id": 414495965401,
+    "path": "/calendar-link",
+    "target": "https://calendly.com/unihop/unihop"
+  },
+  {
+    "id": 415203459289,
+    "path": "/pages/meal-prep-business",
+    "target": "/pages/meal-prep-smb"
+  },
+  {
+    "id": 415214600409,
+    "path": "/hyp-hosted",
+    "target": "https://unihop.app/products/hyp-sneakers-streetwear?rfl=HYPSMB"
+  },
+  {
+    "id": 415269093593,
+    "path": "/create-account",
+    "target": "https://unihop.app/account/register?biz=yes"
+  },
+  {
+    "id": 415290917081,
+    "path": "/dashboard-feedback",
+    "target": "https://unihop.app/pages/dashboard-feedback"
+  },
+  {
+    "id": 416028229849,
+    "path": "/products/startship",
+    "target": "/products/starship"
+  },
+  {
+    "id": 417810874585,
+    "path": "/get-started",
+    "target": "https://unihop.app/pages/delivery-request-portal?page=faq&tab=starting"
+  },
+  {
+    "id": 420230824153,
+    "path": "/barnyard-bagel-co",
+    "target": "https://unihop.app/products/barnyard-bagel-co"
+  },
+  {
+    "id": 421053464793,
+    "path": "/api-docs/enterprise",
+    "target": "https://docs.usenash.com/"
+  },
+  {
+    "id": 422386073817,
+    "path": "/driver",
+    "target": "https://unihop.app/pages/driver-portal"
+  },
+  {
+    "id": 425098838233,
+    "path": "/contact",
+    "target": "https://unihop.app/pages/contact"
+  },
+  {
+    "id": 427629510873,
+    "path": "/schedule-call/kyle",
+    "target": "https://calendar.app.google/VWCa5pvHgUKKK7pT6"
+  },
+  {
+    "id": 428735299801,
+    "path": "/zeya",
+    "target": "https://unihop.app/products/zeya"
+  },
+  {
+    "id": 438777315545,
+    "path": "/facebook",
+    "target": "https://unihop.app/links"
+  },
+  {
+    "id": 438777446617,
+    "path": "/twitter",
+    "target": "https://unihop.app/links"
+  },
+  {
+    "id": 438777577689,
+    "path": "/tiktok",
+    "target": "https://unihop.app/links"
+  },
+  {
+    "id": 438777643225,
+    "path": "/intstagram",
+    "target": "https://unihop.app/links"
+  },
+  {
+    "id": 439283351769,
+    "path": "/zipcodes",
+    "target": "/collections"
+  },
+  {
+    "id": 440364531929,
+    "path": "/vent-box",
+    "target": "/pages/vent-box"
+  },
+  {
+    "id": 454998229209,
+    "path": "/eatsinfull",
+    "target": "/products/sinfull"
+  },
+  {
+    "id": 473953206489,
+    "path": "/pages/dispatch-portal",
+    "target": "/pages/admin-portal"
+  }
+]

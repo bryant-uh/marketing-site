@@ -1,0 +1,264 @@
+{
+  "samples": {
+    "_note": "Three sample pages regenerated against updated brand voice, copywriting, SEO/AEO, and positioning guidelines. All corrections from Brandon's review applied. For final review before regenerating all 37+ pages.",
+    "_corrections_applied": [
+      "Testimonials set to null — no fictional quotes",
+      "SocialProof stats set to empty array — fall back to SiteSettings defaults",
+      "Driver consistency uses 'small pool of familiar drivers' language",
+      "Support described as live chat, not phone",
+      "Branded delivery accurately described (logo on tracking link, business name in SMS — no branded uniforms/nametags)",
+      "FAQ answers use <a href> hyperlinks for pricing, docs, and internal pages",
+      "Segment-aware CTAs that don't assume marketplace switching",
+      "All ctaLink values use /contact (no /business/ prefix)"
+    ],
+
+    "city_page_baton_rouge": {
+      "cityName": "Baton Rouge",
+      "stateName": "Louisiana",
+      "slug": "baton-rouge-louisiana",
+      "hero": {
+        "headline": "Same-Day Delivery for Baton Rouge Businesses",
+        "subheadline": "From catering orders near LSU to retail shipments across Mid City, Baton Rouge businesses need delivery that shows up on time and doesn't eat your margins. UniHop gives you monitored delivery management with no contracts and no minimums.",
+        "ctaText": "Get a Free Quote",
+        "ctaLink": "/contact"
+      },
+      "cityDescription": "<p>Baton Rouge's business corridor stretches from downtown along Government Street through Mid City and out toward the Siegen Lane commercial district, with LSU's campus economy adding steady delivery demand year-round. Restaurants along Perkins Road, florists serving Bocage and Jefferson Place, and retailers near Towne Center all need reliable last-mile delivery — but the gig platforms that dominate the consumer side weren't built for business operations. Missed windows, no-show drivers, and zero accountability add up fast.</p><p>UniHop handles delivery differently. Every order is tracked by a dispatch team available from 5 AM to midnight, seven days a week. If a driver runs late or a route needs rerouting, the team intervenes before it becomes your customer's problem. You choose the delivery style that fits — Standard for cost-effective individual orders, Special Handling for catering and fragile items with a dedicated driver, or Routed for recurring multi-stop schedules with a small pool of familiar drivers who learn your business.</p><p>Coverage extends across the Baton Rouge metro area, including Denham Springs, Gonzales, Zachary, Central, and Baker — plus surrounding rural communities that most delivery services won't reach. Whether you're running daily lunch deliveries downtown or sending furniture across the parish, UniHop keeps it moving.</p>",
+      "deliveryTypes": [
+        {
+          "title": "Restaurant & Catering",
+          "description": "Hot food stays hot. For catering and setup orders, Special Handling assigns a dedicated driver from pickup through delivery.",
+          "icon": "utensils"
+        },
+        {
+          "title": "Retail & E-Commerce",
+          "description": "Same-day delivery for retail orders across Baton Rouge. Real-time GPS tracking and delivery photo confirmation on every order.",
+          "icon": "shopping-bag"
+        },
+        {
+          "title": "Floral & Gifts",
+          "description": "Time-sensitive and fragile deliveries handled with care. Special Handling available for high-value or presentation-critical items.",
+          "icon": "flower"
+        },
+        {
+          "title": "Large Item & Furniture",
+          "description": "SUVs, pickup trucks, cargo vans, and box trucks available. Vehicle and pricing matched to the load.",
+          "icon": "truck"
+        }
+      ],
+      "whyUniHop": {
+        "headline": "Why Baton Rouge Businesses Choose UniHop",
+        "points": [
+          {
+            "title": "Every Delivery Is Monitored",
+            "description": "A dispatch team watches every order from pickup to drop-off, 5 AM to midnight, seven days a week. If something goes sideways, they step in before your customer notices."
+          },
+          {
+            "title": "No Contracts, No Minimums",
+            "description": "Use UniHop when you need it. Scale up for football season, scale down in the summer. No commitment required."
+          },
+          {
+            "title": "Your Brand, Not a Marketplace",
+            "description": "Customers see your business name on the tracking link and in delivery notifications — not a third-party platform logo."
+          },
+          {
+            "title": "Multiple Vehicle Types",
+            "description": "From sedans for small restaurant orders to box trucks for furniture moves. The vehicle matches the job, and pricing reflects the vehicle."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does UniHop deliver in Baton Rouge?",
+          "answer": "Yes. UniHop provides same-day delivery across the Baton Rouge metro area, including Denham Springs, Gonzales, Zachary, Central, and Baker. Coverage extends to surrounding rural communities as well."
+        },
+        {
+          "question": "How much does delivery cost in Baton Rouge?",
+          "answer": "UniHop uses a base fee plus per-mile rate. Pricing varies by delivery style and vehicle type. No contracts, no minimums, no hidden fees. <a href=\"/pricing\">See current rates</a>."
+        },
+        {
+          "question": "How quickly can UniHop pick up an order in Baton Rouge?",
+          "answer": "For ASAP orders, a driver is dispatched within minutes — delivery time depends on distance. For scheduled deliveries, the driver arrives at the requested time. Orders are accepted 24/7."
+        },
+        {
+          "question": "Can UniHop handle catering deliveries with setup?",
+          "answer": "Yes. Special Handling delivery assigns a dedicated driver who handles the order from pickup through delivery and basic placement at the destination. Ideal for catering, events, and presentation-critical orders."
+        },
+        {
+          "question": "Does UniHop assign the same driver for recurring deliveries?",
+          "answer": "For Routed and recurring schedules, a small pool of familiar drivers is assigned to your account — they get to know your business and your customers' expectations. Standard one-off deliveries use the best available driver from the network."
+        }
+      ],
+      "testimonial": null,
+      "seo": {
+        "metaTitle": "Same-Day Delivery in Baton Rouge, LA | UniHop",
+        "metaDescription": "Monitored delivery for Baton Rouge businesses. Dispatch team on every order, no contracts, multiple vehicle types. Get a free quote."
+      },
+      "contentStatus": "ai-generated",
+      "published": true
+    },
+
+    "industry_page_restaurant": {
+      "industryName": "Restaurant",
+      "slug": "restaurant-delivery",
+      "hero": {
+        "headline": "Delivery That Does Your Food Justice",
+        "subheadline": "You put real effort into every plate. The last mile shouldn't undo that. UniHop gives restaurants a delivery partner that treats every order like it matters — because to your customer, it does.",
+        "ctaText": "Get a Free Quote",
+        "ctaLink": "/contact"
+      },
+      "problem": {
+        "headline": "Third-Party Platforms Take Your Margin and Your Customer",
+        "description": "When you hand deliveries to a marketplace like DoorDash or Uber Eats, you lose 15–30% of every order in commission fees. You lose control over how the food arrives. And you lose the customer relationship — they become the platform's customer, not yours. The driver juggling three apps has no reason to care whether your signature dish arrives at the right temperature or whether the sides are right-side up. Meanwhile, if something goes wrong, your customer blames you — not the platform."
+      },
+      "solution": {
+        "headline": "How UniHop Works for Restaurants",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "title": "Tell us what you need",
+            "description": "Share your typical order volume, delivery radius, and any special requirements — catering setup, hot bag needs, rush-hour timing."
+          },
+          {
+            "stepNumber": 2,
+            "title": "Choose the right delivery style",
+            "description": "Standard for high-volume individual orders at the best available rate. Special Handling for catering and presentation-critical orders with a dedicated driver. Routed for recurring daily schedules with a small pool of familiar drivers who learn your operation."
+          },
+          {
+            "stepNumber": 3,
+            "title": "Your customers get a branded experience",
+            "description": "Real-time GPS tracking, SMS updates with your business name, and delivery photo confirmation — with your logo on the tracking link. Your customer sees your brand, not a marketplace."
+          }
+        ]
+      },
+      "differentiators": {
+        "headline": "Why Not Just Use DoorDash or Uber?",
+        "points": [
+          {
+            "title": "No Commission on Orders",
+            "description": "UniHop charges a base fee plus per-mile rate — not a percentage of every order. Your margins stay yours regardless of order size."
+          },
+          {
+            "title": "Someone Is Actually Watching",
+            "description": "A dispatch team monitors every delivery from 5 AM to midnight, seven days a week. If a driver is running late or a route needs adjustment, they handle it before your customer reaches out."
+          },
+          {
+            "title": "Familiar Drivers for Recurring Orders",
+            "description": "For Special Handling and Routed deliveries, a small pool of familiar drivers is assigned to your account. They learn your packaging, your timing, and your standards. Standard deliveries use the best available driver from the network."
+          },
+          {
+            "title": "Your Customer Stays Yours",
+            "description": "No marketplace middleman acquiring your customers through your own delivery channel. Your branding, your communication, your relationship."
+          }
+        ]
+      },
+      "socialProof": {
+        "stats": [],
+        "testimonial": null
+      },
+      "faqs": [
+        {
+          "question": "How does UniHop pricing work for restaurants?",
+          "answer": "UniHop charges a base fee plus per-mile rate — no commission on order value. Pricing varies by delivery style: Standard for cost-effective individual orders, Special Handling for catering with a dedicated driver. <a href=\"/pricing\">See current rates</a>."
+        },
+        {
+          "question": "Can UniHop handle catering orders with setup?",
+          "answer": "Yes. Special Handling delivery assigns a dedicated driver from pickup through delivery and basic placement at the destination. The driver can place items on tables and arrange as directed. For complex setups requiring specialized equipment, confirm requirements in advance."
+        },
+        {
+          "question": "Will the same driver deliver for my restaurant every day?",
+          "answer": "For Routed and recurring schedules, a small pool of familiar drivers is assigned to your account — they get to know your operation over time. For one-off Standard deliveries, the best available driver is dispatched. Both are monitored by the dispatch team."
+        },
+        {
+          "question": "Does UniHop work with restaurant POS systems?",
+          "answer": "UniHop integrates directly with Shopify and offers an API for custom integrations with any platform. <a href=\"https://docs.unihop.app\">See technical documentation</a>, or <a href=\"/contact\">contact us</a> to discuss your POS setup."
+        }
+      ],
+      "finalCta": {
+        "headline": "Ready to Take Back Your Delivery?",
+        "subheadline": "Whether you're replacing a marketplace, supplementing your own drivers, or adding delivery for the first time — get a free quote and see how the numbers work for your restaurant.",
+        "ctaText": "Get a Free Quote",
+        "ctaLink": "/contact"
+      },
+      "seo": {
+        "metaTitle": "Restaurant Delivery Service | UniHop",
+        "metaDescription": "Monitored delivery for restaurants. No commissions, no contracts. Keep your margins and your customer relationships. Get a free quote."
+      },
+      "published": true
+    },
+
+    "comparison_page_doordash": {
+      "competitorName": "DoorDash",
+      "slug": "unihop-vs-doordash",
+      "hero": {
+        "headline": "UniHop vs DoorDash: Built for Businesses, Not Browsing",
+        "subheadline": "DoorDash is a consumer marketplace. UniHop is a delivery management service. Here's what that means for your business."
+      },
+      "comparisonFeatures": [
+        {
+          "feature": "Pricing Model",
+          "unihopValue": "Base fee + per-mile rate. No commission on order value.",
+          "competitorValue": "DoorDash Drive charges per delivery with fees tied to distance and demand. DoorDash Marketplace takes 15–30% commission."
+        },
+        {
+          "feature": "Brand Experience",
+          "unihopValue": "Your business name on the tracking link and in SMS delivery notifications. Your customer sees your brand, not a third-party platform.",
+          "competitorValue": "DoorDash Marketplace: customer sees DoorDash branding. DoorDash Drive: more brand control, but still DoorDash driver experience."
+        },
+        {
+          "feature": "Driver Assignment",
+          "unihopValue": "For Special Handling and Routed deliveries, a small pool of familiar drivers assigned to your account. Standard uses the best available driver from the network.",
+          "competitorValue": "Gig workers accept orders from a queue. No driver consistency between orders."
+        },
+        {
+          "feature": "Order Monitoring",
+          "unihopValue": "Dispatch team monitors every delivery from 5 AM to midnight, 7 days a week. Proactive intervention when issues arise.",
+          "competitorValue": "Automated tracking. Customer support available reactively if you report a problem."
+        },
+        {
+          "feature": "Catering & Setup",
+          "unihopValue": "Special Handling tier includes a dedicated driver for pickup, transport, and basic placement at the destination.",
+          "competitorValue": "DoorDash Drive for Business offers catering delivery. Setup support varies by market and driver availability."
+        },
+        {
+          "feature": "Contracts & Minimums",
+          "unihopValue": "No contracts, no minimums, no setup fees.",
+          "competitorValue": "DoorDash Drive: no contracts for self-service. Enterprise plans may require commitments."
+        },
+        {
+          "feature": "Vehicle Types",
+          "unihopValue": "Sedan, SUV, pickup truck, cargo van, box truck — matched to the delivery.",
+          "competitorValue": "Primarily personal vehicles (sedans, small SUVs). Large-item delivery limited."
+        },
+        {
+          "feature": "Coverage",
+          "unihopValue": "Nationwide US delivery including suburban and rural areas. Growing coverage in select Canadian markets.",
+          "competitorValue": "Available in 900+ US cities. Strongest in urban and suburban markets."
+        }
+      ],
+      "bodyContent": "<h2>When DoorDash Makes Sense</h2><p>DoorDash Marketplace is excellent at one thing: putting your restaurant in front of hungry consumers who are browsing for dinner. If customer acquisition is your primary goal — getting found by people who don't know your restaurant exists — DoorDash's marketplace reach is hard to beat. DoorDash Drive (their white-label delivery API) also offers a solid, no-commitment way to add delivery to your own ordering system.</p><h2>Where UniHop Differs</h2><p>UniHop is built for the business that already has customers and needs reliable delivery operations. The difference shows up in three places: monitoring, consistency, and cost structure.</p><p><strong>Monitoring:</strong> Every UniHop delivery is watched by a dispatch team from 5 AM to midnight. If a driver is running behind or a route goes off track, the team reroutes or reassigns before you or your customer notices. DoorDash's system is automated — if something goes wrong, you contact support after the fact.</p><p><strong>Consistency:</strong> For businesses that need familiar drivers showing up regularly (meal prep routes, daily catering runs, recurring retail shipments), UniHop's Routed delivery style assigns a small pool of dedicated drivers to your account who learn your operation. DoorDash dispatches whoever is available.</p><p><strong>Cost structure:</strong> DoorDash Marketplace charges 15–30% of every order. UniHop charges a base fee plus per-mile rate with no commission on order value. For a restaurant doing $5,000/month in delivery, that commission difference alone can be $750–$1,500/month. <a href=\"/pricing\">See UniHop's current rates</a>.</p><h2>Can You Use Both?</h2><p>Yes — and many businesses do. Use DoorDash Marketplace as a customer acquisition channel (accepting the commission as a marketing cost), and use UniHop for deliveries from your own website, phone orders, and recurring accounts where you want to keep the full margin and the customer relationship.</p><h2>Not Just for Restaurants</h2><p>DoorDash is primarily designed around food delivery. UniHop serves restaurants, but also retailers, florists, bakeries, furniture stores, and any business that needs managed delivery — with vehicle types from sedans to box trucks. Whether you're replacing a marketplace, supplementing in-house drivers, or adding delivery for the first time, the same monitoring and flexibility applies.</p>",
+      "faqs": [
+        {
+          "question": "Is UniHop cheaper than DoorDash for business delivery?",
+          "answer": "For businesses with consistent delivery volume, typically yes. UniHop charges a base fee plus per-mile rate with no commission on order value. DoorDash Marketplace takes 15–30% of each order. The savings grow with order volume and average order size. <a href=\"/pricing\">Compare rates</a>."
+        },
+        {
+          "question": "Can I use UniHop and DoorDash together?",
+          "answer": "Yes. Many businesses use DoorDash Marketplace for customer acquisition and UniHop for their own direct orders, recurring routes, and high-value deliveries where they want full margin and brand control."
+        },
+        {
+          "question": "Does UniHop provide consistent drivers?",
+          "answer": "For Routed and recurring delivery schedules, a small pool of familiar drivers is assigned to your account — they get to know your business over time. For one-off Standard deliveries, UniHop selects the best available driver from the network. Both are monitored by the dispatch team."
+        },
+        {
+          "question": "How does UniHop monitoring compare to DoorDash tracking?",
+          "answer": "DoorDash provides automated GPS tracking. UniHop adds a human dispatch team that actively monitors every delivery from 5 AM to midnight and intervenes proactively — reassigning drivers, adjusting routes, or contacting recipients before problems reach you."
+        }
+      ],
+      "seo": {
+        "metaTitle": "UniHop vs DoorDash for Delivery | UniHop",
+        "metaDescription": "Compare UniHop and DoorDash for business delivery. No commissions, monitored orders, dedicated drivers available. See the full comparison."
+      },
+      "published": true
+    }
+  }
+}

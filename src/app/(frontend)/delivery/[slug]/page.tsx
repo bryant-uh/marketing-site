@@ -75,6 +75,7 @@ async function getCityPage(slug: string) {
   const payload = await getPayload({ config })
   const result = await payload.find({
     collection: 'city-pages',
+    depth: 1,
     where: { slug: { equals: slug }, published: { equals: true } },
     limit: 1,
   })
@@ -91,6 +92,7 @@ async function getTestimonial(cityName: string) {
   // Try city-tagged first, fall back to any featured testimonial
   const cityResult = await payload.find({
     collection: 'testimonials',
+    depth: 1,
     where: { cityTag: { equals: cityName } },
     limit: 1,
   })
@@ -98,6 +100,7 @@ async function getTestimonial(cityName: string) {
 
   const featuredResult = await payload.find({
     collection: 'testimonials',
+    depth: 1,
     where: { featured: { equals: true } },
     limit: 1,
   })
@@ -144,9 +147,7 @@ export default async function CityPage({ params }: Args) {
   const testimonial = await getTestimonial(page.cityName as string)
 
   const heroImage = (page as any).heroImage
-  const heroImageUrl = heroImage?.url ?? heroImage?.filename
-    ? `/api/media/file/${heroImage.filename}`
-    : null
+  const heroImageUrl = heroImage?.url ?? (heroImage?.filename ? `/media/${heroImage.filename}` : null)
 
   // Grid column count: 4→2×2, 3→3col, 6→3×2
   const dtCount = deliveryTypes.length
@@ -170,7 +171,7 @@ export default async function CityPage({ params }: Args) {
   // Testimonial photo
   const testimonialPhoto = (testimonial as any)?.photo
   const testimonialPhotoUrl = testimonialPhoto?.url ?? (testimonialPhoto?.filename
-    ? `/api/media/file/${testimonialPhoto.filename}`
+    ? `/media/${testimonialPhoto.filename}`
     : null)
 
   return (
@@ -189,10 +190,10 @@ export default async function CityPage({ params }: Args) {
               src={heroImageUrl}
               alt={`Delivery in ${page.cityName}`}
               fill
-              className="object-cover opacity-20"
+              className="object-cover opacity-45"
               priority
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-[var(--color-uh-blue)]/80 to-[var(--color-uh-blue)]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-[var(--color-uh-blue)]/45 via-[var(--color-uh-blue)]/60 to-[var(--color-uh-blue)]/78" />
           </div>
         )}
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />

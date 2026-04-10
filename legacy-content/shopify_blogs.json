@@ -1,0 +1,54 @@
+[
+  {
+    "id": 97843314905,
+    "handle": "delivery-driver",
+    "title": "Delivery Driver",
+    "updated_at": "2025-07-30T16:46:45-04:00",
+    "commentable": "no",
+    "feedburner": "",
+    "feedburner_location": null,
+    "created_at": "2025-05-22T11:27:03-04:00",
+    "template_suffix": "blogs-driver",
+    "tags": "catering, driver, food, big and bulky, cargo van, furniture, trucks",
+    "admin_graphql_api_id": "gid://shopify/Blog/97843314905"
+  },
+  {
+    "id": 94862868697,
+    "handle": "delivery-for-business",
+    "title": "Delivery For Business Blog",
+    "updated_at": "2025-05-22T11:35:33-04:00",
+    "commentable": "no",
+    "feedburner": "",
+    "feedburner_location": null,
+    "created_at": "2024-10-29T14:41:50-04:00",
+    "template_suffix": "blog-delivery-for-busines",
+    "tags": "UniHop Delivery Solutions, Customer Experience, Enhance Business Services, Local Delivery, Small Business Tips, Customer Satisfaction, Guaranteed Delivery Service, Reliable Delivery Solutions, Secure Package Delivery, UniHop Dispatch Technology, Customer-Centric Delivery Service, Flexible Delivery Options, Local Delivery for Small Businesses, Small Business Logistics",
+    "admin_graphql_api_id": "gid://shopify/Blog/94862868697"
+  },
+  {
+    "id": 94865653977,
+    "handle": "shopping",
+    "title": "Shopping Blog",
+    "updated_at": "2025-03-08T18:12:05-05:00",
+    "commentable": "no",
+    "feedburner": "",
+    "feedburner_location": null,
+    "created_at": "2024-10-29T18:39:31-04:00",
+    "template_suffix": "blogs-shopping",
+    "tags": "Convenience, Everyday Essentials Delivery, Fast and Reliable Delivery, On-Demand Delivery Service, Same-Day Delivery, fedex, online shopping, returns, ups, usps",
+    "admin_graphql_api_id": "gid://shopify/Blog/94865653977"
+  },
+  {
+    "id": 94865686745,
+    "handle": "transporting-large-items-moving",
+    "title": "Transporting Large Items & Furniture Blog",
+    "updated_at": "2025-03-08T18:11:48-05:00",
+    "commentable": "no",
+    "feedburner": "",
+    "feedburner_location": null,
+    "created_at": "2024-10-29T18:39:50-04:00",
+    "template_suffix": "blogs-transporting",
+    "tags": "furniture, trucks, moving, storage, vans, big and bulky, cargo van, dolly, local shopping, online shopping, cargo vans, donations, mattress, spring cleaning",
+    "admin_graphql_api_id": "gid://shopify/Blog/94865686745"
+  }
+]

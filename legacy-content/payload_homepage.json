@@ -1,0 +1,184 @@
+{
+  "hero": {
+    "headline": "Stop Losing Customers to Bad Delivery",
+    "subheadline": "Your customers expect fast, reliable, friendly delivery. UniHop delivers it—without destroying your margin. Scale your delivery operation nationwide, powered by dedicated drivers and human dispatch.",
+    "ctaText": "Get a Free Quote",
+    "ctaLink": "/business/contact",
+    "secondaryCtaText": "See How It Works",
+    "secondaryCtaLink": "/business/how-it-works"
+  },
+  "trustBar": {
+    "stats": [
+      {
+        "value": "4.98/5",
+        "label": "Average Delivery Rating"
+      },
+      {
+        "value": "100%",
+        "label": "Pickup Completion Rate"
+      },
+      {
+        "value": "24/7/365",
+        "label": "Always Available"
+      },
+      {
+        "value": "All 50 States",
+        "label": "Nationwide Coverage"
+      }
+    ]
+  },
+  "problemSection": {
+    "headline": "Delivery Shouldn't Cost You More Than It Makes",
+    "description": "Businesses are caught between impossible choices: use expensive gig platforms that eat 15-30% of your margin, hire drivers you can't afford, or risk delivering a bad experience that damages your brand. Your customers deserve better. So do you.",
+    "painPoints": [
+      {
+        "title": "Platform Commissions Are Destroying Your Margin",
+        "description": "DoorDash Drive, Uber Direct, and similar platforms keep 15-30% of every order. That's profit that should stay in your business—not theirs."
+      },
+      {
+        "title": "Unreliable Gig Drivers Hurt Your Brand",
+        "description": "Random drivers with no accountability lead to late deliveries, wrong orders, and bad reviews. Your customers blame you, not the platform."
+      },
+      {
+        "title": "You Have No Visibility or Control",
+        "description": "When you outsource delivery to a gig platform, you lose sight of the experience your customers receive and can't fix problems in real time."
+      }
+    ]
+  },
+  "solutionSection": {
+    "headline": "A Better Way to Deliver",
+    "subheadline": "UniHop puts you in control. Dedicated drivers, transparent pricing, and human dispatch—so your customers get a great experience and your business keeps the margin.",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "Tell Us Your Needs",
+        "description": "Share your delivery volume, service area, vehicle requirements, and customer expectations. No guessing, no one-size-fits-all."
+      },
+      {
+        "stepNumber": 2,
+        "title": "We Build Your Plan",
+        "description": "Our team designs a custom delivery operation for your business—the right vehicles, the right coverage, the right pricing. You get a proposal within 24 hours."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Your Customers Win",
+        "description": "Dedicated professional drivers deliver fast, friendly service under your brand. You keep the margin. Your customers come back. Everyone's happy."
+      }
+    ]
+  },
+  "industriesSection": {
+    "headline": "Built for Every Local Business",
+    "subheadline": "Whether you're a restaurant, florist, or furniture store—UniHop scales to your industry.",
+    "industries": [
+      {
+        "name": "Restaurants & Catering",
+        "slug": "restaurant",
+        "shortDescription": "Food arrives hot, fresh, and on time. No delivery mishaps. No lost sales."
+      },
+      {
+        "name": "Florists & Gifts",
+        "slug": "florist",
+        "shortDescription": "Delicate deliveries handled with care. Same-day service. Happy customers."
+      },
+      {
+        "name": "Retail & E-Commerce",
+        "slug": "retail",
+        "shortDescription": "Reliable same-day and next-day delivery. Your brand on every drop-off."
+      },
+      {
+        "name": "Grocery & Food Service",
+        "slug": "grocery",
+        "shortDescription": "Temperature-controlled transport. Fast delivery. Fresh goods guaranteed."
+      },
+      {
+        "name": "Furniture & Large Items",
+        "slug": "furniture",
+        "shortDescription": "Heavy goods delivered safely. Professional handling. White-glove service available."
+      },
+      {
+        "name": "Pharmacies & Health",
+        "slug": "pharmacy",
+        "shortDescription": "Secure, discreet delivery. Compliance-ready. Your customers get what they need, fast."
+      },
+      {
+        "name": "Catering",
+        "slug": "catering",
+        "shortDescription": "Event-ready delivery. Timing is everything. We deliver on schedule, every time."
+      }
+    ]
+  },
+  "differentiators": {
+    "headline": "Why UniHop Wins",
+    "points": [
+      {
+        "title": "Dedicated Professional Drivers",
+        "description": "Not random gig workers. Your customers meet the same friendly faces. Your drivers know your business.",
+        "icon": "shield-check"
+      },
+      {
+        "title": "Human-Monitored Dispatch",
+        "description": "Real people optimize routes, solve problems, and keep deliveries on track—not just an algorithm.",
+        "icon": "users"
+      },
+      {
+        "title": "No Surge Pricing",
+        "description": "Transparent, predictable costs. Bad weather, peak hours, high demand—your prices stay the same.",
+        "icon": "trending-flat"
+      },
+      {
+        "title": "Flexible Vehicles",
+        "description": "Bicycles to box trucks. Scale up for busy seasons, scale down when you don't need it. No long-term contracts or minimums.",
+        "icon": "truck"
+      },
+      {
+        "title": "White-Label Delivery",
+        "description": "Your brand. Your experience. Your customer relationships. We handle the logistics, you keep the loyalty.",
+        "icon": "gift"
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "UniHop cut our delivery costs by 40% compared to DoorDash Drive. Our customers didn't notice the change—they just kept getting great service. That's the point.",
+      "author": "Maria Chen",
+      "company": "Chen's Kitchen",
+      "industry": "Restaurant"
+    },
+    {
+      "quote": "We switched from a gig platform because deliveries were unpredictable. UniHop's dedicated drivers know our customers and our service standard. It shows.",
+      "author": "James Rodriguez",
+      "company": "Blooms & Stems",
+      "industry": "Florist"
+    },
+    {
+      "quote": "As a furniture retailer, we need drivers who care about our products. UniHop's team treats every delivery like it's their own business. That's why we choose them.",
+      "author": "Sarah Mitchell",
+      "company": "Mitchell Home Furnishings",
+      "industry": "Furniture"
+    }
+  ],
+  "citiesSection": {
+    "headline": "Delivering Across America",
+    "subheadline": "Available nationwide—all 50 states. Here are some of our thriving markets.",
+    "featuredCities": [
+      "baton-rouge-louisiana",
+      "chicago-illinois",
+      "miami-florida",
+      "san-francisco-california",
+      "houston-texas",
+      "new-york-newyork",
+      "atlanta-georgia",
+      "las-vegas-nevada"
+    ]
+  },
+  "finalCta": {
+    "headline": "Ready to Upgrade Your Delivery?",
+    "subheadline": "Get a free quote in 24 hours. No long-term contracts. No minimums. Just better delivery.",
+    "ctaText": "Get a Free Quote",
+    "ctaLink": "/business/contact"
+  },
+  "seo": {
+    "metaTitle": "UniHop | B2B Delivery for Local Businesses",
+    "metaDescription": "Reliable last-mile delivery for restaurants, florists, retail, and more. No platform fees. Dedicated drivers. All 50 states."
+  }
+}

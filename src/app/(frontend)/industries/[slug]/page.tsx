@@ -19,6 +19,7 @@ async function getIndustryPage(slug: string) {
   const payload = await getPayload({ config })
   const result = await payload.find({
     collection: 'industry-pages',
+    depth: 1,
     where: { slug: { equals: slug }, published: { equals: true } },
     limit: 1,
   })
@@ -48,37 +49,6 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   }
 }
 
-const heroImages: Record<string, { src: string; alt: string }> = {
-  'restaurant-delivery': {
-    src: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1400&q=80',
-    alt: 'Fresh restaurant dishes ready for delivery',
-  },
-  'florist-delivery': {
-    src: 'https://images.unsplash.com/photo-1487530811015-780d7e9e3a7e?w=1400&q=80',
-    alt: 'Beautiful flower arrangement for delivery',
-  },
-  'retail-delivery': {
-    src: 'https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=1400&q=80',
-    alt: 'Retail packages ready for same-day delivery',
-  },
-  'grocery-delivery': {
-    src: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=1400&q=80',
-    alt: 'Fresh groceries packed for delivery',
-  },
-  'furniture-delivery': {
-    src: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1400&q=80',
-    alt: 'Modern furniture in a living room',
-  },
-  'pharmacy-delivery': {
-    src: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=1400&q=80',
-    alt: 'Pharmacy medications ready for delivery',
-  },
-  'catering-delivery': {
-    src: 'https://images.unsplash.com/photo-1555244162-803834f70033?w=1400&q=80',
-    alt: 'Catering spread for an event',
-  },
-}
-
 export default async function IndustryPage({ params }: Args) {
   const { slug } = await params
   const [page, settings] = await Promise.all([getIndustryPage(slug), getSiteSettings()])
@@ -97,6 +67,15 @@ export default async function IndustryPage({ params }: Args) {
   }
 
   const relatedCities = (page.relatedCities as any[] | undefined) ?? []
+  const heroImage = page.hero?.heroImage
+  const heroImageUrl =
+    heroImage && typeof heroImage === 'object'
+      ? (heroImage.url ?? (heroImage.filename ? `/api/media/file/${heroImage.filename}` : null))
+      : null
+  const heroImageAlt =
+    heroImage && typeof heroImage === 'object' && heroImage.alt
+      ? heroImage.alt
+      : `${page.industryName} delivery`
 
   return (
     <>
@@ -107,12 +86,12 @@ export default async function IndustryPage({ params }: Args) {
 
       {/* ── Hero ── */}
       <section className="uh-hero-gradient relative overflow-hidden text-white py-20 px-4 min-h-[380px] flex items-center">
-        {heroImages[slug] && (
+        {heroImageUrl && (
           <Image
-            src={heroImages[slug].src}
-            alt={heroImages[slug].alt}
+            src={heroImageUrl}
+            alt={heroImageAlt}
             fill
-            className="object-cover opacity-[0.12]"
+            className="object-cover opacity-[0.18]"
             priority
             sizes="100vw"
           />

@@ -1,0 +1,57 @@
+[
+  {
+    "id": 158046159065,
+    "name": "Pre(UNI-94)Fix : Republish when UNI-94 breaks",
+    "created_at": "2026-03-05T10:57:57-05:00",
+    "updated_at": "2026-03-05T11:01:01-05:00",
+    "role": "unpublished",
+    "theme_store_id": 887,
+    "previewable": true,
+    "processing": false,
+    "admin_graphql_api_id": "gid://shopify/Theme/158046159065"
+  },
+  {
+    "id": 125889052863,
+    "name": "AVADA SEO Backup Assets - DO NOT REMOVE",
+    "created_at": "2021-08-06T19:08:29-04:00",
+    "updated_at": "2024-08-20T01:17:41-04:00",
+    "role": "unpublished",
+    "theme_store_id": null,
+    "previewable": false,
+    "processing": false,
+    "admin_graphql_api_id": "gid://shopify/Theme/125889052863"
+  },
+  {
+    "id": 131339256025,
+    "name": "2.0 THEME",
+    "created_at": "2022-03-10T22:10:05-05:00",
+    "updated_at": "2026-03-05T12:55:22-05:00",
+    "role": "unpublished",
+    "theme_store_id": 887,
+    "previewable": true,
+    "processing": false,
+    "admin_graphql_api_id": "gid://shopify/Theme/131339256025"
+  },
+  {
+    "id": 151113564377,
+    "name": "06/26/2025",
+    "created_at": "2025-06-26T14:55:57-04:00",
+    "updated_at": "2025-06-26T14:56:09-04:00",
+    "role": "unpublished",
+    "theme_store_id": 887,
+    "previewable": true,
+    "processing": false,
+    "admin_graphql_api_id": "gid://shopify/Theme/151113564377"
+  },
+  {
+    "id": 158017880281,
+    "name": "UNI-94 fix (RC's Duplicate)",
+    "created_at": "2026-03-04T10:41:23-05:00",
+    "updated_at": "2026-04-03T17:33:06-04:00",
+    "role": "main",
+    "theme_store_id": 887,
+    "previewable": true,
+    "processing": false,
+    "admin_graphql_api_id": "gid://shopify/Theme/158017880281"
+  }
+]

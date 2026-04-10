@@ -1,0 +1,67 @@
+[
+  {
+    "id": 410056622297,
+    "handle": "avada-best-sellers",
+    "title": "AVADA - Best Sellers",
+    "updated_at": "2026-01-22T08:37:21-05:00",
+    "body_html": null,
+    "published_at": null,
+    "sort_order": "best-selling",
+    "template_suffix": null,
+    "disjunctive": false,
+    "rules": [
+      {
+        "column": "variant_price",
+        "relation": "greater_than",
+        "condition": "0"
+      },
+      {
+        "column": "variant_inventory",
+        "relation": "greater_than",
+        "condition": "0"
+      }
+    ],
+    "published_scope": "web",
+    "admin_graphql_api_id": "gid://shopify/Collection/410056622297"
+  },
+  {
+    "id": 408376180953,
+    "handle": "globofilter-best-selling-products-index",
+    "title": "Smart Products Filter Index - Do not delete",
+    "updated_at": "2026-01-22T08:37:21-05:00",
+    "body_html": null,
+    "published_at": null,
+    "sort_order": "best-selling",
+    "template_suffix": null,
+    "disjunctive": true,
+    "rules": [
+      {
+        "column": "variant_price",
+        "relation": "greater_than",
+        "condition": "-9999"
+      }
+    ],
+    "published_scope": "web",
+    "admin_graphql_api_id": "gid://shopify/Collection/408376180953"
+  },
+  {
+    "id": 410845806809,
+    "handle": "tobi-collection",
+    "title": "Tobi Collection",
+    "updated_at": "2026-01-22T08:37:21-05:00",
+    "body_html": null,
+    "published_at": null,
+    "sort_order": "best-selling",
+    "template_suffix": null,
+    "disjunctive": false,
+    "rules": [
+      {
+        "column": "variant_price",
+        "relation": "greater_than",
+        "condition": "0"
+      }
+    ],
+    "published_scope": "web",
+    "admin_graphql_api_id": "gid://shopify/Collection/410845806809"
+  }
+]
