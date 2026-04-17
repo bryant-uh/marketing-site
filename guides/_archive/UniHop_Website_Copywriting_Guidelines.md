@@ -23,7 +23,7 @@ Before publishing any claim on the website, it must pass this test:
 
 | Claim Type | Rule | Example |
 |---|---|---|
-| **Factual claim** | Must be verifiable and current | "Orders accepted 24/7" — Yes. "24/7 dispatch team" — No, dispatch is 5 AM–midnight |
+| **Factual claim** | Must be verifiable and current | "Orders accepted and deliveries available 24/7" — Yes. "24/7 dispatch team" — No, dispatch is 5 AM–midnight |
 | **Statistical claim** | Must come from real data, with a source | "4.98/5 customer rating" — Yes, from verified reviews. Include sample size when possible |
 | **Capability claim** | Must be true for the service tier described | "Dedicated drivers" — True for Special Handling and Routed, NOT for Standard |
 | **Speed claim** | Must reflect realistic timelines, not best-case outliers | "Same-day delivery" — Yes. "60-second pickup" — No |
@@ -107,6 +107,21 @@ Many of UniHop's strengths are real — but they apply to specific delivery styl
 | API integration | Any platform | — (docs at docs.unihop.app) |
 
 **When in doubt, qualify.** It's always better to say "For Special Handling orders, you get a dedicated driver" than to imply all orders work that way.
+
+### 1.3A CTA Strategy
+
+When self-serve signup is a real path, website copy should not imply that talking to sales is the only way to get started.
+
+**Default recommendation:** If the design supports it, use one primary CTA and one secondary CTA.
+
+- **Self-serve-friendly pages** (homepage hero, city pages, many industry pages, pricing page):
+  - Primary: "Create Account" or "Start on the Portal"
+  - Secondary: "Talk to Sales" or "Get a Free Quote"
+- **Higher-consideration or more complex pages** (enterprise, routed programs, white-label, integrations, larger accounts):
+  - Primary: "Talk to Sales" or "Get a Free Quote"
+  - Secondary: "Create Account"
+
+**Rule:** Do not force every visitor into a sales conversation if portal signup is a legitimate option. Keep a consultative path visible for prospects who want planning help, approval guidance, or rollout support.
 
 ### 1.4 On Using Volume and Size Statistics
 
@@ -215,10 +230,11 @@ UniHop is a nationwide service that delivers across the United States — includ
 ### 3.1 What You CAN Say About a City
 
 - **Geographic facts:** Neighborhoods, business districts, surrounding areas we serve. "We serve the greater Nashville area, including Franklin, Brentwood, and Murfreesboro."
-- **Driver availability:** "Drivers are available 24/7 in [City]." (If true — confirm coverage exists.)
+- **Driver availability:** "Deliveries are available 24/7 in [City]." (If true — confirm coverage exists.)
 - **Service coverage:** "Same-day delivery across [City] and the surrounding metro area."
+- **Broader reach beyond the core city:** It is accurate and often helpful to mention that UniHop is not limited to the core city or a tight delivery radius. City pages can make clear that businesses may use UniHop for surrounding areas, rural communities, and longer-distance routes when needed.
 - **Industry relevance:** If the city has notable industries, mention them. "Nashville's thriving restaurant and hospitality scene makes reliable delivery essential." (This is a factual observation, not a claim about UniHop.)
-- **Logistical context:** Traffic patterns, sprawl, weather challenges — things that make delivery harder and UniHop more valuable. "Austin's growing sprawl means delivery windows matter. Our dispatch team accounts for traffic patterns across I-35 and MoPac corridors."
+- **Logistical context:** Traffic patterns, sprawl, weather challenges — things that make delivery harder and UniHop more valuable. Highway names and corridor references are optional, not required. Only use them when local businesses would actually refer to the city that way.
 
 ### 3.2 What You CANNOT Say About a City
 
@@ -234,20 +250,16 @@ UniHop is a nationwide service that delivers across the United States — includ
 **Hero section:**
 - Headline: "Same-Day Delivery for [City] Businesses" (or a variation)
 - Subheadline: 1-2 sentences about what businesses in this city need from delivery. Focus on the business problem, not UniHop features.
-- CTA: "Get a Free Quote"
+- CTA: Use the CTA that matches buyer readiness. "Create Account" works well for self-serve-friendly city pages. "Get a Free Quote" or "Talk to Sales" is better when the page is aimed at more consultative buying. If the design supports two CTAs, pair portal signup with a sales CTA.
 
-**City description (2-3 paragraphs) — SEO + readability approach:**
-
-All paragraphs are kept in the HTML for SEO (search engines and AI crawlers read the full text). The template visually differentiates them so human readers don't hit a wall of text:
-- Paragraph 1 is styled larger (text-xl) — this is the hook. Write it as a strong standalone statement a skimmer can absorb in 2 seconds.
-- Paragraphs 2–3 are normal body size and provide the supporting detail for readers who want more.
-
-Content for each paragraph:
-- Paragraph 1: The delivery challenge in this city (geography, traffic, growth, industry mix). Make it vivid and specific — this is what the skimmer sees.
-- Paragraph 2: How UniHop addresses it (monitoring, flexibility, coverage area)
-- Paragraph 3: Specific neighborhoods or areas served (shows geographic knowledge without overclaiming)
-
-**Variation requirement:** Each city description must have at least 3 city-specific details (neighborhood names, business districts, highways, industry references). Do not just swap the city name into a template.
+**City description (2-3 paragraphs):**
+- Paragraph 1: The delivery challenge in this city (geography, traffic, growth, industry mix)
+- Paragraph 2: How UniHop addresses it (live order monitoring, flexibility, delivery optimization, real-time feedback support, coverage area, 24/7 availability)
+- Paragraph 3: Specific neighborhoods or areas served, written as examples rather than limits
+- **Variation requirement:** Each city description must have at least 3 city-specific details (neighborhood names, business districts, well-known suburbs, industry references, and optionally a highway or two if locally meaningful). Do not just swap the city name into a template.
+- **Coverage wording rule:** When listing neighborhoods, suburbs, or nearby cities, frame them as examples rather than boundaries. Prefer wording like "serving [City] and surrounding areas, including ..." or "... and more."
+- **Delivery radius rule:** City pages should not accidentally imply a tight delivery radius. It is acceptable to state or strongly imply that UniHop can deliver beyond the immediate metro, including rural areas and longer-distance routes, with pricing increasing based on distance.
+- **Local language rule:** Do not force hyperlocal terminology. Only mention a corridor, district nickname, or highway if it is commonly used by local businesses or would sound natural to someone in that market.
 
 **Delivery types section:**
 - Use defaults from SiteSettings unless there's a city-specific override
@@ -255,7 +267,7 @@ Content for each paragraph:
 
 **Why UniHop section:**
 - 3-4 differentiators, focused on the business value
-- Pull from messaging pillars: monitoring, flexibility, operational relief, coverage
+- Pull from messaging pillars: live order monitoring, delivery optimization, real-time feedback support, flexibility, operational relief, coverage
 - Keep these relatively consistent across cities (minor variations okay)
 
 **FAQ section (3-5 questions):**
@@ -263,6 +275,7 @@ Content for each paragraph:
 - Answers must be concise and direct (these are extracted by AI assistants)
 - The pricing FAQ should say: "UniHop B2B pricing is a base fee plus per-mile rate. Exact pricing depends on delivery style, distance, and region. [See our pricing for details.]"
 - Speed FAQ should describe factors, not promise times: "Delivery time depends on distance and whether your order is scheduled or ASAP. For ASAP orders, a driver is dispatched within minutes. For scheduled orders, drivers arrive at the requested time."
+- Do not default to an "after hours" FAQ just because 24/7/365 availability is true. Use that angle only when the page is specifically about late-night, overnight, bakery, or other time-sensitive operating patterns where the question is genuinely likely.
 - **Never put specific dollar amounts in city page FAQs**
 
 ### 3.4 City Page Don'ts (Quick Reference)
@@ -374,46 +387,35 @@ Before publishing any FAQ, verify:
 ### 7.1 Claims That Are Always Safe
 
 These claims are universally true for UniHop and can be used freely:
+- Nationwide delivery coverage across the US, 24/7/365
+- Live order monitoring from pickup to doorstep
 - Orders accepted 24/7/365
 - Dispatch team monitoring from 5 AM to midnight, 7 days a week
 - Real-time GPS tracking on every delivery
-- SMS status updates throughout delivery (texts come from a UniHop number but content is branded to the business)
+- SMS status updates throughout delivery
 - Delivery photo confirmation on arrival
-- Customers can see the merchant's logo on the tracking link
+- Delivery optimization to help set orders up for success
+- Real-time feedback support through the delivery
 - No contracts required
 - No minimum order requirements
 - Available nationwide across the US (and growing coverage in Canada)
 - Multiple vehicle types available (sedan, SUV, pickup, cargo van, box truck)
 - No surge pricing
-- Live chat support during dispatch hours (5 AM–midnight). NOTE: UniHop does not currently offer phone support — support is via live chat only
+- Live support during dispatch hours (5 AM–midnight)
 - Dedicated account manager available
 - Shopify integration
 - API for custom integrations (docs.unihop.app)
 - No setup fees
 
-### 7.1.1 Branded Delivery Experience (What's Actually True)
-
-The delivery experience is branded to the business in these specific ways:
-- **Tracking link:** Merchants can display their logo on the customer-facing tracking page
-- **SMS notifications:** Texts are sent from a UniHop number, but the message content is branded with the business name
-- **Delivery communication:** Customers see the merchant's name, not UniHop's, in delivery updates
-
-What is NOT currently true (do not claim):
-- Drivers do not wear branded uniforms, nametags, or merchant-specific apparel (this is a service being explored but not available yet)
-- Delivery vehicles are not branded with the merchant's logo
-- The tracking page shows the merchant's logo but the URL is still a UniHop domain
-
-**Rule:** Say "Your brand on the tracking link and delivery notifications" — don't say "fully branded delivery experience" or imply drivers represent the merchant's brand visually.
-
 ### 7.2 Claims That Require Qualification
 
 These are true in specific contexts and must be qualified:
-- "Dedicated drivers" → Specify: for Special Handling and Routed orders. Even then, it's a small pool of familiar drivers (2-3) assigned to the account, not a single guaranteed driver every time. Say "familiar drivers assigned to your account" or "a small pool of drivers who know your business" — not "the same driver every time"
-- "Consistent drivers who know your business" → Specify: for recurring routed deliveries. Frame as reliability, not a guarantee of one specific person
+- "Dedicated drivers" → Specify: for Special Handling and Routed orders
+- "Consistent drivers who know your business" → Specify: for recurring routed deliveries
 - "Catering setup" → Specify: basic placement, for Special Handling orders
 - "Same-day delivery" → True, but don't promise a specific timeframe — delivery time depends on distance
 - "Nationwide coverage" → True in the US; Canada coverage is growing but limited. Say "US and select Canadian markets"
-- "24/7" → Orders are accepted 24/7, but human dispatch is 5 AM–midnight. Be specific about which is which
+- "24/7" → Orders are accepted and deliveries are available 24/7, but human dispatch is 5 AM–midnight. Be specific about which is which, and lead with coverage, live monitoring, and 24/7 availability on most marketing pages.
 - "Dedicated account manager" → Currently available to all accounts but may become limited to higher-volume clients
 
 ### 7.3 Claims That Are Prohibited
@@ -466,7 +468,7 @@ UniHop routes Standard and some Hybrid deliveries through third-party courier ne
 
 ### 7.6 Testimonial Architecture
 
-**Approach:** Use a separate Testimonials collection in Payload CMS rather than hardcoding testimonials per page. Each testimonial should have:
+**Recommendation:** Create a separate Testimonials collection in Payload CMS rather than hardcoding testimonials per page. Each testimonial should have:
 - Quote text
 - Author name, title, company
 - Industry tags (restaurant, retail, floral, bakery, meal prep, etc.)
@@ -478,109 +480,7 @@ Pages then pull testimonials by tag — a city page shows testimonials tagged wi
 
 Benefits over hardcoding: easier to maintain, testimonials appear on multiple relevant pages, fresh social proof as new testimonials are added, and if a customer relationship ends, removing their testimonial updates all pages at once.
 
-**For JSON content files:** Leave the testimonial field as `null` or omit it entirely unless populating with a verified, real testimonial. Do NOT write fictional testimonials — even as placeholders. The Testimonials collection will supply these once built. Until then, pages simply won't show a testimonial section, which is better than showing a fake one.
-
-### 7.6.1 Social Proof Stats (Site Settings vs. Per-Page)
-
-SiteSettings in Payload includes a `trustStats` array with default stats (e.g., "4.98/5 Average Driver Rating", "100% Pickup Rate"). These are displayed site-wide and on individual pages as defaults.
-
-**Rule for JSON content files:** Do NOT include `socialProof.stats` in page JSON unless the page needs different stats than the site-wide defaults. If the stats are the same as SiteSettings, leave the `stats` array empty or omit it so the front-end falls back to defaults. Only populate per-page stats when a specific industry or city has unique, verifiable metrics that differ from the global ones.
-
-### 7.6.2 Hyperlinks in Content Fields
-
-Content stored in textarea fields (cityDescription, bodyContent, FAQ answers) supports HTML. When referencing other pages or external resources, always use proper hyperlinks:
-
-- **Pricing references:** `<a href="/pricing">See our pricing</a>` — not just "See our pricing page"
-- **API/docs references:** `<a href="https://docs.unihop.app">docs.unihop.app</a>` — always hyperlinked
-- **Internal page references:** Use relative paths: `<a href="/industries/restaurant-delivery">restaurant delivery</a>`
-- **Contact references:** `<a href="/contact">Get a free quote</a>` or `<a href="/contact">contact us</a>`
-
-This ensures links are clickable on the rendered page rather than requiring the reader to navigate manually.
-
-### 7.6.3 Scannability in Long Text Sections
-
-City descriptions and body content sections contain 2-3 paragraphs that serve both SEO (full text for crawlers) and human readers (who scan, not read). To bridge both needs:
-
-**No inline bolding:** Do not use `<strong>` tags in city descriptions or body content. Bolded phrases in running text look arbitrary and distract rather than help. Let the content structure (short first paragraph, clear sentence rhythm, specific details) do the work instead.
-
-**First paragraph word limit:** Keep the first paragraph under 30 words. This is the hook — it must look inviting, not intimidating. One or two sentences max.
-
-**Support HTML in textarea fields for links:** Use `<a href>` for inline links. Don't use `<h2>`, `<h3>`, or `<strong>` inside city descriptions (the template handles section headers and emphasis through layout).
-
-### 7.6.4 Image Guidelines
-
-Images on marketing pages must be self-hosted in Payload's Media collection. Never hotlink to external sites (Unsplash, Pexels, etc.) — download, compress, and upload.
-
-**Sourcing rules:**
-- Unsplash, Pexels, and Pixabay images are free for commercial use and acceptable sources
-- AI-generated images are acceptable when clearly not misrepresenting real people, locations, or UniHop operations
-- Do NOT use stock photos of people wearing UniHop-branded uniforms or driving branded vehicles (these don't exist)
-- Do NOT use images that imply a fleet of vehicles owned by UniHop
-- Customer-submitted photos (with permission) are ideal for testimonials and case studies
-
-**Technical requirements:**
-- Max width: 1200px (the template handles responsive sizing)
-- Format: JPEG for photos, PNG only when transparency is needed
-- Quality: 80% JPEG compression (balances file size and visual quality)
-- Target file size: under 150KB per image
-- Alt text required on every image — descriptive, keyword-aware, but not stuffed
-- Upload to Payload's Media collection, reference by relationship field (NOT hardcoded paths)
-
-**Image types by page:**
-- **City pages:** Optional `heroImage` field — city skyline, business district, or local landmark. Displayed alongside the city description text. Not required for every city — start with top 20-30 highest-traffic cities.
-- **Industry pages:** Consider adding an industry-relevant image (kitchen scene for restaurants, storefront for retail, etc.) to break up text sections.
-- **Comparison pages:** Generally text-heavy by nature; images less critical here.
-- **Consistent background/styling images** (gradients, patterns, decorative elements) live in the template code, not in Payload. These don't change per page.
-
-**Image attribution:** Unsplash does not require attribution for use, but it is appreciated. Store the Unsplash photographer credit in the Media collection's alt text or a custom field if you want to track sources.
-
-### 7.7 Positioning by Customer Segment
-
-Different business types come to UniHop for different reasons. Content — especially CTAs, hero subheadlines, and comparison page body copy — should acknowledge multiple entry points rather than assuming everyone is switching from a marketplace.
-
-**The five primary customer segments (from Sales Playbook):**
-
-**1. Owner-Operated Small Businesses**
-Delivery is handled by the owner, a spouse, or a small team. They want relief.
-- Position UniHop as: consistent delivery without pulling the owner away from the business
-- Emphasize: store runs and supply restocking, reaching customers outside their neighborhood, no need to hire staff or buy vehicles
-- Key value: relief, simplicity, flexibility
-
-**2. Marketplace-Heavy Businesses**
-They rely on Uber Eats, DoorDash, etc. and want to reduce fees and regain control.
-- Position UniHop as: save 15–30% vs. marketplace fees, keep brand identity and customer data
-- Emphasize: no commission on order value, brand control, reduced order leakage to platforms
-- Key value: margin recovery, customer ownership
-
-**3. Multi-Location Businesses with In-House Drivers**
-Already have delivery but need help scaling or covering gaps.
-- Position UniHop as: flexible overflow capacity, not a full replacement
-- Emphasize: supplement in-house drivers at peak times, reduce insurance/hiring complexity, no long-term commitment
-- Key value: scalability without headcount
-
-**4. Businesses with Limited or No Delivery**
-Either don't offer delivery or only offer it on certain days or within a small radius.
-- Position UniHop as: unlock delivery as a new revenue channel with minimal risk
-- Emphasize: delivery is a baseline customer expectation, expand customer base, test delivery without restructuring operations
-- Key value: new revenue, low risk
-
-**5. Businesses Moving Away from In-House Drivers**
-Have drivers but are frustrated with cost, reliability, or management burden.
-- Position UniHop as: the operational relief of outsourcing without losing quality or control
-- Emphasize: easier than managing employee turnover, orders actively monitored, brand standards enforced without internal management, no long-term commitment
-- Key value: operational simplification
-
-**Key framing across all segments:**
-- UniHop actively monitors deliveries (not a "submit and hope" model)
-- Access to more drivers than any single courier network
-- Multiple delivery styles for different use cases
-- Flexibility instead of rigid contracts
-- Expands delivery radius and capacity
-- Acts as a fractional delivery team, not just a courier
-
-**Rule for CTAs and closing copy:** Don't assume the reader's current situation. Instead of "see how we compare to marketplace platforms," use language that covers multiple entry points: "Whether you're replacing a marketplace, supplementing in-house drivers, or adding delivery for the first time — get a free quote and we'll build a plan that fits."
-
-### 7.8 SEO Content vs. Accuracy
+### 7.7 SEO Content vs. Accuracy
 
 Sometimes SEO best practices push toward keyword-dense, superlative content. Accuracy always wins.
 
@@ -628,7 +528,7 @@ With 16 people total, UniHop operates very leanly for its revenue level — whic
 - Focus on order volume, cities served, or years of operation rather than headcount.
 - "Serving businesses in [X] cities across the US" > "A team of 16"
 - "Thousands of deliveries managed monthly" > listing staff count
-- "Dedicated dispatch team available 5 AM–midnight, 7 days a week" > "our small but mighty team"
+- "Nationwide delivery coverage 24/7/365" + "live order monitoring" + a secondary note about dispatch hours > "our small but mighty team"
 
 ### 8.3 About Page Content Priorities
 
@@ -661,7 +561,9 @@ Before any page goes live, run through this checklist:
 - [ ] Geographic claims match actual coverage (all 50 US states; Canada = "select markets")
 - [ ] No unverifiable local knowledge or cultural claims
 - [ ] Competitor claims sourced and dated
-- [ ] Dispatch hours stated as 5 AM–midnight, not "24/7"
+- [ ] If dispatch hours are mentioned, they are stated as 5 AM–midnight, not "24/7"
+- [ ] 24/7 delivery availability is not accidentally undermined by overemphasizing human dispatch hours
+- [ ] Copy does not use an "after hours" FAQ or headline unless that angle is genuinely useful for the audience
 - [ ] No "our drivers" — always "the drivers" or "drivers" (legal requirement)
 - [ ] No "our fleet" — we manage a network, we don't own a fleet
 
@@ -701,7 +603,7 @@ Before any page goes live, run through this checklist:
 - Prohibited: Any specific time ranges or guarantees
 
 **When writing about availability:**
-- Safe: "Orders accepted 24/7" / "Dispatch team available 5 AM–midnight, 7 days a week"
+- Safe: "Orders accepted and deliveries available 24/7" / "Human dispatch support available 5 AM–midnight, 7 days a week"
 - Risky: "24/7 support" (only true for automated order acceptance, not human support)
 - Prohibited: "24/7 dispatch monitoring" (dispatch is 5 AM–midnight)
 

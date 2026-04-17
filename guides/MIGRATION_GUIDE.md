@@ -438,7 +438,7 @@ These DNS records must stay as-is:
 ### Phase 0 — Foundation (DONE)
 
 - [x] Payload CMS set up locally with collections: CityPages, IndustryPages, ComparisonPages
-- [x] 37 pages written and imported (20 cities, 7 industries, 9 comparisons, 1 homepage)
+- [x] 39 pages written and imported (22 cities, 7 industries, 9 comparisons, 1 homepage)
 - [x] Next.js page templates designed and built
 - [x] Brand voice, copywriting guidelines, content skill defined
 - [x] Migration tracker spreadsheet created
