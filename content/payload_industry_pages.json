@@ -5,8 +5,8 @@
     "hero": {
       "headline": "Delivery That Does Your Food Justice",
       "subheadline": "Your kitchen works hard to create amazing food. The last mile shouldn't undo that. UniHop gives restaurants a delivery partner that treats every order like it matters \u2014 because to your customer, it does.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "Third-Party Platforms Take Your Margin and Your Customer",
@@ -103,8 +103,8 @@
     "finalCta": {
       "headline": "Ready to Take Back Your Delivery?",
       "subheadline": "Stop paying commissions and start delivering on your terms. Get a free quote and see what UniHop can do for your restaurant.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Restaurant Delivery Service | UniHop for Business",
@@ -118,8 +118,8 @@
     "hero": {
       "headline": "Catering Delivery That Shows Up Ready",
       "subheadline": "A 200-person corporate lunch doesn't get a second chance. UniHop provides the drivers, vehicles, and coordination to deliver your catering orders on time, intact, and set up exactly how your client expects.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "One Late Delivery Can Cost You the Account",
@@ -216,8 +216,8 @@
     "finalCta": {
       "headline": "Stop Worrying About the Last Mile",
       "subheadline": "Your food is too good to risk on an unreliable driver. Let UniHop handle the delivery so you can focus on the cooking.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Catering Delivery Service | UniHop for Business",
@@ -231,8 +231,8 @@
     "hero": {
       "headline": "Flower Delivery That Arrives as Beautiful as It Left",
       "subheadline": "You spent hours creating the perfect arrangement. The delivery should honor that work. UniHop provides careful, timely flower delivery that protects your artistry and your reputation.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "A Crushed Arrangement Is a Lost Customer",
@@ -325,8 +325,8 @@
     "finalCta": {
       "headline": "Your Arrangements Deserve Better Delivery",
       "subheadline": "Stop risking your reputation on careless drivers. Let UniHop deliver your flowers the way you'd deliver them yourself.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Florist Delivery Service | UniHop for Business",
@@ -340,8 +340,8 @@
     "hero": {
       "headline": "Same-Day Delivery That Keeps Your Customers Coming Back",
       "subheadline": "Your customers want their purchase today, not in 3-5 business days. UniHop turns your store into a same-day delivery powerhouse \u2014 no warehouse, no shipping labels, no marketplace fees.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "Amazon Trained Your Customers to Expect Speed. Can You Keep Up?",
@@ -438,8 +438,8 @@
     "finalCta": {
       "headline": "Give Your Customers a Reason to Buy Local",
       "subheadline": "Same-day delivery from your store. No marketplace fees, no shipping delays, no lost customers. See how UniHop can work for your retail business.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Retail Delivery Service | UniHop for Business",
@@ -453,8 +453,8 @@
     "hero": {
       "headline": "Grocery Delivery Your Customers Can Count On",
       "subheadline": "Fresh produce, frozen goods, and heavy bags \u2014 grocery delivery has unique challenges. UniHop handles them all with careful drivers, proper transport, and the reliability your shoppers expect.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "Bad Substitutions and Bruised Produce Aren't Just Inconveniences \u2014 They're Lost Trust",
@@ -547,8 +547,8 @@
     "finalCta": {
       "headline": "Deliver Fresh, Every Time",
       "subheadline": "Your groceries deserve better than a distracted gig worker. Get reliable, careful delivery that protects your products and your reputation.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Grocery Delivery Service | UniHop for Business",
@@ -562,8 +562,8 @@
     "hero": {
       "headline": "Furniture Delivery Without the Headaches",
       "subheadline": "Heavy, bulky, fragile, and expensive \u2014 furniture delivery is hard to get right. UniHop provides the right vehicle, the right crew, and the careful handling your products demand.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "One Scratch on a $2,000 Sofa and You've Lost More Than a Delivery Fee",
@@ -656,8 +656,8 @@
     "finalCta": {
       "headline": "Deliver the Experience Your Furniture Deserves",
       "subheadline": "Your customers invested in quality furniture. Make sure the delivery matches. Professional crews, right-sized vehicles, in-home placement.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Furniture Delivery Service | UniHop for Business",
@@ -671,8 +671,8 @@
     "hero": {
       "headline": "Pharmacy Delivery That Puts Patients First",
       "subheadline": "When someone needs their medication, they need it now \u2014 not tomorrow. UniHop provides fast, reliable pharmacy delivery so your patients get what they need, when they need it.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
       "headline": "Your Patients Shouldn't Have to Choose Between Their Health and a Trip to the Store",
@@ -765,8 +765,8 @@
     "finalCta": {
       "headline": "Better Care Doesn't Stop at the Counter",
       "subheadline": "Extend your pharmacy's reach with fast, reliable delivery. Your patients will thank you.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
     },
     "seo": {
       "metaTitle": "Pharmacy Delivery Service | UniHop for Business",

@@ -6,8 +6,8 @@
     "hero": {
       "headline": "Delivery Your Customers Can Count On in Baton Rouge",
       "subheadline": "Stop losing orders to unreliable drivers. UniHop connects your business with dedicated delivery professionals across the LSU corridor and beyond.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Baton Rouge's food and retail scene thrives along Government Street and in the vibrant Mid City district, where LSU's economy fuels constant demand for fast, reliable delivery. From the growing number of restaurants around Beauregard Town to e-commerce shops serving the university market, businesses struggle with inconsistent delivery partners and missed customer windows.</p><p>UniHop's dedicated drivers understand the unique rhythm of Baton Rouge\u2014the lunch rush downtown, the student deliveries near campus, the weekend catering orders. We eliminate the hassle of platform markups and no-show drivers so you can focus on growing your business.</p><p>Whether you're catering to LSU events, delivering fresh flowers across neighborhoods, or moving furniture for growing families, UniHop provides the local delivery muscle Baton Rouge businesses deserve.</p>",
     "deliveryTypes": [
@@ -102,8 +102,8 @@
     "hero": {
       "headline": "Navigate the Hills With Delivery Built for San Francisco",
       "subheadline": "The city's steep terrain, fog, and packed streets challenge ordinary delivery. UniHop drivers know SF's neighborhoods inside out.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>San Francisco's Mission District, Marina, and Financial District pulse with restaurants, tech offices, and startups demanding speed and reliability. The city's famous hills, traffic congestion, and weather make standard delivery unreliable\u2014your customers in Pacific Heights can't wait, and your Bernal Heights orders can't be left to algorithms.</p><p>UniHop drivers navigate SF's street grid, parking challenges, and diverse neighborhoods (from SOMA to the Castro) with familiarity. We eliminate the unpredictability of platform-based delivery and the high fees that eat into margins on $12 lattes and $30 retail orders.</p><p>Whether you're a Mission burrito shop, a Marina flower delivery service, or a SoMa tech office with furniture to move, UniHop handles the city's toughest delivery challenges affordably and reliably.</p>",
     "deliveryTypes": [
@@ -198,8 +198,8 @@
     "hero": {
       "headline": "Delivery Built for Chicago's Endless Lunch Rush",
       "subheadline": "From the Loop to Lincoln Park, Chicago's winters and downtown crowds demand delivery partners who handle chaos calmly.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Chicago's Loop lunch rush packs downtown with office workers craving pizza, sushi, and salads. Meanwhile, neighborhoods like Wicker Park, Pilsen, Hyde Park, and Lincoln Park each have thriving restaurant and retail scenes with customers who expect speed. Winter adds complexity\u2014snow, cold, and treacherous sidewalks\u2014but Chicago businesses can't pause delivery.</p><p>UniHop drivers thrive in Chicago's chaos. We understand the Loop's one-way streets, the neighborhoods' personality differences, and the pace required to keep customers fed and businesses profitable. Platform-based delivery means high fees and no-shows during peak season. UniHop means reliability when your business matters most.</p><p>Whether you're downtown catering to corporate offices, running a South Side flower shop, or moving furniture in a Wicker Park loft conversion, UniHop's Chicago team knows how to deliver.</p>",
     "deliveryTypes": [
@@ -294,8 +294,8 @@
     "hero": {
       "headline": "Delivery That Thrives in Miami's Heat and Tourism",
       "subheadline": "Brickell's office workers, Wynwood's creative class, and seasonal tourism surge demand delivery partners who don't break during peak season.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Miami's Brickell financial district, Wynwood arts scene, and Coral Gables upscale retail create constant delivery demand\u2014made harder by heat, humidity, and seasonal tourism waves. Latin American food culture means restaurants competing hard on delivery speed and quality. E-commerce businesses can't survive without reliable same-day options. Platform-based delivery fails when it matters: tourists expect speed, office workers expect reliability, and restaurants lose customers when orders arrive cold.</p><p>UniHop drivers understand Miami's neighborhoods\u2014from the bay-side Brickell towers to the colorful Wynwood streets to the established Coral Gables. We handle Miami's heat without melting, adapt to seasonal surges without raising prices, and keep your customers happy year-round.</p><p>Whether you're a Wynwood flower shop, a Brickell restaurant serving lunch to investment banks, or a Coral Gables retailer shipping gifts, UniHop is built for Miami's pace and weather.</p>",
     "deliveryTypes": [
@@ -390,8 +390,8 @@
     "hero": {
       "headline": "The Delivery Partner Las Vegas Hospitality Businesses Deserve",
       "subheadline": "24/7 city demands 24/7 reliability. UniHop delivers around the clock for the Strip, downtown, and beyond.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Las Vegas never sleeps, and neither do its businesses. Hotels, restaurants, and retailers on the Strip and downtown demand 24/7 delivery that goes where platforms won't go and operates at hours when traditional drivers disappear. The city's sprawling geography\u2014from the Strip corridor to Henderson residential areas to downtown's vintage vibe\u2014requires local knowledge and vehicles ready for anything.</p><p>UniHop's Las Vegas team understands hospitality logistics. We handle 3 AM room service deliveries, convention supply runs, and retail same-day orders during conventions when demand spikes unpredictably. No surge pricing means your costs stay predictable even when tourist season brings chaos.</p><p>Whether you're running a restaurant on the Strip, operating a boutique downtown, or managing a hotel's concierge delivery needs, UniHop delivers around the clock without the headaches of platform-based services.</p>",
     "deliveryTypes": [
@@ -486,8 +486,8 @@
     "hero": {
       "headline": "Reliable Delivery for Tampa's Growing Hospitality and Retail Scene",
       "subheadline": "From Ybor City's hip restaurants to downtown's offices, Tampa businesses need delivery partners who actually show up.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Tampa's transformation\u2014from quiet city to vibrant hub\u2014brings constant pressure on businesses to deliver faster and cheaper. Ybor City's restaurants, Hyde Park's boutiques, and downtown's corporate offices all compete for delivery speed and reliability. Florida heat complicates everything, and seasonal tourism from cruise-goers and beach visitors creates unpredictable demand spikes.</p><p>UniHop handles Tampa's growth pains. Our drivers navigate Ybor's narrow streets, know downtown loading docks, and understand the neighborhoods from South Tampa residential to bustling waterfront. We keep your costs predictable even as demand fluctuates seasonally.</p><p>Whether you're a Ybor City restaurant catering to Friday night crowds, a downtown coffee roaster needing reliable morning delivery, or a retail shop moving inventory, UniHop keeps Tampa businesses competitive without draining margins.</p>",
     "deliveryTypes": [
@@ -582,8 +582,8 @@
     "hero": {
       "headline": "Houston-Sized Delivery For Texas Businesses",
       "subheadline": "From Montrose restaurants to Energy Corridor offices, Houston businesses need delivery partners who get the size and pace.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Houston's sprawl challenges every delivery service. The Montrose dining scene, Midtown nightlife, Energy Corridor offices, and Med Center hospitals all demand fast, reliable service across a city where nothing is close together. Traffic congestion and heat add pressure. Restaurant owners, retail shops, and corporate operations struggle with unreliable platform-based delivery that doesn't understand Houston's unique geography.</p><p>UniHop thrives in Houston's sprawl. Our drivers know the neighborhoods\u2014Montrose's eclectic vibe, Midtown's energy, the Energy Corridor's corporate needs, and beyond. We eliminate high platform fees and no-shows with dedicated routes and vehicles built for distance. Your Houston business can finally compete on delivery without watching margins disappear.</p><p>Whether you're a Montrose restaurant, a Med Center medical supply distributor, or a Midtown retail shop, UniHop understands Houston's scale and pace.</p>",
     "deliveryTypes": [
@@ -678,8 +678,8 @@
     "hero": {
       "headline": "Delivery That Keeps Atlanta's Booming Business Scene Moving",
       "subheadline": "Midtown's offices, Virginia Highland's restaurants, and Downtown's hospitality demand partners who get it.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Atlanta's booming economy pulls businesses toward delivery partners who handle rapid growth without collapsing under pressure. Midtown's corporate offices, Virginia Highland's upscale restaurants, Downtown's hotels and convention centers, and neighborhoods like East Atlanta all compete for customer attention with speed and reliability. Transportation Hub status means constant tourism and business travel\u2014channels that default to unreliable platform delivery.</p><p>UniHop understands Atlanta's momentum. Our drivers navigate Midtown's corporate scene, know Virginia Highland's restaurant expectations, and handle Downtown convention logistics. We eliminate the overhead of platform-based services so you keep more revenue. Your business can scale with Atlanta's growth instead of getting dragged down by delivery chaos.</p><p>Whether you're an Atlanta restaurant expanding, a Midtown office supply distributor, or a Virginia Highland retail shop, UniHop supports the growth Atlanta businesses deserve.</p>",
     "deliveryTypes": [
@@ -774,8 +774,8 @@
     "hero": {
       "headline": "The Delivery Partner New York's Fastest Businesses Deserve",
       "subheadline": "From Midtown offices to Brooklyn's creative scene, New York businesses demand speed and reliability that only local knowledge provides.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>New York moves at a pace that breaks ordinary delivery services. Midtown's lunch rush packs restaurants with office workers. Brooklyn's coffee shops, flower shops, and retail stores compete fiercely on delivery speed. Manhattan's offices generate constant supply and catering demands. Platforms promise speed but deliver chaos\u2014and their commissions eat 20-30% of already-thin margins.</p><p>UniHop's New York team thrives in the chaos. We navigate Manhattan's one-way streets, Brooklyn's neighborhood personalities, and Queens' emerging scenes with local expertise. Our drivers know which streets move, where to park, and how to beat the clock. You get faster delivery, happier customers, and healthier margins.</p><p>Whether you're a Midtown restaurant, a Brooklyn caf\u00e9, a Manhattan flower shop, or a Queens retail operation, UniHop delivers with the speed and expertise New York businesses expect.</p>",
     "deliveryTypes": [
@@ -870,8 +870,8 @@
     "hero": {
       "headline": "Reliable Delivery for Denver's Mountain-Altitude Demands",
       "subheadline": "Tech startups, restaurants, and retailers in LoDo and Cherry Creek need delivery partners who understand Denver's pace and geography.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Denver's tech boom and thriving restaurant scene bring intense competition for customer attention. LoDo's historic district houses trendy restaurants and galleries. Cherry Creek draws upscale retail shoppers. Capitol Hill neighborhoods host a younger, food-focused demographic. The city's high altitude and mountain weather complicate standard delivery logistics\u2014but for businesses focused on Colorado's quality of life, customers expect the same reliability.</p><p>UniHop understands Denver's character and pace. Our drivers navigate LoDo's brick streets, know Cherry Creek's expectations, and handle Capitol Hill's density. We eliminate the overhead of platform services, letting Denver restaurants and retailers compete on quality instead of worrying about delivery costs squeezing margins.</p><p>Whether you're a LoDo restaurant, a Cherry Creek boutique, or a Capitol Hill coffee roaster, UniHop supports the growth and reliability Denver businesses deserve.</p>",
     "deliveryTypes": [
@@ -966,8 +966,8 @@
     "hero": {
       "headline": "Delivery Built for Philadelphia's Historic Neighborhoods",
       "subheadline": "From Center City offices to Fishtown's creative scene, Philadelphia businesses need reliable partners who understand neighborhood culture.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Philadelphia's neighborhood diversity\u2014Center City's corporate energy, Fishtown's trendy restaurants, Old City's galleries, University City's academic market\u2014demands delivery services that respect local character. Each neighborhood has distinct expectations and traffic patterns. Platform-based delivery ignores nuance and costs restaurants 25-30% in commissions that Philadelphia's competitive market can't afford to lose.</p><p>UniHop operates as a Philadelphia local. Our drivers navigate Center City's one-way streets, know Fishtown's restaurant expectations, understand Old City's tourist traffic, and serve University City's academic clientele. We eliminate overhead so your margins stay healthy and your delivery stays reliable.</p><p>Whether you're a Center City catering operation, a Fishtown restaurant expanding, or a University City coffee shop, UniHop delivers with the local expertise Philadelphia businesses deserve.</p>",
     "deliveryTypes": [
@@ -1062,8 +1062,8 @@
     "hero": {
       "headline": "Delivery That Keeps Up With Columbus",
       "subheadline": "Columbus is one of the fastest-growing cities in the Midwest, and your business needs a delivery partner that can grow with it. UniHop provides reliable, professional delivery without the gig-platform headaches.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Columbus has quietly become one of the most dynamic business cities in the Midwest. From the Short North Arts District to the revitalized Franklinton neighborhood, small businesses are thriving \u2014 and their customers increasingly expect delivery. Whether you run a bakery in German Village, a boutique on High Street, or a catering company serving corporate clients in the Arena District, getting your products to customers quickly and reliably matters.</p><p>The challenge for Columbus businesses is that most delivery platforms treat your city like an afterthought compared to coastal markets. Gig drivers are inconsistent, surge pricing spikes during Ohio State game days, and you end up paying platform commissions that eat into already-tight margins. UniHop operates differently \u2014 with dedicated drivers who know Columbus neighborhoods and flat-rate pricing that doesn't change when demand spikes.</p><p>From Easton Town Center to the Brewery District, we handle delivery for restaurants, retailers, florists, and any local business that needs reliable last-mile logistics without the overhead of building an in-house fleet.</p>",
     "deliveryTypes": [
@@ -1158,8 +1158,8 @@
     "hero": {
       "headline": "Delivery That Matches Dallas's Ambition and Scale",
       "subheadline": "Downtown offices to Uptown restaurants to Bishop Arts District\u2014Dallas businesses need delivery partners who scale with them.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Dallas's economic energy and ambitious growth create relentless delivery demand across sprawling geography. Downtown's corporate towers, Uptown's upscale restaurants, the Bishop Arts District's creative businesses, and Deep Ellum's nightlife all depend on reliable same-day delivery to compete. Platform-based services charge 25-30% commissions that strangle margins, especially in competitive markets where every percentage point matters.</p><p>UniHop understands Dallas ambition. Our drivers navigate from downtown to Uptown to Bishop Arts with equal proficiency. We handle the scale\u2014big orders, multiple stops, professional timing\u2014that growing Dallas businesses demand. Flat-rate pricing means your costs stay predictable as your business expands.</p><p>Whether you're a Downtown corporate catering operation, an Uptown restaurant, or a Bishop Arts retail shop, UniHop supports Dallas's growth with reliable, affordable delivery.</p>",
     "deliveryTypes": [
@@ -1254,8 +1254,8 @@
     "hero": {
       "headline": "Navigate LA's Sprawl With Delivery Built for the City",
       "subheadline": "From Santa Monica to Downtown to the Valleys, LA restaurants and retailers need delivery partners who understand scale and geography.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Los Angeles sprawl defeats ordinary delivery services. Santa Monica's beachfront dining, Downtown's growing restaurant scene, the San Fernando Valley's emerging food culture, and West Hollywood's upscale retail all require fast, reliable service across impossible distances. Standard delivery algorithms fail at LA scale. Platform-based commissions (25-30%) drain already-thin restaurant margins in a market where price competition never stops.</p><p>UniHop handles LA's sprawl. Our drivers navigate from coast to valley to downtown with efficiency that algorithms can't match. We specialize in the distances, traffic patterns, and neighborhood diversity that make LA delivery complex. Flat-rate pricing keeps your costs predictable whether you're booked solid or in a slow week.</p><p>Whether you're a Santa Monica restaurant, a Downtown catering operation, or a Valley retail shop, UniHop delivers with the expertise LA's scale demands.</p>",
     "deliveryTypes": [
@@ -1350,8 +1350,8 @@
     "hero": {
       "headline": "Delivery That Keeps Up With Austin's Energy",
       "subheadline": "Downtown's food scene, East Austin's culture, and the growing tech corridor all need delivery partners who move as fast as the city.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Austin's food culture and entrepreneurial energy create relentless delivery demand. Downtown's restaurants, food trucks, and bars cater to locals and tourists at all hours. East Austin's emerging food scene attracts adventurous eaters. The tech corridor demands lunch delivery to startup offices. Austin's rapid growth means businesses compete harder than ever for customer attention\u2014and delivery reliability determines who wins.</p><p>UniHop thrives in Austin energy. Our drivers navigate Downtown's unpredictable crowds, know East Austin's character and community, understand the tech corridor's timing needs. We eliminate platform overhead so Austin businesses can compete on quality rather than worrying about delivery costs. Flat rates mean your costs stay predictable as the city explodes with growth.</p><p>Whether you're a food truck, a Downtown restaurant, an East Austin chef, or a tech corridor office supply operation, UniHop supports Austin's ambitious, creative business community.</p>",
     "deliveryTypes": [
@@ -1446,8 +1446,8 @@
     "hero": {
       "headline": "Reliable Delivery for San Antonio's Historic and Growing Neighborhoods",
       "subheadline": "From the River Walk to Southtown to Alamo Heights, San Antonio businesses deserve delivery partners who understand local culture.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>San Antonio's character\u2014blending historic traditions with modern growth\u2014demands delivery services that respect neighborhoods and serve diverse customer expectations. River Walk restaurants compete intensely on speed and quality. Southtown's arts and culture scene supports creative businesses. Alamo Heights' upscale market expects premium service. Downtown's mixed-use development brings new dining and retail. Local food culture means restaurants can't compete on low prices\u2014they compete on reliability and delivery quality.</p><p>UniHop understands San Antonio's neighborhoods and values. Our drivers navigate River Walk's tourist dynamics, know Southtown's character, respect Alamo Heights' expectations, and serve Downtown's growth. We keep your costs predictable without sacrificing local expertise that algorithms can't replicate.</p><p>Whether you're a River Walk restaurant, a Southtown gallery or caf\u00e9, an Alamo Heights boutique, or a Downtown startup, UniHop supports San Antonio's distinctive business community.</p>",
     "deliveryTypes": [
@@ -1542,8 +1542,8 @@
     "hero": {
       "headline": "Delivery Built for Boston's Pace and Neighborhoods",
       "subheadline": "Back Bay, Beacon Hill, Cambridge\u2014Boston's historic neighborhoods and fast-paced business culture demand delivery partners who get it.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Boston's economic density, historic neighborhoods, and competitive business culture create intense delivery demand across tight streets. Back Bay's restaurants and shops, Beacon Hill's upscale market, Seaport's emerging hospitality scene, Cambridge's university and tech ecosystem\u2014each area has distinct expectations and logistics challenges. Platform-based delivery charges 25-30% commissions that Boston's competitive market can't afford.</p><p>UniHop thrives in Boston's complexity. Our drivers navigate historic streets, understand neighborhood character, and handle the distances and traffic of greater Boston. We eliminate overhead so your business competes on quality instead of worrying about delivery killing margins. Flat rates keep costs predictable even as demand fluctuates seasonally.</p><p>Whether you're a Back Bay restaurant, a Beacon Hill boutique, a Seaport hospitality business, or a Cambridge startup, UniHop delivers with the expertise Boston's distinctive neighborhoods deserve.</p>",
     "deliveryTypes": [
@@ -1638,8 +1638,8 @@
     "hero": {
       "headline": "Local Delivery for Mobile's Growing Business Community",
       "subheadline": "From downtown's revitalization to neighborhoods throughout the port city, Mobile businesses deserve delivery partners who are invested locally.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>Mobile's historic character and growing economy create opportunity for restaurants, retailers, and service businesses that deliver reliably. Downtown's revitalization brings new dining and cultural venues. The Beltline's commercial growth supports retail and delivery demand. Neighborhoods throughout the port city offer both established customer bases and new growth opportunities. Local businesses need delivery partners who understand Mobile's pace and invest in the community long-term.</p><p>UniHop is Mobile-committed. Our drivers know the city's neighborhoods, understand local business culture, and deliver with reliability that builds trust. We keep pricing fair and transparent\u2014no surge pricing or hidden fees. Your growth is our growth, and we're invested in Mobile's long-term success.</p><p>Whether you're a downtown restaurant, a Beltline retailer, a neighborhood coffee shop, or a service business, UniHop supports Mobile's distinctive business community with local expertise and commitment.</p>",
     "deliveryTypes": [
@@ -1734,8 +1734,8 @@
     "hero": {
       "headline": "Delivery That Celebrates New Orleans Culture",
       "subheadline": "French Quarter's restaurants, Central Business District's offices, and neighborhoods throughout\u2014New Orleans businesses deserve delivery partners who respect the culture.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>New Orleans' legendary food culture, vibrant neighborhoods, and unique character demand delivery services that respect tradition while serving modern business needs. The French Quarter's iconic restaurants, the Central Business District's office demand, Warehouse District's growing food scene, and Marigny's creative businesses all depend on reliable same-day delivery. Mardi Gras and festival season bring unpredictable spikes that challenge standard logistics. Local food traditions mean restaurants compete on quality and cultural authenticity, not just price.</p><p>UniHop understands New Orleans deeply. Our drivers navigate the Quarter's narrow streets, know neighborhood character from St. Charles to Treme, and deliver with respect for local culture. We handle seasonal surges without price hikes. Your delivery partner believes in New Orleans traditions and invests in the city's unique business community.</p><p>Whether you're a French Quarter restaurant serving locals and tourists, a Warehouse District caf\u00e9, a Central Business District catering operation, or any neighborhood business, UniHop delivers with the cultural respect New Orleans deserves.</p>",
     "deliveryTypes": [
@@ -1830,8 +1830,8 @@
     "hero": {
       "headline": "Reliable Delivery for San Diego's Neighborhoods and Lifestyle",
       "subheadline": "Downtown to beach towns to North County, San Diego businesses need delivery partners who understand coastal communities.",
-      "ctaText": "Get a Free Quote",
-      "ctaLink": "/business/contact"
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "cityDescription": "<p>San Diego's geography\u2014from downtown's urban energy to coastal neighborhoods to North County's sprawl\u2014challenges standard delivery logistics. Downtown's office workers, Mission Beach's restaurants and shops, Pacific Beach's year-round tourism, Gaslamp Quarter's nightlife, and North County's growing retail all demand reliable same-day delivery. Perfect weather year-round means customers expect consistent service every day. Platform-based delivery charges 25-30% commissions that squeeze already-thin restaurant and retail margins.</p><p>UniHop navigates San Diego's coastal spread efficiently. Our drivers understand downtown density, beach town character, and North County geography. We keep your costs flat all year\u2014no surge pricing during summer tourism. Your San Diego business can compete on quality and service instead of losing margin percentage to platforms.</p><p>Whether you're a downtown restaurant, a beach town caf\u00e9, a Gaslamp Quarter bar, or a North County retail shop, UniHop delivers with the local expertise San Diego's distinctive communities deserve.</p>",
     "deliveryTypes": [

@@ -1,0 +1,85 @@
+{
+  "hero": {
+    "headline": "Delivery, Managed.",
+    "subheadline": "UniHop helps businesses run delivery with more accountability after pickup. It is delivery with live order monitoring, delivery optimization, and clearer support after pickup, not just another courier app.",
+    "ctaText": "See How It Works",
+    "ctaLink": "/#how-it-works"
+  },
+  "missionStatement": "UniHop exists to make delivery feel less chaotic for the businesses that depend on it.",
+  "story": "UniHop launched in 2021 around a simple operational problem: delivery was becoming a bigger part of local business, but too many merchants were stuck between expensive marketplaces, inconsistent courier experiences, and the burden of managing delivery themselves.\n\nInstead of trying to be just another app, UniHop focused on the operational layer that businesses were missing. Orders are accepted and deliveries are available 24/7/365, with live order monitoring, delivery optimization, and support that help businesses stay informed after pickup.\n\nToday, UniHop supports businesses across all 50 states with multiple delivery styles, from routine local orders to higher-touch, scheduled, and oversize jobs. The goal is the same as it was at the beginning: give businesses a delivery workflow they can trust without forcing them to build one alone.",
+  "howItWorks": {
+    "headline": "How Does UniHop Work?",
+    "steps": [
+      {
+        "stepNumber": 1,
+        "title": "You decide how delivery fits your operation",
+        "description": "Use UniHop for overflow coverage, to replace a marketplace workflow, or to launch delivery for the first time."
+      },
+      {
+        "stepNumber": 2,
+        "title": "The right delivery style is matched to the job",
+        "description": "Standard, Hybrid, Special Handling, routed schedules, and oversize delivery all support different business needs."
+      },
+      {
+        "stepNumber": 3,
+        "title": "Orders stay visible after pickup",
+        "description": "Live order monitoring, delivery optimization, and real-time support help keep deliveries on track without making your team chase updates."
+      },
+      {
+        "stepNumber": 4,
+        "title": "Your business stays informed without chasing updates",
+        "description": "Tracking links, status updates, and delivery confirmation give your team better visibility after pickup."
+      }
+    ]
+  },
+  "values": [
+    {
+      "title": "Operational calm",
+      "description": "Delivery should remove friction from a business, not create more of it.",
+      "icon": "ShieldCheck"
+    },
+    {
+      "title": "Clear communication",
+      "description": "Customers and internal teams both need a delivery experience that stays understandable after pickup.",
+      "icon": "Eye"
+    },
+    {
+      "title": "Flexibility without chaos",
+      "description": "Different orders need different delivery styles, and the workflow should adapt without becoming harder to manage.",
+      "icon": "Settings"
+    },
+    {
+      "title": "Respect for the business brand",
+      "description": "Delivery should feel like an extension of the merchant's operation, not an interruption by another brand.",
+      "icon": "Award"
+    }
+  ],
+  "stats": [
+    {
+      "value": "4.98/5",
+      "label": "Customer Rating"
+    },
+    {
+      "value": "2021",
+      "label": "Founded"
+    },
+    {
+      "value": "All 50 States",
+      "label": "US Coverage"
+    },
+    {
+      "value": "24/7/365",
+      "label": "Orders Accepted & Delivery Available"
+    }
+  ],
+  "finalCta": {
+    "headline": "Need pricing or rollout guidance?",
+    "subheadline": "Talk to sales if you want help planning your rollout, coverage, or delivery workflow.",
+    "ctaText": "Talk to Sales",
+    "ctaLink": "/contact#quote-form"
+  },
+  "seo": {
+    "metaTitle": "About UniHop | Delivery Management for Local Businesses",
+    "metaDescription": "Learn how UniHop helps businesses run delivery with live order monitoring, flexible delivery styles, and nationwide coverage."
+  }
+}

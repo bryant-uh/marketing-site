@@ -1,11 +1,11 @@
 {
   "hero": {
-    "headline": "Stop Losing Customers to Bad Delivery",
-    "subheadline": "Your customers expect fast, reliable, friendly delivery. UniHop delivers it—without destroying your margin. Scale your delivery operation nationwide, powered by dedicated drivers and human dispatch.",
-    "ctaText": "Get a Free Quote",
-    "ctaLink": "/business/contact",
+    "headline": "Delivery Management for Local Businesses",
+    "subheadline": "UniHop helps businesses offer delivery with nationwide coverage 24/7/365, live order monitoring, and flexible delivery styles that fit everyday orders, higher-touch jobs, and longer routes.",
+    "ctaText": "Create Account",
+    "ctaLink": "https://portal.staging.unihop.app/register",
     "secondaryCtaText": "See How It Works",
-    "secondaryCtaLink": "/business/how-it-works"
+    "secondaryCtaLink": "/#how-it-works"
   },
   "trustBar": {
     "stats": [
@@ -28,41 +28,41 @@
     ]
   },
   "problemSection": {
-    "headline": "Delivery Shouldn't Cost You More Than It Makes",
-    "description": "Businesses are caught between impossible choices: use expensive gig platforms that eat 15-30% of your margin, hire drivers you can't afford, or risk delivering a bad experience that damages your brand. Your customers deserve better. So do you.",
+    "headline": "Delivery Shouldn't Create More Customer Service Work",
+    "description": "Businesses are often stuck between marketplace platforms, in-house delivery overhead, and customer expectations that keep growing. The hard part is not just getting an order picked up. It is keeping delivery visible, on-brand, and manageable after pickup.",
     "painPoints": [
       {
-        "title": "Platform Commissions Are Destroying Your Margin",
-        "description": "DoorDash Drive, Uber Direct, and similar platforms keep 15-30% of every order. That's profit that should stay in your business—not theirs."
+        "title": "Marketplace Delivery Can Blur Your Brand",
+        "description": "When delivery runs through someone else’s platform, the customer experience can start feeling like their workflow instead of yours."
       },
       {
-        "title": "Unreliable Gig Drivers Hurt Your Brand",
-        "description": "Random drivers with no accountability lead to late deliveries, wrong orders, and bad reviews. Your customers blame you, not the platform."
+        "title": "In-House Delivery Adds Staffing and Dispatch Work",
+        "description": "Hiring drivers is only part of the job. Scheduling, communication, route decisions, and problem-solving create operational drag too."
       },
       {
-        "title": "You Have No Visibility or Control",
-        "description": "When you outsource delivery to a gig platform, you lose sight of the experience your customers receive and can't fix problems in real time."
+        "title": "Limited Visibility After Pickup Creates More Follow-Up",
+        "description": "If your team cannot clearly see what is happening on the route, delivery quickly turns into extra calls, extra status checks, and extra cleanup."
       }
     ]
   },
   "solutionSection": {
-    "headline": "A Better Way to Deliver",
-    "subheadline": "UniHop puts you in control. Dedicated drivers, transparent pricing, and human dispatch—so your customers get a great experience and your business keeps the margin.",
+    "headline": "A Clearer Way to Run Delivery",
+    "subheadline": "Create an account when you are ready to move fast, or talk to sales if you need rollout guidance. UniHop supports multiple delivery styles, live order monitoring, and nationwide coverage without forcing every order into the same setup.",
     "steps": [
       {
         "stepNumber": 1,
-        "title": "Tell Us Your Needs",
-        "description": "Share your delivery volume, service area, vehicle requirements, and customer expectations. No guessing, no one-size-fits-all."
+        "title": "Create Your Account",
+        "description": "Set up your business profile and billing so your team can start requesting deliveries when needed."
       },
       {
         "stepNumber": 2,
-        "title": "We Build Your Plan",
-        "description": "Our team designs a custom delivery operation for your business—the right vehicles, the right coverage, the right pricing. You get a proposal within 24 hours."
+        "title": "Choose the Right Delivery Workflow",
+        "description": "Use Standard, Hybrid, Special Handling, Routed, or Oversize depending on the order, handling needs, and coverage area."
       },
       {
         "stepNumber": 3,
-        "title": "Your Customers Win",
-        "description": "Dedicated professional drivers deliver fast, friendly service under your brand. You keep the margin. Your customers come back. Everyone's happy."
+        "title": "Start Sending Orders",
+        "description": "Track orders with live visibility, delivery confirmation, and real-time support while UniHop helps keep the workflow on track."
       }
     ]
   },
@@ -108,55 +108,36 @@
     ]
   },
   "differentiators": {
-    "headline": "Why UniHop Wins",
+    "headline": "Why Businesses Use UniHop",
     "points": [
       {
-        "title": "Dedicated Professional Drivers",
-        "description": "Not random gig workers. Your customers meet the same friendly faces. Your drivers know your business.",
-        "icon": "shield-check"
+        "title": "Nationwide Delivery Coverage 24/7/365",
+        "description": "Use UniHop for local routes, surrounding communities, rural areas, and longer-distance deliveries across the US.",
+        "icon": "map-pin"
       },
       {
-        "title": "Human-Monitored Dispatch",
-        "description": "Real people optimize routes, solve problems, and keep deliveries on track—not just an algorithm.",
-        "icon": "users"
+        "title": "Live Order Monitoring",
+        "description": "Visibility from pickup to doorstep helps teams stay informed and catch issues earlier.",
+        "icon": "eye"
       },
       {
-        "title": "No Surge Pricing",
-        "description": "Transparent, predictable costs. Bad weather, peak hours, high demand—your prices stay the same.",
-        "icon": "trending-flat"
+        "title": "Delivery Optimization",
+        "description": "Orders are reviewed to help make sure the delivery style, handling level, and route fit the job instead of forcing everything into one workflow.",
+        "icon": "route"
       },
       {
-        "title": "Flexible Vehicles",
-        "description": "Bicycles to box trucks. Scale up for busy seasons, scale down when you don't need it. No long-term contracts or minimums.",
-        "icon": "truck"
+        "title": "Real-Time Feedback Support",
+        "description": "Businesses and customers have a clearer line of communication when an order needs an update, clarification, or quick problem-solving.",
+        "icon": "message-square"
       },
       {
-        "title": "White-Label Delivery",
-        "description": "Your brand. Your experience. Your customer relationships. We handle the logistics, you keep the loyalty.",
-        "icon": "gift"
+        "title": "Branded Customer Touchpoints",
+        "description": "Tracking links and delivery communications can stay aligned with your business instead of sending customers deeper into a marketplace experience.",
+        "icon": "palette"
       }
     ]
   },
-  "testimonials": [
-    {
-      "quote": "UniHop cut our delivery costs by 40% compared to DoorDash Drive. Our customers didn't notice the change—they just kept getting great service. That's the point.",
-      "author": "Maria Chen",
-      "company": "Chen's Kitchen",
-      "industry": "Restaurant"
-    },
-    {
-      "quote": "We switched from a gig platform because deliveries were unpredictable. UniHop's dedicated drivers know our customers and our service standard. It shows.",
-      "author": "James Rodriguez",
-      "company": "Blooms & Stems",
-      "industry": "Florist"
-    },
-    {
-      "quote": "As a furniture retailer, we need drivers who care about our products. UniHop's team treats every delivery like it's their own business. That's why we choose them.",
-      "author": "Sarah Mitchell",
-      "company": "Mitchell Home Furnishings",
-      "industry": "Furniture"
-    }
-  ],
+  "testimonials": [],
   "citiesSection": {
     "headline": "Delivering Across America",
     "subheadline": "Available nationwide—all 50 states. Here are some of our thriving markets.",
@@ -166,16 +147,16 @@
       "miami-florida",
       "san-francisco-california",
       "houston-texas",
-      "new-york-newyork",
+      "new-york-new-york",
       "atlanta-georgia",
       "las-vegas-nevada"
     ]
   },
   "finalCta": {
-    "headline": "Ready to Upgrade Your Delivery?",
-    "subheadline": "Get a free quote in 24 hours. No long-term contracts. No minimums. Just better delivery.",
-    "ctaText": "Get a Free Quote",
-    "ctaLink": "/business/contact"
+    "headline": "Need Pricing or Rollout Guidance?",
+    "subheadline": "Talk to sales about routed programs, white-label delivery, and custom plans. If you are ready to move now, you can also create an account and start on your own.",
+    "ctaText": "Talk to Sales",
+    "ctaLink": "/contact#quote-form"
   },
   "seo": {
     "metaTitle": "UniHop | B2B Delivery for Local Businesses",

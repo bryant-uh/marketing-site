@@ -1,0 +1,89 @@
+[
+  {
+    "cityName": "Baton Rouge",
+    "stateName": "Louisiana",
+    "slug": "baton-rouge-louisiana",
+    "hero": {
+      "headline": "Same-Day Delivery for Baton Rouge Businesses",
+      "subheadline": "From catering orders near LSU to retail shipments across Mid City, Baton Rouge businesses need delivery that shows up on time and doesn't eat your margins. UniHop gives you monitored delivery management with no contracts and no minimums.",
+      "ctaText": "Create Account",
+      "ctaLink": "https://portal.staging.unihop.app/register"
+    },
+    "cityDescription": "<p>Baton Rouge businesses \u2014 from restaurants along Perkins Road to retailers near Towne Center \u2014 need delivery that works. Gig platforms weren't built for that.</p><p>UniHop handles delivery differently. Every order is tracked by a dispatch team available from 5 AM to midnight, seven days a week. If a driver runs late or a route needs rerouting, the team intervenes before it becomes your customer's problem. You choose the delivery style that fits \u2014 Standard for cost-effective individual orders, Special Handling for catering and fragile items with a dedicated driver, or Routed for recurring multi-stop schedules with a small pool of familiar drivers who learn your business.</p><p>Coverage extends across the Baton Rouge metro area, including Denham Springs, Gonzales, Zachary, Central, and Baker \u2014 plus surrounding rural communities that most delivery services won't reach. Whether you're running daily lunch deliveries downtown or sending furniture across the parish, UniHop keeps it moving.</p>",
+    "deliveryTypes": [
+      {
+        "title": "Restaurant & Catering",
+        "description": "Hot food stays hot. For catering and setup orders, Special Handling assigns a dedicated driver from pickup through delivery.",
+        "icon": "utensils"
+      },
+      {
+        "title": "Retail & E-Commerce",
+        "description": "Same-day delivery for retail orders across Baton Rouge. Real-time GPS tracking and delivery photo confirmation on every order.",
+        "icon": "shopping-bag"
+      },
+      {
+        "title": "Floral & Gifts",
+        "description": "Time-sensitive and fragile deliveries handled with care. Special Handling available for high-value or presentation-critical items.",
+        "icon": "flower"
+      },
+      {
+        "title": "Large Item & Furniture",
+        "description": "SUVs, pickup trucks, cargo vans, and box trucks available. Vehicle and pricing matched to the load.",
+        "icon": "truck"
+      }
+    ],
+    "whyUniHop": {
+      "headline": "Why Baton Rouge Businesses Choose UniHop",
+      "points": [
+        {
+          "title": "Every Delivery Is Monitored",
+          "description": "A dispatch team watches every order from pickup to drop-off, 5 AM to midnight, seven days a week. If something goes sideways, they step in before your customer notices.",
+          "icon": "eye"
+        },
+        {
+          "title": "No Contracts, No Minimums",
+          "description": "Use UniHop when you need it. Scale up for football season, scale down in the summer. No commitment required.",
+          "icon": "file-check"
+        },
+        {
+          "title": "Your Brand, Not a Marketplace",
+          "description": "Customers see your business name on the tracking link and in delivery notifications \u2014 not a third-party platform logo.",
+          "icon": "palette"
+        },
+        {
+          "title": "Multiple Vehicle Types",
+          "description": "From sedans for small restaurant orders to box trucks for furniture moves. The vehicle matches the job, and pricing reflects the vehicle.",
+          "icon": "truck"
+        }
+      ]
+    },
+    "faqs": [
+      {
+        "question": "Does UniHop deliver in Baton Rouge?",
+        "answer": "Yes. UniHop provides same-day delivery across the Baton Rouge metro area, including Denham Springs, Gonzales, Zachary, Central, and Baker. Coverage extends to surrounding rural communities as well."
+      },
+      {
+        "question": "How much does delivery cost in Baton Rouge?",
+        "answer": "UniHop uses a base fee plus per-mile rate. Pricing varies by delivery style and vehicle type. No contracts, no minimums, no hidden fees. <a href=\"/pricing\">See current rates</a>."
+      },
+      {
+        "question": "How quickly can UniHop pick up an order in Baton Rouge?",
+        "answer": "For ASAP orders, a driver is dispatched within minutes \u2014 delivery time depends on distance. For scheduled deliveries, the driver arrives at the requested time. Orders are accepted 24/7."
+      },
+      {
+        "question": "Can UniHop handle catering deliveries with setup?",
+        "answer": "Yes. Special Handling delivery assigns a dedicated driver who handles the order from pickup through delivery and basic placement at the destination. Ideal for catering, events, and presentation-critical orders."
+      },
+      {
+        "question": "Does UniHop assign the same driver for recurring deliveries?",
+        "answer": "For Routed and recurring schedules, a small pool of familiar drivers is assigned to your account \u2014 they get to know your business and your customers' expectations. Standard one-off deliveries use the best available driver from the network."
+      }
+    ],
+    "seo": {
+      "metaTitle": "Same-Day Delivery in Baton Rouge, LA | UniHop",
+      "metaDescription": "Monitored delivery for Baton Rouge businesses. Dispatch team on every order, no contracts, multiple vehicle types. Get a free quote."
+    },
+    "contentStatus": "ai-generated",
+    "published": true
+  }
+]
