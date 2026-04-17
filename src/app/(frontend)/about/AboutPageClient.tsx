@@ -96,7 +96,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
             </p>
             <CtaButton
               text={hero?.ctaText ?? 'See How It Works'}
-              href={hero?.ctaLink ?? '/business/how-it-works'}
+              href={hero?.ctaLink ?? '/#how-it-works'}
             />
           </AnimateOnScroll>
         </div>
@@ -164,7 +164,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
             </ol>
             <div className="mt-10 text-center">
               <Link
-                href="/business/how-it-works"
+                href="/#how-it-works"
                 className="text-[var(--color-uh-blue)] font-semibold hover:underline"
               >
                 Learn more about how UniHop works →
@@ -261,11 +261,11 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
             {finalCta?.headline ?? 'Ready to simplify your delivery operation?'}
           </h2>
           <p className="text-[var(--color-uh-blue)]/80 mb-8 text-lg">
-            {finalCta?.subheadline ?? 'Get a free quote in minutes. No contracts, no minimums.'}
+            {finalCta?.subheadline ?? 'Need pricing, rollout guidance, or a delivery plan that fits your operation?'}
           </p>
           <CtaButton
-            text={finalCta?.ctaText ?? 'Get a Free Quote'}
-            href={finalCta?.ctaLink ?? '/business/contact'}
+            text={finalCta?.ctaText ?? 'Talk to Sales'}
+            href={finalCta?.ctaLink ?? '/contact#quote-form'}
             variant="secondary"
           />
         </AnimateOnScroll>

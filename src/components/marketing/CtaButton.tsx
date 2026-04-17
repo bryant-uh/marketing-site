@@ -12,7 +12,7 @@ export function CtaButton({ text, href, variant = 'primary', className = '' }: P
   // Strip /business prefix from Payload-stored links (basePath is added automatically by Next.js Link)
   const normalizedHref = href.startsWith('/business/') ? href.slice('/business'.length) : href
   const base =
-    'inline-block rounded-lg px-6 py-3 text-sm font-semibold transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md'
+    'inline-flex min-h-12 items-center justify-center rounded-lg px-6 py-3 text-center text-sm font-semibold leading-none transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md'
   const styles = {
     primary: 'bg-[var(--color-uh-orange)] text-[var(--color-uh-blue-dark)] hover:brightness-105',
     secondary:

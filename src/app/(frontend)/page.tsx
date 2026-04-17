@@ -30,6 +30,9 @@ export const metadata: Metadata = {
     'Reliable last-mile delivery for restaurants, florists, retail, and more. No platform commissions. Human dispatch. Nationwide.',
 }
 
+const portalRegisterHref = 'https://portal.staging.unihop.app/register'
+const talkToSalesHref = '/contact#quote-form'
+
 const trustStats = [
   { value: '4.98/5', label: 'Average Delivery Rating' },
   { value: '100%', label: 'Pickup Completion Rate' },
@@ -58,35 +61,35 @@ const painPoints = [
 const steps = [
   {
     stepNumber: 1,
-    title: 'Tell Us Your Needs',
+    title: 'Create Your Account',
     description:
-      'Share your delivery volume, service area, vehicle requirements, and customer expectations. No guessing, no one-size-fits-all.',
+      'Create your UniHop account and take the self-serve path when you are ready to launch without waiting on a sales call.',
   },
   {
     stepNumber: 2,
-    title: 'We Build Your Plan',
+    title: 'Set Up Billing and Your Delivery Workflow',
     description:
-      'Our team designs a custom delivery operation for your business—the right vehicles, coverage, and pricing. You get a proposal within 24 hours.',
+      'Add billing, choose how delivery fits your operation, and match the right delivery style to the job.',
   },
   {
     stepNumber: 3,
-    title: 'Your Customers Win',
+    title: 'Start Sending Orders',
     description:
-      'Professional drivers deliver fast, friendly service. You keep the margin. Your customers come back.',
+      'Launch delivery with live order monitoring, real-time visibility, and a support path when you need help scaling or planning.',
   },
 ]
 
 const differentiators: { title: string; description: string; icon: LucideIcon }[] = [
   {
-    title: 'Human-Monitored Dispatch',
+    title: 'Live Order Monitoring',
     description:
-      'A dispatch team monitors every delivery from 5 AM to midnight, seven days a week. When something goes wrong, we fix it before your customer knows.',
+      'Orders stay visible from pickup to doorstep, with active monitoring and intervention when something needs attention.',
     icon: ShieldCheck,
   },
   {
-    title: 'One Point of Contact',
+    title: 'Real-Time Feedback Support',
     description:
-      'You submit the order. We handle everything from dispatch to delivery confirmation — no dealing with courier support when something goes wrong.',
+      'Businesses and customers have a clearer support path for updates, issue resolution, and operational follow-through during the delivery.',
     icon: Users,
   },
   {
@@ -108,9 +111,9 @@ const differentiators: { title: string; description: string; icon: LucideIcon }[
     icon: Eye,
   },
   {
-    title: 'Nationwide Coverage',
+    title: 'Nationwide Delivery Coverage 24/7/365',
     description:
-      'Available everywhere in the US — major metros, suburbs, and rural areas. Orders accepted 24/7 with automated fulfillment around the clock.',
+      'Available across major metros, suburbs, rural areas, and longer routes throughout the US without being boxed into a tight delivery radius.',
     icon: MapPin,
   },
 ]
@@ -198,14 +201,23 @@ export default function HomePage() {
                 Your customers expect fast, reliable delivery. UniHop delivers it — without destroying your margin. Human dispatch and professional drivers, nationwide.
               </p>
               <div className="uh-fade-up-3 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
-                <CtaButton text="Get a Free Quote" href="/contact" />
+                <CtaButton text="Create Account" href={portalRegisterHref} />
                 <Link
-                  href="/industries/restaurant-delivery"
-                  className="rounded-lg border-2 border-white/30 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all"
+                  href="/#how-it-works"
+                  className="inline-flex min-h-12 items-center justify-center rounded-lg border-2 border-white/30 px-6 py-3 text-center text-sm font-semibold text-white hover:bg-white/10 transition-all"
                 >
                   See How It Works →
                 </Link>
               </div>
+              <p className="uh-fade-up-3 mt-4 text-sm text-white/70">
+                Need custom pricing, routed delivery, or rollout help?{' '}
+                <Link
+                  href={talkToSalesHref}
+                  className="font-semibold text-white hover:text-[var(--color-uh-orange)] transition-colors"
+                >
+                  Talk to Sales
+                </Link>
+              </p>
               <p className="uh-fade-up-3 mt-4 text-xs text-white/40 font-medium">
                 No contracts &nbsp;·&nbsp; No minimums &nbsp;·&nbsp; Pay per delivery
               </p>
@@ -319,7 +331,7 @@ export default function HomePage() {
       </section>
 
       {/* ── How It Works ── */}
-      <section className="py-20 px-4">
+      <section id="how-it-works" className="py-20 px-4 scroll-mt-24">
         <div className="mx-auto max-w-5xl">
           <AnimateOnScroll className="text-center mb-16">
             <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
@@ -357,7 +369,7 @@ export default function HomePage() {
           </div>
 
           <div className="mt-12 text-center">
-            <CtaButton text="Get a Free Quote" href="/contact" />
+            <CtaButton text="Create Account" href={portalRegisterHref} />
           </div>
         </div>
       </section>
@@ -438,9 +450,9 @@ export default function HomePage() {
                   </div>
                 ))}
               </div>
-              <Link href="/contact" className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-uh-orange)] hover:underline">
+              <Link href={talkToSalesHref} className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-uh-orange)] hover:underline">
                 <Zap className="h-4 w-4" />
-                Talk to us about API integration →
+                Talk to sales about API integration →
               </Link>
             </AnimateOnScroll>
 
@@ -528,11 +540,11 @@ export default function HomePage() {
       <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
-          <h2 className="text-3xl font-bold mb-4">Ready to Upgrade Your Delivery?</h2>
+          <h2 className="text-3xl font-bold mb-4">Need Pricing or Rollout Guidance?</h2>
           <p className="text-white/80 mb-8 text-lg">
-            Get a free quote in 24 hours. No long-term contracts. No minimums. Just better delivery.
+            Talk to sales about routed programs, white-label delivery, and custom plans. If you are ready to move now, you can also create an account and start on your own.
           </p>
-          <CtaButton text="Get a Free Quote" href="/contact" />
+          <CtaButton text="Talk to Sales" href={talkToSalesHref} />
         </AnimateOnScroll>
       </section>
     </>

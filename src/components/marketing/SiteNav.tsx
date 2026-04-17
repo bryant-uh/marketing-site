@@ -261,12 +261,14 @@ export function SiteNav() {
             >
               Shop as Consumer
             </a>
-            <Link
-              href="/contact"
-              className="rounded-lg bg-[var(--color-uh-orange)] px-4 py-2 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all active:scale-95"
+            <a
+              href="https://portal.staging.unihop.app/register"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)] px-4 py-2 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all active:scale-95"
             >
-              Get a Free Quote
-            </Link>
+              Create Account
+            </a>
           </div>
 
           {/* Mobile hamburger */}
@@ -327,13 +329,15 @@ export function SiteNav() {
           >
             About
           </Link>
-          <Link
-            href="/contact"
+          <a
+            href="https://portal.staging.unihop.app/register"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-3 block rounded-lg bg-[var(--color-uh-orange)] px-4 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] text-center active:scale-95 transition-transform"
             onClick={() => setMobileOpen(false)}
           >
-            Get a Free Quote
-          </Link>
+            Create Account
+          </a>
         </div>
       </div>
     </header>

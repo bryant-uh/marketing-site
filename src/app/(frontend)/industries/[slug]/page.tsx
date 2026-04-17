@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   return {
     title,
     description,
-    alternates: { canonical: `${getServerSideURL()}/business/industries/${slug}` },
+    alternates: { canonical: `${getServerSideURL()}/industries/${slug}` },
     openGraph: { title, description },
   }
 }
@@ -54,8 +54,8 @@ export default async function IndustryPage({ params }: Args) {
   const [page, settings] = await Promise.all([getIndustryPage(slug), getSiteSettings()])
   if (!page) notFound()
 
-  const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
-  const ctaLink = settings?.defaultCtaLink ?? '/business/contact'
+  const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
+  const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
 
   const serviceJsonLd = {
     '@context': 'https://schema.org',
@@ -63,7 +63,7 @@ export default async function IndustryPage({ params }: Args) {
     name: `${page.industryName} Delivery`,
     provider: { '@type': 'Organization', name: 'UniHop' },
     description: page.seo?.metaDescription,
-    url: `${getServerSideURL()}/business/industries/${slug}`,
+    url: `${getServerSideURL()}/industries/${slug}`,
   }
 
   const relatedCities = (page.relatedCities as any[] | undefined) ?? []
@@ -100,13 +100,6 @@ export default async function IndustryPage({ params }: Args) {
         <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
         <div className="relative mx-auto max-w-4xl w-full">
-          <div className="uh-fade-up mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
-            <span className="relative flex h-2 w-2 shrink-0">
-              <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--color-uh-green)] opacity-75" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-[var(--color-uh-green)]" />
-            </span>
-            Industry-Specific Delivery
-          </div>
           <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
             {page.hero?.headline ?? `Delivery Solutions for ${page.industryName} Businesses`}
           </h1>
@@ -144,14 +137,18 @@ export default async function IndustryPage({ params }: Args) {
                 {page.solution.headline ?? 'How It Works'}
               </h2>
             </AnimateOnScroll>
+            {(() => {
+              const steps = page.solution?.steps ?? []
+
+              return (
             <div className="relative grid md:grid-cols-3 gap-10 md:gap-6">
               {/* Connecting line */}
-              {page.solution.steps.length >= 3 && (
+              {steps.length >= 3 && (
                 <div className="hidden md:block absolute top-10 left-[20%] w-[60%] h-0.5 bg-gradient-to-r from-[var(--color-uh-blue)]/20 via-[var(--color-uh-orange)]/40 to-[var(--color-uh-green)]/30 pointer-events-none" />
               )}
-              {page.solution.steps.map((step: any, i: number) => {
+              {steps.map((step: any, i: number) => {
                 const num = step.stepNumber ?? i + 1
-                const isLast = i === page.solution.steps.length - 1
+                const isLast = i === steps.length - 1
                 return (
                   <AnimateOnScroll key={i} delay={i * 120} className="text-center relative">
                     <div
@@ -173,6 +170,8 @@ export default async function IndustryPage({ params }: Args) {
                 )
               })}
             </div>
+              )
+            })()}
           </div>
         </section>
       )}

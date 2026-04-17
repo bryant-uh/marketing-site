@@ -32,7 +32,7 @@ export const AboutPage: GlobalConfig = {
         {
           name: 'ctaLink',
           type: 'text',
-          defaultValue: '/business/how-it-works',
+          defaultValue: '/how-it-works',
         },
       ],
     },
@@ -203,17 +203,17 @@ export const AboutPage: GlobalConfig = {
         {
           name: 'subheadline',
           type: 'textarea',
-          defaultValue: 'Get a free quote in minutes. No contracts, no minimums.',
+          defaultValue: 'Need pricing, rollout guidance, or a delivery plan that fits your operation?',
         },
         {
           name: 'ctaText',
           type: 'text',
-          defaultValue: 'Get a Free Quote',
+          defaultValue: 'Talk to Sales',
         },
         {
           name: 'ctaLink',
           type: 'text',
-          defaultValue: '/business/contact',
+          defaultValue: '/contact#quote-form',
         },
       ],
     },

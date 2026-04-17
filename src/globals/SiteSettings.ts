@@ -6,10 +6,10 @@ export const SiteSettings: GlobalConfig = {
     group: 'Site',
   },
   fields: [
-    { name: 'defaultCtaText', type: 'text', defaultValue: 'Get a Free Quote' },
-    { name: 'defaultCtaLink', type: 'text', defaultValue: '/business/contact' },
+    { name: 'defaultCtaText', type: 'text', defaultValue: 'Talk to Sales' },
+    { name: 'defaultCtaLink', type: 'text', defaultValue: '/contact#quote-form' },
     { name: 'shopConsumerLink', type: 'text', defaultValue: 'https://unihop.app' },
-    { name: 'contactPageLink', type: 'text', defaultValue: '/business/contact' },
+    { name: 'contactPageLink', type: 'text', defaultValue: '/contact' },
     {
       name: 'trustStats',
       type: 'array',

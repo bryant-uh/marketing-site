@@ -29,7 +29,7 @@ const footerLinks = {
   Company: [
     { label: 'About', href: '/about' },
     { label: 'Blog', href: '/blog' },
-    { label: 'Get a Free Quote', href: '/contact' },
+    { label: 'Talk to Sales', href: '/contact#quote-form' },
     { label: 'Shop as Consumer', href: 'https://unihop.app', external: true },
   ],
 }
@@ -48,12 +48,14 @@ export function SiteFooter() {
               Monitored last-mile delivery for local businesses. Transparent pricing, flexible vehicles, nationwide coverage.
             </p>
           </div>
-          <Link
-            href="/contact"
-            className="shrink-0 rounded-lg bg-[var(--color-uh-orange)] px-5 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all self-start"
+          <a
+            href="https://portal.staging.unihop.app/register"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex min-h-11 items-center justify-center shrink-0 rounded-lg bg-[var(--color-uh-orange)] px-5 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all self-start"
           >
-            Get a Free Quote
-          </Link>
+            Create Account
+          </a>
         </div>
 
         {/* Link columns */}

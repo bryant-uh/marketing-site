@@ -140,8 +140,8 @@ export default async function CityPage({ params }: Args) {
       ? page.faqs
       : (settings?.defaultCityFaqs ?? [])
 
-  const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
-  const ctaLink = settings?.defaultCtaLink ?? '/contact'
+  const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
+  const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
 
   const trustStats = settings?.trustStats ?? []
   const testimonial = await getTestimonial(page.cityName as string)

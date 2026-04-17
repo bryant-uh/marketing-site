@@ -16,7 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title,
     description,
-    alternates: { canonical: `${getServerSideURL()}/business/about` },
+    alternates: { canonical: `${getServerSideURL()}/about` },
     openGraph: { title, description },
   }
 }
@@ -34,7 +34,7 @@ export default async function AboutPage() {
     name: 'About UniHop',
     description:
       'UniHop is a monitored last-mile delivery service for local businesses, available across all 50 US states.',
-    url: `${getServerSideURL()}/business/about`,
+    url: `${getServerSideURL()}/about`,
     mainEntity: {
       '@type': 'Organization',
       name: 'UniHop',

@@ -38,7 +38,7 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   return {
     title,
     description,
-    alternates: { canonical: `${getServerSideURL()}/business/vs/${slug}` },
+    alternates: { canonical: `${getServerSideURL()}/vs/${slug}` },
     openGraph: { title, description },
   }
 }
@@ -48,8 +48,8 @@ export default async function ComparisonPage({ params }: Args) {
   const [page, settings] = await Promise.all([getComparisonPage(slug), getSiteSettings()])
   if (!page) notFound()
 
-  const ctaText = settings?.defaultCtaText ?? 'Get a Free Quote'
-  const ctaLink = settings?.defaultCtaLink ?? '/business/contact'
+  const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
+  const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
 
   return (
     <>
