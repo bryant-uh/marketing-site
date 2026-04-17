@@ -4,7 +4,7 @@ export const IndustryPages: CollectionConfig = {
   slug: 'industry-pages',
   admin: {
     useAsTitle: 'industryName',
-    defaultColumns: ['industryName', 'published', 'updatedAt'],
+    defaultColumns: ['industryName', 'contentStatus', 'published', 'updatedAt'],
   },
   fields: [
     { name: 'industryName', type: 'text', required: true },
@@ -18,8 +18,66 @@ export const IndustryPages: CollectionConfig = {
         { name: 'headline', type: 'text' },
         { name: 'subheadline', type: 'textarea' },
         { name: 'heroImage', type: 'upload', relationTo: 'media' },
-        { name: 'ctaText', type: 'text', defaultValue: 'Get a Free Quote' },
-        { name: 'ctaLink', type: 'text', defaultValue: '/business/contact' },
+        {
+          name: 'ctaType',
+          type: 'select',
+          defaultValue: 'sales',
+          admin: {
+            description:
+              'Which Site Settings CTA preset this page resolves to. Override with ctaText/ctaLink below if needed.',
+          },
+          options: [
+            { label: 'Sign Up (self-serve)', value: 'signup' },
+            { label: 'Talk to Sales (consultative)', value: 'sales' },
+            { label: 'Place an Order (shopper)', value: 'shopper' },
+          ],
+        },
+        {
+          name: 'ctaText',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
+        {
+          name: 'ctaLink',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
+        // ── Secondary CTA (dual-button support) ──
+        // Useful for mixed-audience pages, e.g. a restaurant industry page where
+        // smaller operators want to sign up directly but larger multi-location
+        // operators want to talk to sales. Leave ctaType blank to hide this button.
+        {
+          name: 'secondaryCta',
+          type: 'group',
+          admin: {
+            description:
+              'Optional second CTA button (e.g. "Sign Up" alongside "Talk to Sales"). Leave ctaType blank to hide.',
+          },
+          fields: [
+            {
+              name: 'ctaType',
+              type: 'select',
+              admin: {
+                description: 'Which preset this secondary button resolves to. Leave blank to hide the button.',
+              },
+              options: [
+                { label: 'Sign Up (self-serve)', value: 'signup' },
+                { label: 'Talk to Sales (consultative)', value: 'sales' },
+                { label: 'Place an Order (shopper)', value: 'shopper' },
+              ],
+            },
+            {
+              name: 'ctaText',
+              type: 'text',
+              admin: { description: 'Override text for this secondary button. Leave blank to use the preset.' },
+            },
+            {
+              name: 'ctaLink',
+              type: 'text',
+              admin: { description: 'Override link for this secondary button. Leave blank to use the preset.' },
+            },
+          ],
+        },
       ],
     },
 
@@ -117,8 +175,29 @@ export const IndustryPages: CollectionConfig = {
       fields: [
         { name: 'headline', type: 'text' },
         { name: 'subheadline', type: 'textarea' },
-        { name: 'ctaText', type: 'text', defaultValue: 'Get a Free Quote' },
-        { name: 'ctaLink', type: 'text', defaultValue: '/business/contact' },
+        {
+          name: 'ctaType',
+          type: 'select',
+          defaultValue: 'sales',
+          admin: {
+            description: 'Which Site Settings CTA preset this section resolves to.',
+          },
+          options: [
+            { label: 'Sign Up (self-serve)', value: 'signup' },
+            { label: 'Talk to Sales (consultative)', value: 'sales' },
+            { label: 'Place an Order (shopper)', value: 'shopper' },
+          ],
+        },
+        {
+          name: 'ctaText',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
+        {
+          name: 'ctaLink',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
       ],
     },
 
@@ -133,6 +212,21 @@ export const IndustryPages: CollectionConfig = {
     },
 
     { name: 'relatedCities', type: 'relationship', relationTo: 'city-pages', hasMany: true },
+
+    // ── Status & Content Workflow ──
+    {
+      name: 'contentStatus',
+      type: 'select',
+      defaultValue: 'draft',
+      admin: { description: 'Track content workflow stage.' },
+      options: [
+        { label: 'Draft', value: 'draft' },
+        { label: 'AI Generated', value: 'ai-generated' },
+        { label: 'Needs Review', value: 'needs-review' },
+        { label: 'Approved', value: 'approved' },
+        { label: 'Published', value: 'published' },
+      ],
+    },
     { name: 'published', type: 'checkbox', defaultValue: false },
   ],
 }

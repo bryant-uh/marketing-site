@@ -4,7 +4,7 @@ export const CityPages: CollectionConfig = {
   slug: 'city-pages',
   admin: {
     useAsTitle: 'cityName',
-    defaultColumns: ['cityName', 'stateName', 'published', 'updatedAt'],
+    defaultColumns: ['cityName', 'stateName', 'contentStatus', 'published', 'updatedAt'],
   },
   fields: [
     // ── Identity ──
@@ -19,8 +19,30 @@ export const CityPages: CollectionConfig = {
       fields: [
         { name: 'headline', type: 'text' },
         { name: 'subheadline', type: 'textarea' },
-        { name: 'ctaText', type: 'text', defaultValue: 'Get a Free Quote' },
-        { name: 'ctaLink', type: 'text', defaultValue: '/contact' },
+        {
+          name: 'ctaType',
+          type: 'select',
+          defaultValue: 'sales',
+          admin: {
+            description:
+              'Which Site Settings CTA preset this page resolves to. Override with ctaText/ctaLink below if needed.',
+          },
+          options: [
+            { label: 'Sign Up (self-serve)', value: 'signup' },
+            { label: 'Talk to Sales (consultative)', value: 'sales' },
+            { label: 'Place an Order (shopper)', value: 'shopper' },
+          ],
+        },
+        {
+          name: 'ctaText',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
+        {
+          name: 'ctaLink',
+          type: 'text',
+          admin: { description: 'Leave blank to use the Site Settings preset for the selected CTA type.' },
+        },
       ],
     },
     {
@@ -147,8 +169,4 @@ export const CityPages: CollectionConfig = {
     },
     { name: 'published', type: 'checkbox', defaultValue: false },
   ],
-  admin: {
-    useAsTitle: 'cityName',
-    defaultColumns: ['cityName', 'stateName', 'contentStatus', 'published', 'updatedAt'],
-  },
 }

@@ -805,7 +805,17 @@ export interface CityPage {
   hero?: {
     headline?: string | null;
     subheadline?: string | null;
+    /**
+     * Which Site Settings CTA preset this page resolves to. Override with ctaText/ctaLink below if needed.
+     */
+    ctaType?: ('signup' | 'sales' | 'shopper') | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaText?: string | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaLink?: string | null;
   };
   /**
@@ -884,8 +894,35 @@ export interface IndustryPage {
     headline?: string | null;
     subheadline?: string | null;
     heroImage?: (number | null) | Media;
+    /**
+     * Which Site Settings CTA preset this page resolves to. Override with ctaText/ctaLink below if needed.
+     */
+    ctaType?: ('signup' | 'sales' | 'shopper') | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaText?: string | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaLink?: string | null;
+    /**
+     * Optional second CTA button (e.g. "Sign Up" alongside "Talk to Sales"). Leave ctaType blank to hide.
+     */
+    secondaryCta?: {
+      /**
+       * Which preset this secondary button resolves to. Leave blank to hide the button.
+       */
+      ctaType?: ('signup' | 'sales' | 'shopper') | null;
+      /**
+       * Override text for this secondary button. Leave blank to use the preset.
+       */
+      ctaText?: string | null;
+      /**
+       * Override link for this secondary button. Leave blank to use the preset.
+       */
+      ctaLink?: string | null;
+    };
   };
   /**
    * What pain does this industry face with delivery? The customer is the hero.
@@ -939,7 +976,17 @@ export interface IndustryPage {
   finalCta?: {
     headline?: string | null;
     subheadline?: string | null;
+    /**
+     * Which Site Settings CTA preset this section resolves to.
+     */
+    ctaType?: ('signup' | 'sales' | 'shopper') | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaText?: string | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
     ctaLink?: string | null;
   };
   seo?: {
@@ -947,6 +994,10 @@ export interface IndustryPage {
     metaDescription?: string | null;
   };
   relatedCities?: (number | CityPage)[] | null;
+  /**
+   * Track content workflow stage.
+   */
+  contentStatus?: ('draft' | 'ai-generated' | 'needs-review' | 'approved' | 'published') | null;
   published?: boolean | null;
   updatedAt: string;
   createdAt: string;
@@ -979,10 +1030,30 @@ export interface ComparisonPage {
         id?: string | null;
       }[]
     | null;
+  finalCta?: {
+    headline?: string | null;
+    subheadline?: string | null;
+    /**
+     * Which Site Settings CTA preset this section resolves to.
+     */
+    ctaType?: ('signup' | 'sales' | 'shopper') | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
+    ctaText?: string | null;
+    /**
+     * Leave blank to use the Site Settings preset for the selected CTA type.
+     */
+    ctaLink?: string | null;
+  };
   seo?: {
     metaTitle?: string | null;
     metaDescription?: string | null;
   };
+  /**
+   * Track content workflow stage.
+   */
+  contentStatus?: ('draft' | 'ai-generated' | 'needs-review' | 'approved' | 'published') | null;
   published?: boolean | null;
   updatedAt: string;
   createdAt: string;
@@ -1637,6 +1708,7 @@ export interface CityPagesSelect<T extends boolean = true> {
     | {
         headline?: T;
         subheadline?: T;
+        ctaType?: T;
         ctaText?: T;
         ctaLink?: T;
       };
@@ -1702,8 +1774,16 @@ export interface IndustryPagesSelect<T extends boolean = true> {
         headline?: T;
         subheadline?: T;
         heroImage?: T;
+        ctaType?: T;
         ctaText?: T;
         ctaLink?: T;
+        secondaryCta?:
+          | T
+          | {
+              ctaType?: T;
+              ctaText?: T;
+              ctaLink?: T;
+            };
       };
   problem?:
     | T
@@ -1766,6 +1846,7 @@ export interface IndustryPagesSelect<T extends boolean = true> {
     | {
         headline?: T;
         subheadline?: T;
+        ctaType?: T;
         ctaText?: T;
         ctaLink?: T;
       };
@@ -1776,6 +1857,7 @@ export interface IndustryPagesSelect<T extends boolean = true> {
         metaDescription?: T;
       };
   relatedCities?: T;
+  contentStatus?: T;
   published?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -1809,12 +1891,22 @@ export interface ComparisonPagesSelect<T extends boolean = true> {
         answer?: T;
         id?: T;
       };
+  finalCta?:
+    | T
+    | {
+        headline?: T;
+        subheadline?: T;
+        ctaType?: T;
+        ctaText?: T;
+        ctaLink?: T;
+      };
   seo?:
     | T
     | {
         metaTitle?: T;
         metaDescription?: T;
       };
+  contentStatus?: T;
   published?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -2177,10 +2269,54 @@ export interface Footer {
  */
 export interface SiteSetting {
   id: number;
+  /**
+   * Named CTA destinations used across the site. Pages resolve to one of these unless a per-page CTA override is set.
+   */
+  ctaPresets?: {
+    /**
+     * E.g. "Create Account", "Get Started", "Start for Free"
+     */
+    signUpCtaText?: string | null;
+    /**
+     * Portal registration URL for self-serve businesses.
+     */
+    signUpCtaLink?: string | null;
+    /**
+     * E.g. "Talk to Sales", "Schedule a Call", "Get a Free Quote"
+     */
+    salesCtaText?: string | null;
+    /**
+     * Sales intake form or Calendly link. Use /contact#quote-form until a dedicated scheduling link is ready.
+     */
+    salesCtaLink?: string | null;
+    /**
+     * E.g. "Place an Order", "Shop Now", "Order Delivery"
+     */
+    shopperCtaText?: string | null;
+    /**
+     * Consumer ordering portal URL.
+     */
+    shopperCtaLink?: string | null;
+  };
+  /**
+   * Global fallback CTA text used by pages that do not specify a ctaType. Prefer the named presets above.
+   */
   defaultCtaText?: string | null;
+  /**
+   * Global fallback CTA link. Prefer the named presets above for new page types.
+   */
   defaultCtaLink?: string | null;
+  /**
+   * Primary link to the consumer shopping/ordering experience.
+   */
   shopConsumerLink?: string | null;
+  /**
+   * General contact page. Use /contact#quote-form for sales-intent CTAs. Keep one /contact page — route different audiences via anchors and page sections.
+   */
   contactPageLink?: string | null;
+  /**
+   * Site-wide trust stats (e.g. 4.98/5, 100% pickup rate). Industry pages with empty socialProof.stats will fall back to these.
+   */
   trustStats?:
     | {
         value?: string | null;
@@ -2189,7 +2325,7 @@ export interface SiteSetting {
       }[]
     | null;
   /**
-   * Default delivery types shown on city pages unless overridden
+   * Default delivery type cards shown on city pages unless overridden per-page.
    */
   defaultDeliveryTypes?:
     | {
@@ -2341,6 +2477,16 @@ export interface FooterSelect<T extends boolean = true> {
  * via the `definition` "site-settings_select".
  */
 export interface SiteSettingsSelect<T extends boolean = true> {
+  ctaPresets?:
+    | T
+    | {
+        signUpCtaText?: T;
+        signUpCtaLink?: T;
+        salesCtaText?: T;
+        salesCtaLink?: T;
+        shopperCtaText?: T;
+        shopperCtaLink?: T;
+      };
   defaultCtaText?: T;
   defaultCtaLink?: T;
   shopConsumerLink?: T;
