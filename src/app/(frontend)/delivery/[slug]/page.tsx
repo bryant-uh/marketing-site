@@ -10,6 +10,7 @@ import {
   ShoppingCart, Sofa, Pill, Package, Truck, UtensilsCrossed,
   Bike, Box, Gift, Eye, FileCheck, Palette, ShieldCheck,
   Clock, MapPin, Headset, Users, Zap, BarChart3, Heart,
+  Route, MessageSquare,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -56,6 +57,8 @@ const whyIcons: Record<string, LucideIcon> = {
   heart: Heart,
   truck: Truck,
   package: Package,
+  route: Route,
+  'message-square': MessageSquare,
 }
 
 // Icon lookup for Related Industries cards
@@ -75,7 +78,7 @@ async function getCityPage(slug: string) {
   const payload = await getPayload({ config })
   const result = await payload.find({
     collection: 'city-pages',
-    depth: 1,
+    depth: 2, // depth 2 resolves relatedIndustries → thumbnailImage/heroImage media docs
     where: { slug: { equals: slug }, published: { equals: true } },
     limit: 1,
   })
@@ -256,6 +259,12 @@ export default async function CityPage({ params }: Args) {
               <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
                 Delivery Services in {page.cityName}
               </h2>
+              <p className="text-gray-500 mt-2 text-sm">
+                Need industry-specific delivery?{' '}
+                <Link href="/industries" className="text-[var(--color-uh-blue)] font-medium hover:underline">
+                  Browse all industries we serve →
+                </Link>
+              </p>
             </AnimateOnScroll>
             <div className={`grid gap-6 ${dtGrid}`}>
               {deliveryTypes.map((dt: any, i: number) => {
@@ -362,25 +371,60 @@ export default async function CityPage({ params }: Args) {
                 const indSlug = ind.slug ?? ind
                 const indName = ind.industryName ?? ind
                 const Icon = industryIcons[indSlug]
+                // Thumbnail: thumbnailImage → hero.heroImage → icon fallback
+                // Use 'thumbnail' size (300px) — these cards are small.
+                const imgDoc = ind.thumbnailImage ?? ind.hero?.heroImage ?? null
+                const thumbUrl = imgDoc
+                  ? (imgDoc.sizes?.thumbnail?.url
+                    ?? (imgDoc.sizes?.thumbnail?.filename ? `/media/${imgDoc.sizes.thumbnail.filename}` : null)
+                    ?? imgDoc.url
+                    ?? (imgDoc.filename ? `/media/${imgDoc.filename}` : null))
+                  : null
+                const thumbAlt = imgDoc?.alt ?? indName
                 return (
                   <AnimateOnScroll key={i} delay={i * 60}>
                     <Link
                       href={`/industries/${indSlug}`}
-                      className="uh-lift group block rounded-xl bg-white p-5 shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full"
+                      className="uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden"
                     >
-                      {Icon && <Icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />}
-                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">{indName}</h3>
-                      <p className="text-sm text-gray-500 mb-3">
-                        Same-day delivery for {indName.toLowerCase()} businesses in {page.cityName}.
-                      </p>
-                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
-                        Learn more →
-                      </span>
+                      {/* Image or icon header */}
+                      {thumbUrl ? (
+                        <div className="relative h-32 w-full overflow-hidden">
+                          <Image
+                            src={thumbUrl}
+                            alt={thumbAlt}
+                            fill
+                            className="object-cover group-hover:scale-105 transition-transform duration-300"
+                            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+                        </div>
+                      ) : null}
+                      <div className="flex flex-col flex-1 p-5">
+                        {!thumbUrl && Icon && (
+                          <Icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />
+                        )}
+                        <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">{indName}</h3>
+                        <p className="text-sm text-gray-500 mb-3">
+                          Same-day delivery for {indName.toLowerCase()} businesses in {page.cityName}.
+                        </p>
+                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
+                          Learn more →
+                        </span>
+                      </div>
                     </Link>
                   </AnimateOnScroll>
                 )
               })}
             </div>
+            <AnimateOnScroll className="mt-8 text-center">
+              <Link
+                href="/industries"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[var(--color-uh-blue)] hover:underline"
+              >
+                Browse all industries we serve →
+              </Link>
+            </AnimateOnScroll>
           </div>
         </section>
       )}

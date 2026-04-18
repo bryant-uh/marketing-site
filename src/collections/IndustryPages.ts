@@ -10,6 +10,19 @@ export const IndustryPages: CollectionConfig = {
     { name: 'industryName', type: 'text', required: true },
     { name: 'slug', type: 'text', unique: true, required: true },
 
+    // ── Thumbnail image (nav cards, /industries grid, city page industry cards) ──
+    // Upload a square or landscape image optimised for small card display (400×300px+).
+    // Falls back to hero.heroImage, then to a built-in Unsplash placeholder by slug.
+    {
+      name: 'thumbnailImage',
+      type: 'upload',
+      relationTo: 'media',
+      admin: {
+        description:
+          'Small card thumbnail used in the nav mega-menu (planned), the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.',
+      },
+    },
+
     // ── Hero ──
     {
       name: 'hero',
@@ -100,6 +113,13 @@ export const IndustryPages: CollectionConfig = {
       type: 'group',
       fields: [
         { name: 'headline', type: 'text' },
+        {
+          name: 'bridge',
+          type: 'textarea',
+          admin: {
+            description: 'Guide bridge: 2–4 sentences naming UniHop and its value for this industry. Appears between the headline and the 3 steps.',
+          },
+        },
         {
           name: 'steps',
           type: 'array',

@@ -15,6 +15,20 @@ type Args = {
   params: Promise<{ slug: string }>
 }
 
+/** Maps industry page slugs to Testimonials collection industryTags values */
+const SLUG_TO_TAG: Record<string, string> = {
+  'restaurant-delivery': 'restaurant',
+  'retail-delivery': 'retail',
+  'floral-delivery': 'floral',
+  'florist-delivery': 'floral',
+  'bakery-delivery': 'bakery',
+  'catering-delivery': 'catering',
+  'meal-prep-delivery': 'meal-prep',
+  'pharmacy-delivery': 'pharmacy',
+  'healthcare-delivery': 'healthcare',
+  'grocery-delivery': 'ecommerce',
+}
+
 async function getIndustryPage(slug: string) {
   const payload = await getPayload({ config })
   const result = await payload.find({
@@ -29,6 +43,33 @@ async function getIndustryPage(slug: string) {
 async function getSiteSettings() {
   const payload = await getPayload({ config })
   return payload.findGlobal({ slug: 'site-settings' })
+}
+
+/**
+ * Pull a testimonial from the Testimonials collection.
+ * Tries industry-tagged first, falls back to any featured testimonial.
+ */
+async function getTestimonial(slug: string) {
+  const payload = await getPayload({ config })
+  const tag = SLUG_TO_TAG[slug]
+
+  if (tag) {
+    const tagged = await payload.find({
+      collection: 'testimonials',
+      depth: 1,
+      where: { industryTags: { contains: tag } },
+      limit: 1,
+    })
+    if (tagged.docs[0]) return tagged.docs[0]
+  }
+
+  const featured = await payload.find({
+    collection: 'testimonials',
+    depth: 1,
+    where: { featured: { equals: true } },
+    limit: 1,
+  })
+  return featured.docs[0] ?? null
 }
 
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
@@ -49,13 +90,66 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   }
 }
 
+/** Resolve the text + link for a given ctaType from Site Settings presets. */
+function resolveCtaPreset(
+  ctaType: string | undefined | null,
+  settings: Awaited<ReturnType<typeof getSiteSettings>>,
+): { text: string; link: string } {
+  const p = settings?.ctaPresets as Record<string, string> | undefined
+  switch (ctaType) {
+    case 'signup':
+      return {
+        text: p?.signUpCtaText ?? 'Create Account',
+        link: p?.signUpCtaLink ?? 'https://portal.unihop.app/register',
+      }
+    case 'shopper':
+      return {
+        text: p?.shopperCtaText ?? 'Place an Order',
+        link: p?.shopperCtaLink ?? 'https://unihop.app',
+      }
+    case 'sales':
+    default:
+      return {
+        text: p?.salesCtaText ?? 'Talk to Sales',
+        link: p?.salesCtaLink ?? '/contact#quote-form',
+      }
+  }
+}
+
 export default async function IndustryPage({ params }: Args) {
   const { slug } = await params
-  const [page, settings] = await Promise.all([getIndustryPage(slug), getSiteSettings()])
+  const [page, settings, collectionTestimonial] = await Promise.all([
+    getIndustryPage(slug),
+    getSiteSettings(),
+    getTestimonial(slug),
+  ])
   if (!page) notFound()
 
-  const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
-  const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
+  // ── Primary hero CTA ──────────────────────────────────────────────────────
+  const heroPreset = resolveCtaPreset(page.hero?.ctaType as string | undefined, settings)
+  const heroCta = {
+    text: (page.hero?.ctaText as string | undefined) || heroPreset.text,
+    link: (page.hero?.ctaLink as string | undefined) || heroPreset.link,
+  }
+
+  // ── Secondary hero CTA (dual-button) ────────────────────────────────────
+  const secondaryCtaType = (page.hero as any)?.secondaryCta?.ctaType as string | undefined
+  const secondaryCtaPreset = secondaryCtaType
+    ? resolveCtaPreset(secondaryCtaType, settings)
+    : null
+  const secondaryCta = secondaryCtaPreset
+    ? {
+        text: ((page.hero as any)?.secondaryCta?.ctaText as string | undefined) || secondaryCtaPreset.text,
+        link: ((page.hero as any)?.secondaryCta?.ctaLink as string | undefined) || secondaryCtaPreset.link,
+      }
+    : null
+
+  // ── Final CTA ─────────────────────────────────────────────────────────────
+  const finalCtaPreset = resolveCtaPreset(page.finalCta?.ctaType as string | undefined, settings)
+  const finalCta = {
+    text: (page.finalCta?.ctaText as string | undefined) || finalCtaPreset.text,
+    link: (page.finalCta?.ctaLink as string | undefined) || finalCtaPreset.link,
+  }
 
   const serviceJsonLd = {
     '@context': 'https://schema.org',
@@ -106,8 +200,11 @@ export default async function IndustryPage({ params }: Args) {
           {page.hero?.subheadline && (
             <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl">{page.hero.subheadline}</p>
           )}
-          <div className="uh-fade-up-3">
-            <CtaButton text={page.hero?.ctaText ?? ctaText} href={page.hero?.ctaLink ?? ctaLink} />
+          <div className="uh-fade-up-3 flex flex-wrap gap-3">
+            <CtaButton text={heroCta.text} href={heroCta.link} variant="primary" />
+            {secondaryCta && (
+              <CtaButton text={secondaryCta.text} href={secondaryCta.link} variant="secondary" />
+            )}
           </div>
         </div>
       </section>
@@ -131,12 +228,19 @@ export default async function IndustryPage({ params }: Args) {
       {page.solution?.steps && page.solution.steps.length > 0 && (
         <section className="bg-gray-50 py-16 px-4">
           <div className="mx-auto max-w-4xl">
-            <AnimateOnScroll className="text-center mb-12">
+            <AnimateOnScroll className="text-center mb-6">
               <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
               <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
                 {page.solution.headline ?? 'How It Works'}
               </h2>
             </AnimateOnScroll>
+            {(page.solution as any)?.bridge && (
+              <AnimateOnScroll className="text-center mb-12">
+                <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
+                  {(page.solution as any).bridge}
+                </p>
+              </AnimateOnScroll>
+            )}
             {(() => {
               const steps = page.solution?.steps ?? []
 
@@ -201,33 +305,42 @@ export default async function IndustryPage({ params }: Args) {
       )}
 
       {/* ── Social Proof ── */}
-      {((page.socialProof?.stats?.length ?? 0) > 0 || page.socialProof?.testimonial?.quote) && (
-        <section className="bg-[var(--color-uh-blue-dark)] text-white py-16 px-4">
-          <div className="mx-auto max-w-5xl">
-            {page.socialProof?.stats && page.socialProof.stats.length > 0 && (
-              <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 mb-12">
-                {page.socialProof.stats.map((stat: any, i: number) => (
-                  <AnimateOnScroll key={i} delay={i * 80} className="text-center">
-                    <div className="text-3xl font-bold text-[var(--color-uh-orange)]">{stat.value}</div>
-                    <div className="text-sm text-white/70 mt-1">{stat.label}</div>
-                  </AnimateOnScroll>
-                ))}
-              </div>
-            )}
-            {page.socialProof?.testimonial?.quote && (
-              <AnimateOnScroll>
-                <blockquote className="text-center max-w-2xl mx-auto">
-                  <p className="text-xl italic mb-4">&ldquo;{page.socialProof.testimonial.quote}&rdquo;</p>
-                  <cite className="not-italic text-sm text-white/70">
-                    — {page.socialProof.testimonial.author}
-                    {page.socialProof.testimonial.company && `, ${page.socialProof.testimonial.company}`}
-                  </cite>
-                </blockquote>
-              </AnimateOnScroll>
-            )}
-          </div>
-        </section>
-      )}
+      {(() => {
+        const hasStats = (page.socialProof?.stats?.length ?? 0) > 0
+        // Prefer inline page testimonial; fall back to Testimonials collection
+        const inlineTestimonial = page.socialProof?.testimonial?.quote
+          ? page.socialProof.testimonial
+          : null
+        const testimonial = inlineTestimonial ?? collectionTestimonial ?? null
+        if (!hasStats && !testimonial) return null
+        return (
+          <section className="bg-[var(--color-uh-blue-dark)] text-white py-16 px-4">
+            <div className="mx-auto max-w-5xl">
+              {hasStats && (
+                <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 mb-12">
+                  {page.socialProof!.stats!.map((stat: any, i: number) => (
+                    <AnimateOnScroll key={i} delay={i * 80} className="text-center">
+                      <div className="text-3xl font-bold text-[var(--color-uh-orange)]">{stat.value}</div>
+                      <div className="text-sm text-white/70 mt-1">{stat.label}</div>
+                    </AnimateOnScroll>
+                  ))}
+                </div>
+              )}
+              {testimonial && (
+                <AnimateOnScroll>
+                  <blockquote className="text-center max-w-2xl mx-auto">
+                    <p className="text-xl italic mb-4">&ldquo;{(testimonial as any).quote}&rdquo;</p>
+                    <cite className="not-italic text-sm text-white/70">
+                      — {(testimonial as any).author}
+                      {(testimonial as any).company && `, ${(testimonial as any).company}`}
+                    </cite>
+                  </blockquote>
+                </AnimateOnScroll>
+              )}
+            </div>
+          </section>
+        )
+      })()}
 
       {/* ── FAQ ── */}
       {page.faqs && page.faqs.length > 0 && (
@@ -281,10 +394,7 @@ export default async function IndustryPage({ params }: Args) {
           {page.finalCta?.subheadline && (
             <p className="text-white/80 mb-6">{page.finalCta.subheadline}</p>
           )}
-          <CtaButton
-            text={page.finalCta?.ctaText ?? ctaText}
-            href={page.finalCta?.ctaLink ?? ctaLink}
-          />
+          <CtaButton text={finalCta.text} href={finalCta.link} />
         </AnimateOnScroll>
       </section>
     </>
