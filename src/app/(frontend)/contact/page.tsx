@@ -11,13 +11,13 @@ import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { getServerSideURL } from '@/utilities/getURL'
 
-const portalRegisterHref = 'https://portal.staging.unihop.app/register'
+const portalRegisterHref = 'https://portal.unihop.app/register'
 const supportChatHref = 'https://help.unihop.app'
 
 export const metadata: Metadata = {
-  title: 'Contact UniHop | Sales, Quotes, and Support Routing',
+  title: 'Contact UniHop | Get Started or Request a Quote',
   description:
-    'Create a UniHop account, request a quote, or get routed to the right support channel for your business or delivery question.',
+    'Start a free UniHop account, request a custom delivery quote, or reach the right support channel — all in one place.',
 }
 
 async function getContactForm(): Promise<Form | null> {
@@ -61,18 +61,18 @@ export default async function ContactPage() {
         <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
         <AnimateOnScroll className="relative mx-auto max-w-4xl text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-sm font-medium text-white/80">
-            Business contact
+            We&rsquo;re here to help
           </div>
           <h1 className="text-4xl font-bold md:text-5xl mb-4">
-            Create an Account or Talk to Sales
+            Let&rsquo;s Get You Set Up
           </h1>
           <p className="mx-auto max-w-3xl text-lg text-white/80 mb-8">
-            Start on your own in the portal, request a quote for a more customized rollout, or
-            route support questions to the right channel without bouncing between pages.
+            Create your account and start sending same-day orders today, or reach out if you&rsquo;d
+            like help building a custom delivery program that fits your volume and workflow.
           </p>
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <CtaButton text="Create Account" href={portalRegisterHref} />
-            <CtaButton text="Talk to Sales" href="/contact#quote-form" variant="secondary" />
+            <CtaButton text="Talk to Sales" href="/contact#quote-form" variant="secondary-inverted" />
           </div>
         </AnimateOnScroll>
       </section>
@@ -84,10 +84,10 @@ export default async function ContactPage() {
               <div className="h-full rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                 <Rocket className="h-8 w-8 text-[var(--color-uh-orange)] mb-4" />
                 <h2 className="text-xl font-semibold text-[var(--color-uh-blue)] mb-2">
-                  Ready to start on your own?
+                  Start Delivering Today
                 </h2>
                 <p className="text-gray-600 mb-5">
-                  Create your account, set up billing, and start sending orders through the portal.
+                  Create your account, set up billing, and place your first order through the portal — no sales call needed.
                 </p>
                 <CtaButton text="Create Account" href={portalRegisterHref} className="w-full" />
               </div>
@@ -97,11 +97,11 @@ export default async function ContactPage() {
               <div className="h-full rounded-2xl border border-gray-200 bg-white p-6 shadow-sm">
                 <MessageSquareQuote className="h-8 w-8 text-[var(--color-uh-green)] mb-4" />
                 <h2 className="text-xl font-semibold text-[var(--color-uh-blue)] mb-2">
-                  Need pricing or rollout help?
+                  Want a Custom Quote?
                 </h2>
                 <p className="text-gray-600 mb-5">
-                  Use the form below if you want help with routing, white-label delivery, custom
-                  workflows, or a more consultative quote.
+                  Use the form below for help with routing, higher volumes, white-label workflows,
+                  or any setup that would benefit from a conversation first.
                 </p>
                 <CtaButton text="Jump to Quote Form" href="/contact#quote-form" className="w-full" />
               </div>
@@ -111,11 +111,11 @@ export default async function ContactPage() {
               <div className="h-full rounded-2xl border border-gray-200 bg-gray-50 p-6 shadow-sm">
                 <LifeBuoy className="h-8 w-8 text-[var(--color-uh-blue)] mb-4" />
                 <h2 className="text-xl font-semibold text-[var(--color-uh-blue)] mb-2">
-                  Existing customer or shopper?
+                  Already a Customer?
                 </h2>
                 <p className="text-gray-600 mb-5">
-                  This page is primarily for business inquiries. For active delivery support or
-                  shopper questions, use live chat instead.
+                  This page is for new business inquiries. For active delivery support, order
+                  questions, or shopper help, our team is in live chat.
                 </p>
                 <CtaButton text="Open Support Chat" href={supportChatHref} variant="secondary" className="w-full" />
               </div>

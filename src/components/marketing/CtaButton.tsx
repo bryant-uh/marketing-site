@@ -4,7 +4,8 @@ import Link from 'next/link'
 type Props = {
   text: string
   href: string
-  variant?: 'primary' | 'secondary'
+  /** primary = orange fill (any bg) | secondary = blue-bordered (light bg) | secondary-inverted = white-bordered (dark bg) */
+  variant?: 'primary' | 'secondary' | 'secondary-inverted'
   className?: string
 }
 
@@ -17,6 +18,8 @@ export function CtaButton({ text, href, variant = 'primary', className = '' }: P
     primary: 'bg-[var(--color-uh-orange)] text-[var(--color-uh-blue-dark)] hover:brightness-105',
     secondary:
       'border-2 border-[var(--color-uh-blue)] text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white',
+    'secondary-inverted':
+      'border-2 border-white/70 text-white hover:bg-white hover:text-[var(--color-uh-blue-dark)]',
   }
 
   return (

@@ -890,6 +890,10 @@ export interface IndustryPage {
   id: number;
   industryName: string;
   slug: string;
+  /**
+   * Small card thumbnail used in the nav mega-menu (planned), the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.
+   */
+  thumbnailImage?: (number | null) | Media;
   hero?: {
     headline?: string | null;
     subheadline?: string | null;
@@ -933,6 +937,10 @@ export interface IndustryPage {
   };
   solution?: {
     headline?: string | null;
+    /**
+     * Guide bridge: 2–4 sentences naming UniHop and its value for this industry. Appears between the headline and the 3 steps.
+     */
+    bridge?: string | null;
     steps?:
       | {
           stepNumber?: number | null;
@@ -1768,6 +1776,7 @@ export interface CityPagesSelect<T extends boolean = true> {
 export interface IndustryPagesSelect<T extends boolean = true> {
   industryName?: T;
   slug?: T;
+  thumbnailImage?: T;
   hero?:
     | T
     | {
@@ -1795,6 +1804,7 @@ export interface IndustryPagesSelect<T extends boolean = true> {
     | T
     | {
         headline?: T;
+        bridge?: T;
         steps?:
           | T
           | {

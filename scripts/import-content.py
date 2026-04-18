@@ -193,7 +193,10 @@ def load_city_pages(industry_slug_map: dict[str, str], file: Path | None = None)
 
     skipped_slugs: list[str] = []
     for page in pages:
-        raw = page.get("relatedIndustries", [])
+        raw = page.get("relatedIndustries")  # None if key absent
+        if raw is None:
+            # Field not in JSON — don't send it so PATCH won't clear existing relationships
+            continue
         resolved = []
         for slug in raw:
             if slug in industry_slug_map:

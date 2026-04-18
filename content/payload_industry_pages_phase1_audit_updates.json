@@ -10,25 +10,26 @@
     },
     "problem": {
       "headline": "What Makes Restaurant Delivery Hard to Manage?",
-      "description": "Restaurants need delivery that is fast enough for individual orders, careful enough for presentation, and accountable enough that the front-of-house team does not spend the shift chasing down missing orders. Marketplace apps can create reach, but they also create brand confusion, inconsistent handoff quality, and limited control once the food leaves the kitchen."
+      "description": "Getting food to your customers shouldn't be more complicated than making it. Whether you're relying on a marketplace app, running deliveries with your own staff, managing overflow when your drivers are maxed out, or handling it all yourself \u2014 there's usually a point where the cost or the workload stops making sense. Marketplace platforms can bring in new customers, but they take 15\u201330% of every order in commission, and that customer ends up belonging to the platform, not you."
     },
     "solution": {
       "headline": "How Does UniHop Work for Restaurants?",
+      "bridge": "UniHop gives restaurants a managed delivery option \u2014 live order monitoring, multiple delivery styles, and a dispatch team that watches every route. No commission on order value. No overhead of managing drivers yourself.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Tell us how delivery fits your operation, including order volume, delivery radius, and where you need more control."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first order."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Choose the delivery style that fits the job, whether that is standard coverage for routine orders or Special Handling for catering and fragile setups."
+          "title": "Send Your Orders",
+          "description": "Standard for everyday orders, Special Handling for catering runs. We assign the driver."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Use live order monitoring and support that help when something needs attention before it becomes your staff's problem."
+          "title": "We Manage Everything",
+          "description": "Live monitoring, real-time tracking, and delivery confirmation keep orders on track without pulling your team away."
         }
       ]
     },
@@ -101,26 +102,27 @@
       "ctaLink": "https://portal.staging.unihop.app/register"
     },
     "problem": {
-      "headline": "Why Is Catering Delivery So High Stakes?",
-      "description": "Catering deliveries are scheduled, presentation-sensitive, and often tied to a hard event start time. A late arrival, poor handoff, or unclear communication can damage the relationship with a client long before anyone talks about the food itself. Businesses need a delivery partner that treats catering like an operational handoff, not just another courier stop."
+      "headline": "What Makes Catering Delivery Hard to Manage?",
+      "description": "Catering delivery is higher-stakes than a routine order. Timing, presentation, and basic setup all matter in a way a missed window can undermine. Marketplace apps aren't built for this kind of job, and for high-ticket catering orders, their commission fees quietly eat into the margin on every job you work hard to win. Managing it with your own staff means coordinating vehicles, availability, and timing on top of everything else you're already running."
     },
     "solution": {
       "headline": "How Does UniHop Work for Catering?",
+      "bridge": "UniHop gives catering businesses a dedicated delivery option \u2014 Special Handling for individual jobs, Routed delivery for recurring accounts, and a dispatch team monitoring every run. No commission on order value. No driver management overhead.",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Share the event timing, delivery window, setup expectations, and any notes the driver should know before arrival."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Use Special Handling so a dedicated driver stays with the order from pickup through delivery instead of handing it off midstream."
+          "title": "Schedule Your Catering Deliveries",
+          "description": "Special Handling assigns a dedicated driver for each job. For recurring routes, Routed delivery builds a consistent driver pool that gets to know your operation."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Track the order in real time with live visibility and support that helps keep the handoff on schedule."
+          "title": "We Handle the Rest",
+          "description": "Live monitoring, tracking, and delivery confirmation keep your team informed from pickup through drop-off."
         }
       ]
     },
@@ -194,27 +196,28 @@
     },
     "problem": {
       "headline": "What Makes Floral Delivery Different?",
-      "description": "Floral delivery is presentation-sensitive and often tied to a meaningful deadline. Businesses are not just moving an item from point A to point B. They are delivering a gift, an event piece, or a customer promise that needs careful handling and a reliable handoff. Generic courier coverage can work for some routes, but many floral orders benefit from tighter oversight and more context around the delivery."
+      "description": "Whether you're handling deliveries yourself, running a small driver team, scaling during peak seasons, or new to offering delivery altogether \u2014 floral orders carry expectations that standard courier work doesn't. Arrangements are fragile, timing is meaningful, and the customer is often sending a gift for a specific moment. That requires more than a generic pickup and drop-off."
     },
     "solution": {
-      "headline": "How Does UniHop Work for Florists?",
+      "headline": "How UniHop Works for Florists",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Tell us what the order requires, including delivery timing, presentation notes, and whether the job is routine or event-specific."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Choose the delivery style that fits the arrangement, with Special Handling available for fragile or high-touch orders."
+          "title": "Send Your Arrangements",
+          "description": "Standard for routine deliveries. Special Handling assigns a careful driver for fragile or time-sensitive arrangements \u2014 we assign the driver."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Track the order from dispatch to delivery with live visibility and support that helps protect the handoff."
+          "title": "We Manage Everything",
+          "description": "Live monitoring, real-time tracking, and delivery confirmation keep orders protected without pulling your team away."
         }
-      ]
+      ],
+      "bridge": "UniHop gives florists a delivery option built for presentation-sensitive work \u2014 Special Handling for delicate arrangements, live order monitoring, and a dispatch team that watches every route. No commission on order value. No driver management overhead."
     },
     "differentiators": {
       "headline": "Why Do Floral Businesses Use UniHop?",
@@ -286,27 +289,28 @@
     },
     "problem": {
       "headline": "Why Is Retail Delivery Hard to Scale Internally?",
-      "description": "Retail delivery sounds simple until store teams start handling route questions, customer updates, and oversized orders on top of normal in-store work. Businesses need a way to offer same-day local fulfillment without building a larger delivery operation, buying vehicles, or pulling staff away from the sales floor."
+      "description": "Whether you're the owner running deliveries, managing a small driver team, handling peak-period overflow, or trying delivery for the first time \u2014 retail delivery creates operational friction. In-house drivers are overhead you can't easily scale down. Expanding delivery radius means buying more vehicles. And every delivery question that lands on store staff is a customer interaction pulled away from the sales floor."
     },
     "solution": {
-      "headline": "How Does UniHop Work for Retail?",
+      "headline": "How UniHop Works for Retail",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Tell us what you need to deliver, how often orders go out, and whether delivery is part of your everyday operation or peak-time overflow."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first order."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Use standard coverage for routine orders, or step up to oversize or higher-touch delivery styles when the item requires it."
+          "title": "Send Your Orders",
+          "description": "Standard for everyday packages, Hybrid for higher-value items, Oversize for furniture and large goods. We assign the driver."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Keep your store team focused on sales while live visibility and support help keep customers informed after pickup."
+          "title": "We Manage Everything",
+          "description": "Live monitoring and tracking keep your team informed from dispatch through delivery, so your staff spends less time fielding status questions."
         }
-      ]
+      ],
+      "bridge": "UniHop gives retailers flexible delivery options \u2014 Standard for routine orders, Hybrid for mixed loads, Oversize for bigger items \u2014 and a dispatch team managing every route. No contracts. No fleet to own or manage. No commission on order value."
     },
     "differentiators": {
       "headline": "Why Do Retail Businesses Use UniHop?",
@@ -378,27 +382,28 @@
     },
     "problem": {
       "headline": "Why Does Grocery Delivery Create Operational Drag?",
-      "description": "Grocery delivery is volume-heavy, time-sensitive, and often built around narrow customer windows. Store teams already manage substitutions, fulfillment, and front-end operations. When delivery becomes their problem too, the result is more interruptions, more status questions, and less control over the customer experience after pickup."
+      "description": "Whether you're managing marketplace relationships, running your own delivery team, handling peak-period overflow, or launching delivery for the first time \u2014 grocery operations are stretched thin. Marketplace fees quietly eat into margins on every order. In-house drivers mean payroll, insurance, and constant route coordination. And when store teams are fielding status questions all day, they're not helping customers in the aisles."
     },
     "solution": {
-      "headline": "How Does UniHop Work for Grocery Delivery?",
+      "headline": "How UniHop Works for Grocery",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Map out your order flow, delivery radius, and where delivery is creating extra work for store staff."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Choose the right delivery style for routine baskets, recurring routes, or more complex handoffs."
+          "title": "Send Your Orders",
+          "description": "Standard for everyday orders, Routed for recurring delivery routes. We assign the driver automatically for each job."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Use live order monitoring, tracking, and delivery confirmation so your team has visibility without spending the day answering delivery-status questions."
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation keep your team informed without spending the day answering status questions."
         }
-      ]
+      ],
+      "bridge": "UniHop gives grocery operators multiple delivery styles \u2014 Standard for everyday baskets, Hybrid for mixed orders, Routed for recurring routes \u2014 and a dispatch team monitoring every delivery. No commission on order value. No driver management overhead."
     },
     "differentiators": {
       "headline": "Why Do Grocery Businesses Use UniHop?",
@@ -470,27 +475,28 @@
     },
     "problem": {
       "headline": "Why Is Furniture Delivery Harder Than Standard Courier Work?",
-      "description": "Furniture deliveries are larger, harder to route, and more expensive to get wrong. Businesses often need more than a sedan, and customers usually expect tighter coordination because the order takes up space, requires time at the destination, or has a higher perceived value than a routine package."
+      "description": "Whether you're the owner handling deliveries, running a small team, dealing with overflow during busy periods, or new to offering delivery \u2014 furniture orders require more coordination than standard packages. Wrong vehicle means the job fails. Damage risks are real. Customers expect timing they can count on because the order matters to them."
     },
     "solution": {
-      "headline": "How Does UniHop Work for Furniture Delivery?",
+      "headline": "How UniHop Works for Furniture",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Share the item size, pickup and drop-off needs, and whether the job is scheduled, recurring, or one-off."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Match the order to the right vehicle, from SUVs and pickup trucks to cargo vans and box trucks."
+          "title": "Send Your Deliveries",
+          "description": "Oversize delivery matches the order to the right vehicle \u2014 SUV, pickup, cargo van, or box truck. Special Handling is available for white-glove jobs. We assign the driver."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Track the order with live visibility and support that help keep the handoff organized."
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation keep orders organized from pickup through drop-off without pulling your team away."
         }
-      ]
+      ],
+      "bridge": "UniHop gives furniture businesses the right vehicle for every job \u2014 SUVs, pickup trucks, cargo vans, box trucks \u2014 and a dispatch team watching every route. Special Handling for delicate or high-value items. No need to own or manage a fleet."
     },
     "differentiators": {
       "headline": "Why Do Furniture Businesses Use UniHop?",
@@ -562,27 +568,28 @@
     },
     "problem": {
       "headline": "What Makes Pharmacy Delivery Sensitive?",
-      "description": "Pharmacy delivery requires clear communication, reliable handoff expectations, and a customer who is often counting on the order the same day. Teams need delivery coverage that reduces follow-up work instead of creating more of it. That means visibility after pickup, a process that fits the order, and realistic customer communication about timing."
+      "description": "Whether you're handling deliveries yourself, managing a small driver team, needing overflow help during busy times, or launching delivery for the first time \u2014 pharmacy orders carry a different weight. Customers are counting on reliability. They expect discreet, professional handling. And there's no room for handoff confusion or lost status visibility."
     },
     "solution": {
-      "headline": "How Does UniHop Work for Pharmacy Delivery?",
+      "headline": "How UniHop Works for Pharmacy",
       "steps": [
         {
           "stepNumber": 1,
-          "title": "Plan the workflow",
-          "description": "Define what kinds of deliveries you want to offer, your service area, and any internal rules the delivery process needs to follow."
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
         },
         {
           "stepNumber": 2,
-          "title": "Choose the right delivery style",
-          "description": "Choose the delivery style that fits the order, whether that is routine same-day coverage or a more controlled handoff."
+          "title": "Send Your Orders",
+          "description": "Standard for routine orders, Special Handling for sensitive or time-critical deliveries. We assign the driver."
         },
         {
           "stepNumber": 3,
-          "title": "Stay informed after pickup",
-          "description": "Track the order in real time with live visibility and support that helps address issues when something needs attention."
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation give your team visibility from dispatch through completion, so fewer calls come back to the pharmacy."
         }
-      ]
+      ],
+      "bridge": "UniHop gives pharmacies reliable delivery with live order monitoring \u2014 Standard for routine orders, Hybrid for mixed loads, Special Handling for sensitive jobs. A dispatch team watches every route. No commission on order value."
     },
     "differentiators": {
       "headline": "Why Do Pharmacy Businesses Use UniHop?",

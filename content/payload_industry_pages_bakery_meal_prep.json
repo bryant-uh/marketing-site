@@ -1,0 +1,188 @@
+[
+  {
+    "industryName": "Bakery",
+    "slug": "bakery-delivery",
+    "hero": {
+      "headline": "Bakery Delivery That Protects Presentation and Hits the Morning Window",
+      "subheadline": "Your bakery juggles early wholesale routes, fragile decorated cakes, and time-specific event orders. UniHop gives you monitored delivery that fits each kind of job without pulling staff off the bench.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/contact"
+    },
+    "problem": {
+      "headline": "Why Is Bakery Delivery So Hard to Hand Off?",
+      "description": "Whether you're handling wholesale routes to cafes and grocers, managing fragile cakes for weddings and events, running a small driver team, or new to offering retail delivery — each kind of bakery order has different expectations. Generic marketplace coverage treats them all the same way, which is why decorated cakes show up tilted and wholesale routes miss the morning open."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Bakeries",
+      "bridge": "UniHop gives bakeries the right delivery style for every job — Routed for recurring wholesale drops, Special Handling for fragile cakes and event orders, Standard for everyday retail — with live order monitoring and a small pool of familiar drivers on your recurring routes. No commission on order value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Orders",
+          "description": "Routed for wholesale runs, Special Handling for decorated cakes and events, Standard for retail pickups. The driver is assigned automatically."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, real-time tracking, and branded customer updates keep orders visible so your team isn't fielding 'Where is the cake?' calls."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Do Bakeries Use UniHop?",
+      "points": [
+        {
+          "title": "Familiar Faces on the Wholesale Route",
+          "description": "For Routed and Special Handling deliveries, a small pool of familiar drivers is assigned to your account. They learn the back-door drop at the cafe, the loading dock at the grocer, and how your cakes need to sit in the vehicle."
+        },
+        {
+          "title": "Built for Presentation-Sensitive Orders",
+          "description": "Special Handling is a better fit for decorated cakes, laminated pastries, and wedding or event jobs where a dedicated driver stays with the order from pickup through delivery."
+        },
+        {
+          "title": "Scheduled Pickups, Not a Gig Queue",
+          "description": "Recurring wholesale and scheduled event orders can be planned around your production timing instead of waiting on the next available marketplace driver to accept the job."
+        },
+        {
+          "title": "Your Brand on the Handoff",
+          "description": "Customers and wholesale partners see your bakery's name on tracking links and status updates, not a third-party marketplace logo."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": []
+    },
+    "faqs": [
+      {
+        "question": "Can UniHop handle recurring wholesale bakery routes?",
+        "answer": "Yes. Routed delivery is built for recurring multi-stop routes like morning wholesale drops to cafes, restaurants, and grocery partners. A small pool of familiar drivers is assigned to your account so they learn the stops and your packaging. <a href=\"/pricing\">See our pricing</a> for the current structure."
+      },
+      {
+        "question": "Is UniHop a fit for wedding cakes and other fragile orders?",
+        "answer": "Yes. Special Handling is designed for fragile, presentation-sensitive jobs. A dedicated driver stays with the order from pickup through delivery instead of handing it off midstream, which is the right fit for tiered cakes, sugar-flower work, and event-timed arrivals."
+      },
+      {
+        "question": "Can drivers pick up early in the morning for wholesale?",
+        "answer": "Yes. Orders are accepted 24/7 and drivers are available for early pickups when the bakery opens, so wholesale routes can leave in time to make morning-open deliveries. Scheduled pickups lock in the time window in advance."
+      },
+      {
+        "question": "Does UniHop work for online retail bakery orders too?",
+        "answer": "Yes. Standard delivery is a practical fit for everyday retail bakery orders placed through your website or over the phone. UniHop covers local same-day delivery, not nationwide shipping. See <a href=\"/industries/restaurant-delivery\">restaurant delivery</a> if you also run a full dine-in cafe."
+      },
+      {
+        "question": "How much does bakery delivery cost?",
+        "answer": "UniHop uses a base fee plus per-mile pricing, not a percentage of order value. Exact cost depends on delivery style, route, and region. <a href=\"/pricing\">See our pricing</a> for the current structure."
+      }
+    ],
+    "finalCta": {
+      "headline": "Ready to improve your bakery delivery workflow?",
+      "subheadline": "Whether you are replacing a marketplace, supplementing in-house drivers, or adding delivery for the first time, UniHop can help you build a better local operation.",
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
+    },
+    "seo": {
+      "metaTitle": "Bakery Delivery for Wholesale and Retail | UniHop",
+      "metaDescription": "Monitored bakery delivery for wholesale routes, wedding cakes, and retail orders. Routed drops, Special Handling for fragile cakes, live order monitoring."
+    },
+    "published": true,
+    "contentStatus": "ai-generated"
+  },
+  {
+    "industryName": "Meal Prep",
+    "slug": "meal-prep-delivery",
+    "hero": {
+      "headline": "Meal Prep Delivery Built Around Your Weekly Drop",
+      "subheadline": "Your brand runs on batch days, cold-chain integrity, and drop notes that matter. UniHop gives you routed multi-stop delivery with a small pool of familiar drivers so each week doesn't feel like starting from scratch.",
+      "ctaText": "Get a Free Quote",
+      "ctaLink": "/contact"
+    },
+    "problem": {
+      "headline": "Why Does Meal Prep Delivery Break on a Gig Platform?",
+      "description": "Whether you're shipping a week's worth of meals on a single batch day, coordinating multi-stop routes across the city, running a small driver team, or launching delivery for the first time — meal prep creates expectations that gig platforms can't meet. Cold-chain requirements matter. Drop-note preferences matter. And your subscribers expect the same experience week after week, not a new driver every time."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Meal Prep",
+      "bridge": "UniHop gives meal prep brands a delivery option built for recurring weekly drops — Routed for multi-stop batch days, Special Handling for priority stops, with a small pool of familiar drivers on your account. Live order monitoring. Scheduled around your kitchen. No commission on order value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to schedule your first batch day."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Deliveries",
+          "description": "Routed delivery handles recurring multi-stop runs with a small pool of familiar drivers. Special Handling for stops that need extra attention."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, real-time tracking, and branded customer updates keep subscribers informed while your kitchen stays focused on production."
+        }
+      ]
+    },
+    "differentiators": {
+      "headline": "Why Do Meal Prep Brands Use UniHop?",
+      "points": [
+        {
+          "title": "A Familiar Pool of Drivers Every Week",
+          "description": "For Routed and Special Handling deliveries, a small pool of familiar drivers is assigned to your account. They learn your cold-bag swaps, porch-drop preferences, and the route so subscribers see a consistent experience each week."
+        },
+        {
+          "title": "Scheduled Around Your Kitchen",
+          "description": "Weekly batch pickups can be planned around your production schedule instead of waiting on the next available marketplace driver, which matters when hundreds of meals have to leave the kitchen in the same window."
+        },
+        {
+          "title": "Base Fee Plus Per Mile, Not a Commission",
+          "description": "UniHop charges a base fee plus per-mile rate, not a percentage of order value. For a subscription business with predictable weekly revenue, the math is easier to plan against."
+        },
+        {
+          "title": "Branded Drop-Day Experience",
+          "description": "Customers see your brand on the tracking link and status updates. The delivery feels like part of your service, not a handoff to a marketplace."
+        }
+      ]
+    },
+    "socialProof": {
+      "stats": []
+    },
+    "faqs": [
+      {
+        "question": "Can UniHop handle weekly multi-stop meal prep routes?",
+        "answer": "Yes. Routed delivery is built for recurring multi-stop runs like weekly meal prep drops. A small pool of familiar drivers is assigned to your account so they learn the stops, the packaging, and the drop-note preferences over time."
+      },
+      {
+        "question": "Do drivers understand cold-chain packaging?",
+        "answer": "For Routed and Special Handling deliveries, the assigned pool of familiar drivers learns your insulated-bag swap process and handling instructions. Share your cold-chain protocols during onboarding so they are part of the route briefing from the start."
+      },
+      {
+        "question": "Can pickups be scheduled around our batch cook day?",
+        "answer": "Yes. Scheduled pickups align to your production window instead of waiting on the next available driver. Share your batch timing in advance and the pickup is planned around it, which matters when hundreds of meals leave the kitchen in the same window."
+      },
+      {
+        "question": "Does UniHop ship meal prep orders nationwide?",
+        "answer": "No. UniHop is built for local same-day and scheduled delivery, not nationwide shipping. If your brand also ships cross-country, you will want a dedicated fulfillment partner for that side of the business. UniHop covers the local and regional drops."
+      },
+      {
+        "question": "How much does meal prep delivery cost?",
+        "answer": "UniHop uses a base fee plus per-mile pricing, not a percentage of order value. Final cost depends on route length, stop count, and delivery style. <a href=\"/pricing\">See our pricing</a> for the current structure."
+      }
+    ],
+    "finalCta": {
+      "headline": "Ready to improve your meal prep delivery workflow?",
+      "subheadline": "Whether you are replacing a marketplace, supplementing in-house drivers, or adding delivery for the first time, UniHop can help you build a better local operation.",
+      "ctaText": "Talk to Sales",
+      "ctaLink": "/contact#quote-form"
+    },
+    "seo": {
+      "metaTitle": "Meal Prep Delivery for Weekly Drop Routes | UniHop",
+      "metaDescription": "Monitored meal prep delivery with routed multi-stop drops and a familiar pool of drivers on your weekly batch day. Live order monitoring, branded handoff."
+    },
+    "published": true,
+    "contentStatus": "ai-generated"
+  }
+]

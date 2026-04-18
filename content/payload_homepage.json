@@ -3,7 +3,7 @@
     "headline": "Delivery Management for Local Businesses",
     "subheadline": "UniHop helps businesses offer delivery with nationwide coverage 24/7/365, live order monitoring, and flexible delivery styles that fit everyday orders, higher-touch jobs, and longer routes.",
     "ctaText": "Create Account",
-    "ctaLink": "https://portal.staging.unihop.app/register",
+    "ctaLink": "https://portal.unihop.app/register",
     "secondaryCtaText": "See How It Works",
     "secondaryCtaLink": "/#how-it-works"
   },
@@ -33,7 +33,7 @@
     "painPoints": [
       {
         "title": "Marketplace Delivery Can Blur Your Brand",
-        "description": "When delivery runs through someone else’s platform, the customer experience can start feeling like their workflow instead of yours."
+        "description": "When delivery runs through someone else\u2019s platform, the customer experience can start feeling like their workflow instead of yours."
       },
       {
         "title": "In-House Delivery Adds Staffing and Dispatch Work",
@@ -68,7 +68,7 @@
   },
   "industriesSection": {
     "headline": "Built for Every Local Business",
-    "subheadline": "Whether you're a restaurant, florist, or furniture store—UniHop scales to your industry.",
+    "subheadline": "Whether you're a restaurant, florist, or furniture store\u2014UniHop scales to your industry.",
     "industries": [
       {
         "name": "Restaurants & Catering",
@@ -140,7 +140,7 @@
   "testimonials": [],
   "citiesSection": {
     "headline": "Delivering Across America",
-    "subheadline": "Available nationwide—all 50 states. Here are some of our thriving markets.",
+    "subheadline": "Available nationwide\u2014all 50 states. Here are some of our thriving markets.",
     "featuredCities": [
       "baton-rouge-louisiana",
       "chicago-illinois",

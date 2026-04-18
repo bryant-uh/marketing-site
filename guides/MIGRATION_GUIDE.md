@@ -545,6 +545,15 @@ const nextConfig = {
       // Legacy city pages (when migrated)
       { source: '/pages/baton-rouge-louisiana', destination: '/delivery/baton-rouge-louisiana', permanent: true },
       // ... etc
+
+      // Legacy city lookup page (Shopify /collections zip-code search)
+      // The old /collections page was a zip-code lookup that always confirmed
+      // UniHop delivers in the entered city. The new /cities page replaces it
+      // with a full nationwide city index plus an embedded zip search widget.
+      // Any sub-paths (e.g. /collections/all, /collections?zip=70801) also
+      // redirect to /cities — the zip search is available there.
+      { source: '/collections', destination: '/cities', permanent: true },
+      { source: '/collections/:path*', destination: '/cities', permanent: true },
       
       // Phase 3: store pages
       // { source: '/products/:slug', destination: '/stores/:slug', permanent: true },

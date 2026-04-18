@@ -1,0 +1,34 @@
+[
+  {
+    "collection": "industry-pages",
+    "slug": "bakery-delivery",
+    "field": "thumbnailImage",
+    "name": "bakery-pastries-display",
+    "downloadUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80",
+    "alt": "Fresh croissants and pastries arranged on a bakery display"
+  },
+  {
+    "collection": "industry-pages",
+    "slug": "bakery-delivery",
+    "field": "hero.heroImage",
+    "name": "bakery-fresh-bread",
+    "downloadUrl": "https://images.unsplash.com/photo-1568471173242-461f0a730452?w=1600&q=80",
+    "alt": "Artisan bread and baked goods on a bakery counter"
+  },
+  {
+    "collection": "industry-pages",
+    "slug": "meal-prep-delivery",
+    "field": "thumbnailImage",
+    "name": "meal-prep-bowl",
+    "downloadUrl": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200&q=80",
+    "alt": "Healthy meal prep bowl with rice, vegetables, and grilled protein"
+  },
+  {
+    "collection": "industry-pages",
+    "slug": "meal-prep-delivery",
+    "field": "hero.heroImage",
+    "name": "meal-prep-containers",
+    "downloadUrl": "https://images.unsplash.com/photo-1569058242261-9073acf8aca2?w=1600&q=80",
+    "alt": "Prepared meal containers stacked and ready for weekly delivery"
+  }
+]

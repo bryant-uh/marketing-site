@@ -8,9 +8,14 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
+        "feature": "Pricing model",
         "unihopValue": "Managed delivery for your business",
         "competitorValue": "Marketplace and platform delivery tools"
+      },
+      {
+        "feature": "Commission on order value",
+        "unihopValue": "None. Base fee plus per-mile rate \u2014 no percentage taken from your order total.",
+        "competitorValue": "15% (Basic plan), 25% (Plus plan), or 30% (Premier plan) on Marketplace orders. DoorDash Drive uses per-delivery fees, not commission."
       },
       {
         "feature": "Customer relationship",
@@ -38,7 +43,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is DoorDash built for?</h2><p>DoorDash is best understood as marketplace and platform delivery tools. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for DoorDash.</p>",
+    "bodyContent": "<h2>What is DoorDash built for?</h2><p>DoorDash is best understood as marketplace and platform delivery tools. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for DoorDash.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like DoorDash?",
@@ -72,8 +77,8 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
-        "unihopValue": "Managed delivery for your business",
+        "feature": "Pricing model",
+        "unihopValue": "Per-delivery base fee plus per-mile rate. No commission on order value.",
         "competitorValue": "Consumer retail platform with owned inventory"
       },
       {
@@ -102,7 +107,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is GoPuff built for?</h2><p>GoPuff is best understood as consumer retail platform with owned inventory. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for GoPuff.</p>",
+    "bodyContent": "<h2>What is GoPuff built for?</h2><p>GoPuff is best understood as consumer retail platform with owned inventory. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for GoPuff.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like GoPuff?",
@@ -125,7 +130,7 @@
       "metaTitle": "UniHop vs GoPuff | Delivery Comparison",
       "metaDescription": "Compare UniHop and GoPuff for business delivery. See the differences in branding, monitoring, delivery styles, and operational fit."
     },
-    "published": true
+    "published": false
   },
   {
     "competitorName": "Grubhub",
@@ -136,9 +141,14 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
+        "feature": "Pricing model",
         "unihopValue": "Managed delivery for your business",
         "competitorValue": "Consumer marketplace for restaurant ordering"
+      },
+      {
+        "feature": "Commission on order value",
+        "unihopValue": "None. Base fee plus per-mile rate \u2014 no percentage taken from your order total.",
+        "competitorValue": "15\u201330% per order depending on plan, plus a separate delivery fee if using Grubhub's driver network."
       },
       {
         "feature": "Customer relationship",
@@ -166,7 +176,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Grubhub built for?</h2><p>Grubhub is best understood as consumer marketplace for restaurant ordering. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Grubhub.</p>",
+    "bodyContent": "<h2>What is Grubhub built for?</h2><p>Grubhub is best understood as consumer marketplace for restaurant ordering. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Grubhub.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Grubhub?",
@@ -200,9 +210,9 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
-        "unihopValue": "Managed delivery for your business",
-        "competitorValue": "Consumer marketplace for store and grocery shopping"
+        "feature": "Pricing model",
+        "unihopValue": "Per-delivery base fee plus per-mile rate. No commission on order value.",
+        "competitorValue": "Retailer pricing is negotiated through direct partnership agreements. Consumer orders also carry service fees and item markups on top of subscription costs. Fee structure is not publicly itemized."
       },
       {
         "feature": "Customer relationship",
@@ -230,7 +240,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Instacart built for?</h2><p>Instacart is best understood as consumer marketplace for store and grocery shopping. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Instacart.</p>",
+    "bodyContent": "<h2>What is Instacart built for?</h2><p>Instacart is best understood as consumer marketplace for store and grocery shopping. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Instacart.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Instacart?",
@@ -264,9 +274,14 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
+        "feature": "Pricing model",
         "unihopValue": "Managed delivery for your business",
         "competitorValue": "Consumer on-demand delivery platform"
+      },
+      {
+        "feature": "Commission on order value",
+        "unihopValue": "None. Base fee plus per-mile rate \u2014 no percentage taken from your order total.",
+        "competitorValue": "15\u201330% per order, using the same tiered commission structure as Uber Eats. Postmates now runs on Uber's infrastructure."
       },
       {
         "feature": "Customer relationship",
@@ -294,7 +309,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Postmates built for?</h2><p>Postmates is best understood as consumer on-demand delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Postmates.</p>",
+    "bodyContent": "<h2>What is Postmates built for?</h2><p>Postmates is best understood as consumer on-demand delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Postmates.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Postmates?",
@@ -328,8 +343,8 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
-        "unihopValue": "Managed delivery for your business",
+        "feature": "Pricing model",
+        "unihopValue": "Per-delivery base fee plus per-mile rate. No commission on order value.",
         "competitorValue": "Consumer membership and delivery platform"
       },
       {
@@ -358,7 +373,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Shipt built for?</h2><p>Shipt is best understood as consumer membership and delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Shipt.</p>",
+    "bodyContent": "<h2>What is Shipt built for?</h2><p>Shipt is best understood as consumer membership and delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Shipt.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Shipt?",
@@ -381,7 +396,7 @@
       "metaTitle": "UniHop vs Shipt | Delivery Comparison",
       "metaDescription": "Compare UniHop and Shipt for business delivery. See the differences in branding, monitoring, delivery styles, and operational fit."
     },
-    "published": true
+    "published": false
   },
   {
     "competitorName": "TaskRabbit",
@@ -392,8 +407,8 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
-        "unihopValue": "Managed delivery for your business",
+        "feature": "Pricing model",
+        "unihopValue": "Per-delivery base fee plus per-mile rate. No commission on order value.",
         "competitorValue": "Task marketplace for local help and errands"
       },
       {
@@ -422,7 +437,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is TaskRabbit built for?</h2><p>TaskRabbit is best understood as task marketplace for local help and errands. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for TaskRabbit.</p>",
+    "bodyContent": "<h2>What is TaskRabbit built for?</h2><p>TaskRabbit is best understood as task marketplace for local help and errands. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for TaskRabbit.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like TaskRabbit?",
@@ -445,7 +460,7 @@
       "metaTitle": "UniHop vs TaskRabbit | Delivery Comparison",
       "metaDescription": "Compare UniHop and TaskRabbit for business delivery. See the differences in branding, monitoring, delivery styles, and operational fit."
     },
-    "published": true
+    "published": false
   },
   {
     "competitorName": "Uber Eats",
@@ -456,9 +471,14 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
+        "feature": "Pricing model",
         "unihopValue": "Managed delivery for your business",
         "competitorValue": "Consumer marketplace and platform delivery tools"
+      },
+      {
+        "feature": "Commission on order value",
+        "unihopValue": "None. Base fee plus per-mile rate \u2014 no percentage taken from your order total.",
+        "competitorValue": "20% (Lite), 25% (Plus), or 30% (Premium) on Marketplace orders as of March 2026. Uber Direct uses per-delivery fees, not commission."
       },
       {
         "feature": "Customer relationship",
@@ -486,7 +506,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Uber Eats built for?</h2><p>Uber Eats is best understood as consumer marketplace and platform delivery tools. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Uber Eats.</p>",
+    "bodyContent": "<h2>What is Uber Eats built for?</h2><p>Uber Eats is best understood as consumer marketplace and platform delivery tools. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Uber Eats.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Uber Eats?",
@@ -520,9 +540,14 @@
     },
     "comparisonFeatures": [
       {
-        "feature": "Primary model",
+        "feature": "Pricing model",
         "unihopValue": "Managed delivery for your business",
         "competitorValue": "Consumer on-demand delivery platform"
+      },
+      {
+        "feature": "Commission on order value",
+        "unihopValue": "None. Base fee plus per-mile rate \u2014 no percentage taken from your order total.",
+        "competitorValue": "Approximately 15\u201320% commission on Marketplace orders. Favor Fleet (white-label delivery) uses a flat fee per order instead."
       },
       {
         "feature": "Customer relationship",
@@ -550,7 +575,7 @@
         "competitorValue": "Businesses prioritizing a consumer platform workflow"
       }
     ],
-    "bodyContent": "<h2>What is Favor built for?</h2><p>Favor is best understood as consumer on-demand delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last reviewed on April 12, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Favor.</p>",
+    "bodyContent": "<h2>What is Favor built for?</h2><p>Favor is best understood as consumer on-demand delivery platform. That can make sense for some merchants, especially when the goal is to participate in a platform-led customer journey rather than own the delivery experience end to end.</p><h2>How is UniHop different?</h2><p>UniHop is built for businesses that want delivery to feel like part of their own operation. The customer relationship stays with your business, the delivery experience stays branded to your business, and live order monitoring helps keep orders visible after pickup. Businesses can use UniHop to replace a marketplace workflow, supplement in-house drivers, or launch delivery without building a larger team.</p><h2>When should a business choose UniHop instead?</h2><p>UniHop is the better fit when you want more control over branding, more visibility after pickup, and more flexibility in how orders are handled. That includes everyday local delivery, higher-touch Special Handling, routed schedules, and oversize jobs. If the goal is operational control rather than marketplace exposure, UniHop is usually the more direct answer.</p><h2>Review note</h2><p>Last verified: April 17, 2026. Before publishing, confirm competitor positioning and product language against current public materials for Favor.</p>",
     "faqs": [
       {
         "question": "Is UniHop a marketplace like Favor?",

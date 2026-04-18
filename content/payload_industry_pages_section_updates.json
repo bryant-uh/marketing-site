@@ -1,0 +1,142 @@
+[
+  {
+    "slug": "florist-delivery",
+    "problem": {
+      "headline": "What Makes Floral Delivery Different?",
+      "description": "Whether you're handling deliveries yourself, running a small driver team, scaling during peak seasons, or new to offering delivery altogether — floral orders carry expectations that standard courier work doesn't. Arrangements are fragile, timing is meaningful, and the customer is often sending a gift for a specific moment. That requires more than a generic pickup and drop-off."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Florists",
+      "bridge": "UniHop gives florists a delivery option built for presentation-sensitive work — Special Handling for delicate arrangements, live order monitoring, and a dispatch team that watches every route. No commission on order value. No driver management overhead.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Arrangements",
+          "description": "Standard delivery works for routine routes. Special Handling assigns a careful driver for fragile or time-sensitive jobs. We assign the driver."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, real-time tracking, and delivery confirmation keep orders protected without pulling your team away."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "retail-delivery",
+    "problem": {
+      "headline": "Why Is Retail Delivery Hard to Scale Internally?",
+      "description": "Whether you're the owner running deliveries, managing a small driver team, handling peak-period overflow, or trying delivery for the first time — retail delivery creates operational friction. In-house drivers are overhead you can't easily scale down. Expanding delivery radius means buying more vehicles. And every delivery question that lands on store staff is a customer interaction pulled away from the sales floor."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Retail",
+      "bridge": "UniHop gives retailers flexible delivery options — Standard for routine orders, Hybrid for mixed loads, Oversize for bigger items — and a dispatch team managing every route. No contracts. No fleet to own or manage. No commission on order value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first order."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Orders",
+          "description": "Match the delivery style to the item — Standard for regular packages, Oversize for furniture and large goods. The driver is assigned automatically."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring and tracking keep your team informed from dispatch through delivery, so customers get answers without stopping the store."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "grocery-delivery",
+    "problem": {
+      "headline": "Why Does Grocery Delivery Create Operational Drag?",
+      "description": "Whether you're managing marketplace relationships, running your own delivery team, handling peak-period overflow, or launching delivery for the first time — grocery operations are stretched thin. Marketplace fees quietly eat into margins on every order. In-house drivers mean payroll, insurance, and constant route coordination. And when store teams are fielding status questions all day, they're not helping customers in the aisles."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Grocery",
+      "bridge": "UniHop gives grocery operators multiple delivery styles — Standard for everyday baskets, Hybrid for mixed orders, Routed for recurring routes — and a dispatch team monitoring every delivery. No commission on order value. No driver management overhead.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Orders",
+          "description": "Choose the delivery style that fits — Standard for one-off baskets, Routed for recurring routes. The driver is assigned automatically."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation keep your team informed without spending the day answering status questions."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "furniture-delivery",
+    "problem": {
+      "headline": "Why Is Furniture Delivery Harder Than Standard Courier Work?",
+      "description": "Whether you're the owner handling deliveries, running a small team, dealing with overflow during busy periods, or new to offering delivery — furniture orders require more coordination than standard packages. Wrong vehicle means the job fails. Damage risks are real. Customers expect timing they can count on because the order matters to them."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Furniture",
+      "bridge": "UniHop gives furniture businesses the right vehicle for every job — SUVs, pickup trucks, cargo vans, box trucks — and a dispatch team watching every route. Special Handling for delicate or high-value items. No need to own or manage a fleet.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Deliveries",
+          "description": "Oversize delivery pairs the order with the right vehicle — from SUVs to box trucks. Special Handling protects high-value or fragile items. The driver is assigned automatically."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation keep orders organized from pickup through drop-off without pulling your team away."
+        }
+      ]
+    }
+  },
+  {
+    "slug": "pharmacy-delivery",
+    "problem": {
+      "headline": "What Makes Pharmacy Delivery Sensitive?",
+      "description": "Whether you're handling deliveries yourself, managing a small driver team, needing overflow help during busy times, or launching delivery for the first time — pharmacy orders carry a different weight. Customers are counting on reliability. They expect discreet, professional handling. And there's no room for handoff confusion or lost status visibility."
+    },
+    "solution": {
+      "headline": "How UniHop Works for Pharmacy",
+      "bridge": "UniHop gives pharmacies reliable delivery with live order monitoring — Standard for routine orders, Hybrid for mixed loads, Special Handling for sensitive jobs. A dispatch team watches every route. No commission on order value.",
+      "steps": [
+        {
+          "stepNumber": 1,
+          "title": "Create Your Account",
+          "description": "Sign up, connect a payment method, and you're ready to place your first delivery."
+        },
+        {
+          "stepNumber": 2,
+          "title": "Send Your Orders",
+          "description": "Choose the delivery style that fits — Standard for routine orders, Special Handling for sensitive or time-critical deliveries. The driver is assigned automatically."
+        },
+        {
+          "stepNumber": 3,
+          "title": "We Manage Everything",
+          "description": "Live monitoring, tracking, and delivery confirmation give your team visibility from dispatch through completion, so fewer calls come back to the pharmacy."
+        }
+      ]
+    }
+  }
+]
