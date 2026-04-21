@@ -160,6 +160,16 @@ export default async function IndustryPage({ params }: Args) {
     url: `${getServerSideURL()}/industries/${slug}`,
   }
 
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: getServerSideURL() },
+      { '@type': 'ListItem', position: 2, name: 'Industries', item: `${getServerSideURL()}/industries` },
+      { '@type': 'ListItem', position: 3, name: page.industryName, item: `${getServerSideURL()}/industries/${slug}` },
+    ],
+  }
+
   const relatedCities = (page.relatedCities as any[] | undefined) ?? []
   const heroImage = page.hero?.heroImage
   const heroImageUrl =
@@ -176,6 +186,10 @@ export default async function IndustryPage({ params }: Args) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* ── Hero ── */}

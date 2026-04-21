@@ -7,6 +7,11 @@ import { usePathname } from 'next/navigation'
 import { ChevronDown } from 'lucide-react'
 import { Logo } from '@/components/Logo/Logo'
 import type { IndustryNavItem, CompanyNavItem } from '@/utilities/fetchNavigation'
+import {
+  PORTAL_REGISTER_URL,
+  PORTAL_DASHBOARD_URL,
+  CONSUMER_SHOP_URL,
+} from '@/config/siteUrls'
 
 interface SiteNavProps {
   industries: IndustryNavItem[]
@@ -303,7 +308,7 @@ export function SiteNav({
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-3">
             <a
-              href="https://unihop.app"
+              href={CONSUMER_SHOP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="text-sm text-white/70 hover:text-white transition-colors"
@@ -312,7 +317,7 @@ export function SiteNav({
             </a>
             {loggedIn ? (
               <a
-                href="https://portal.unihop.app"
+                href={PORTAL_DASHBOARD_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)] px-4 py-2 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all active:scale-95"
@@ -321,7 +326,7 @@ export function SiteNav({
               </a>
             ) : (
               <a
-                href="https://portal.unihop.app/register"
+                href={PORTAL_REGISTER_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)] px-4 py-2 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all active:scale-95"

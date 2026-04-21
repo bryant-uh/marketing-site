@@ -169,6 +169,21 @@ export default async function CityPage({ params }: Args) {
     url: `${getServerSideURL()}/delivery/${slug}`,
   }
 
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: getServerSideURL() },
+      { '@type': 'ListItem', position: 2, name: 'Cities', item: `${getServerSideURL()}/cities` },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: `${page.cityName}, ${page.stateName}`,
+        item: `${getServerSideURL()}/delivery/${slug}`,
+      },
+    ],
+  }
+
   const relatedIndustries = (page.relatedIndustries as any[] | undefined) ?? []
 
   // Testimonial photo
@@ -182,6 +197,10 @@ export default async function CityPage({ params }: Args) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
 
       {/* ── Hero ── */}

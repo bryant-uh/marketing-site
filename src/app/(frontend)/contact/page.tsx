@@ -10,9 +10,10 @@ import { FormBlock } from '@/blocks/Form/Component'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { getServerSideURL } from '@/utilities/getURL'
+import { PORTAL_REGISTER_URL, SUPPORT_URL } from '@/config/siteUrls'
 
-const portalRegisterHref = 'https://portal.unihop.app/register'
-const supportChatHref = 'https://help.unihop.app'
+const portalRegisterHref = PORTAL_REGISTER_URL
+const supportChatHref = SUPPORT_URL
 
 export const metadata: Metadata = {
   title: 'Contact UniHop | Get Started or Request a Quote',
@@ -21,19 +22,23 @@ export const metadata: Metadata = {
 }
 
 async function getContactForm(): Promise<Form | null> {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'forms',
-    where: {
-      title: {
-        equals: 'Contact Form',
+  try {
+    const payload = await getPayload({ config })
+    const result = await payload.find({
+      collection: 'forms',
+      where: {
+        title: {
+          equals: 'Contact Form',
+        },
       },
-    },
-    limit: 1,
-    pagination: false,
-  })
-
-  return (result.docs[0] as Form | undefined) ?? null
+      limit: 1,
+      pagination: false,
+    })
+    return (result.docs[0] as Form | undefined) ?? null
+  } catch (err) {
+    console.error('[ContactPage] Failed to load contact form from CMS:', err)
+    return null
+  }
 }
 
 export default async function ContactPage() {

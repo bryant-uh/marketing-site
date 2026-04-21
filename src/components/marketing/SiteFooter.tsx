@@ -1,6 +1,7 @@
 import React from 'react'
 import Link from 'next/link'
 import { Logo } from '@/components/Logo/Logo'
+import { PORTAL_REGISTER_URL, CONSUMER_SHOP_URL, SUPPORT_URL } from '@/config/siteUrls'
 
 // ── Footer link columns ──────────────────────────────────────────────────────
 // Each column has a few popular links + an "index" link at the bottom.
@@ -39,8 +40,8 @@ const footerColumns: Record<
     { label: 'About UniHop', href: '/about' },
     { label: 'Blog', href: '/blog' },
     { label: 'Talk to Sales', href: '/contact#quote-form' },
-    { label: 'Knowledge Base', href: 'https://help.unihop.app', external: true },
-    { label: 'Shop as Consumer', href: 'https://unihop.app', external: true },
+    { label: 'Knowledge Base', href: SUPPORT_URL, external: true },
+    { label: 'Shop as Consumer', href: CONSUMER_SHOP_URL, external: true },
   ],
 }
 
@@ -60,7 +61,7 @@ export function SiteFooter() {
             </p>
           </div>
           <a
-            href="https://portal.unihop.app/register"
+            href={PORTAL_REGISTER_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex min-h-11 items-center justify-center shrink-0 rounded-lg bg-[var(--color-uh-orange)] px-5 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] hover:brightness-105 transition-all self-start"

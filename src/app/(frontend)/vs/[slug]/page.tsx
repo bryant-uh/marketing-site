@@ -51,8 +51,46 @@ export default async function ComparisonPage({ params }: Args) {
   const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
   const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
 
+  const pageTitle =
+    page.hero?.headline ??
+    `UniHop vs ${page.competitorName}: Which Is Right for Your Business?`
+
+  const comparisonJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: pageTitle,
+    description:
+      page.seo?.metaDescription ??
+      `Compare UniHop and ${page.competitorName} for local business delivery.`,
+    url: `${getServerSideURL()}/vs/${slug}`,
+  }
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: getServerSideURL() },
+      { '@type': 'ListItem', position: 2, name: 'Compare', item: `${getServerSideURL()}/vs` },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: `UniHop vs ${page.competitorName}`,
+        item: `${getServerSideURL()}/vs/${slug}`,
+      },
+    ],
+  }
+
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(comparisonJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
+
       {/* Hero */}
       <section className="uh-hero-gradient relative overflow-hidden text-white py-20 px-4">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none" />
@@ -62,8 +100,7 @@ export default async function ComparisonPage({ params }: Args) {
             Side-by-side comparison
           </div>
           <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
-            {page.hero?.headline ??
-              `UniHop vs ${page.competitorName}: Which Is Right for Your Business?`}
+            {pageTitle}
           </h1>
           {page.hero?.subheadline && (
             <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl mx-auto">
