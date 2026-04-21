@@ -34,47 +34,47 @@ interface IndustriesMegaMenuProps {
 
 function IndustriesMegaMenu({ industries, showThumbnails = true, showDescriptions = true }: IndustriesMegaMenuProps) {
   return (
-    <div className="absolute top-full left-0 mt-0 w-[520px] rounded-xl bg-white shadow-xl ring-1 ring-black/8 z-50">
-      {/* Invisible hover bridge — covers gap between button and panel */}
-      <div className="absolute -top-4 left-0 right-0 h-4" />
-      <div className="p-4">
-        <div className="grid grid-cols-2 gap-1">
-          {industries.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="flex items-center gap-3 rounded-lg p-2.5 hover:bg-[var(--color-uh-blue)]/5 transition-colors group"
-            >
-              {showThumbnails && item.img && (
-                <div className="relative h-10 w-10 shrink-0 rounded-lg overflow-hidden bg-gray-100">
-                  <Image
-                    src={item.img}
-                    alt={item.label}
-                    fill
-                    className="object-cover"
-                    sizes="40px"
-                    unoptimized
-                  />
-                </div>
-              )}
-              <div className="min-w-0">
-                <div className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)] leading-snug">
-                  {item.label}
-                </div>
-                {showDescriptions && item.description && (
-                  <div className="text-xs text-gray-400 mt-0.5 leading-snug">{item.description}</div>
+    <div className="absolute top-full left-0 pt-2 w-[520px] z-50">
+      <div className="rounded-xl bg-white shadow-xl ring-1 ring-black/8">
+        <div className="p-4">
+          <div className="grid grid-cols-2 gap-1">
+            {industries.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="flex items-center gap-3 rounded-lg p-2.5 hover:bg-[var(--color-uh-blue)]/5 transition-colors group"
+              >
+                {showThumbnails && item.img && (
+                  <div className="relative h-10 w-10 shrink-0 rounded-lg overflow-hidden bg-gray-100">
+                    <Image
+                      src={item.img}
+                      alt={item.label}
+                      fill
+                      className="object-cover"
+                      sizes="40px"
+                      unoptimized
+                    />
+                  </div>
                 )}
-              </div>
+                <div className="min-w-0">
+                  <div className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)] leading-snug">
+                    {item.label}
+                  </div>
+                  {showDescriptions && item.description && (
+                    <div className="text-xs text-gray-400 mt-0.5 leading-snug">{item.description}</div>
+                  )}
+                </div>
+              </Link>
+            ))}
+          </div>
+          <div className="border-t border-gray-100 mt-3 pt-3 px-1">
+            <Link
+              href="/industries"
+              className="block text-sm font-medium text-[var(--color-uh-blue)] hover:underline py-1"
+            >
+              Browse all industries →
             </Link>
-          ))}
-        </div>
-        <div className="border-t border-gray-100 mt-3 pt-3 px-1">
-          <Link
-            href="/industries"
-            className="block text-sm font-medium text-[var(--color-uh-blue)] hover:underline py-1"
-          >
-            Browse all industries →
-          </Link>
+          </div>
         </div>
       </div>
     </div>
@@ -89,36 +89,37 @@ interface CompanyDropdownProps {
 
 function CompanyDropdown({ companyLinks }: CompanyDropdownProps) {
   return (
-    <div className="absolute top-full left-0 mt-0 w-64 rounded-xl bg-white shadow-xl ring-1 ring-black/8 py-2 z-50">
-      <div className="absolute -top-4 left-0 right-0 h-4" />
-      <div className="px-2 py-1">
-        {companyLinks.map((item) =>
-          item.external ? (
-            <a
-              key={item.href}
-              href={item.href}
-              target={item.openInNewTab ? '_blank' : undefined}
-              rel={item.openInNewTab ? 'noopener noreferrer' : undefined}
-              className="flex flex-col rounded-lg px-3 py-2.5 hover:bg-[var(--color-uh-blue)]/5 group transition-colors"
-            >
-              <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
-                {item.label}
-              </span>
-              {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
-            </a>
-          ) : (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="flex flex-col rounded-lg px-3 py-2.5 hover:bg-[var(--color-uh-blue)]/5 group transition-colors"
-            >
-              <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
-                {item.label}
-              </span>
-              {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
-            </Link>
-          ),
-        )}
+    <div className="absolute top-full left-0 pt-2 w-64 z-50">
+      <div className="rounded-xl bg-white shadow-xl ring-1 ring-black/8 py-2">
+        <div className="px-2 py-1">
+          {companyLinks.map((item) =>
+            item.external ? (
+              <a
+                key={item.href}
+                href={item.href}
+                target={item.openInNewTab ? '_blank' : undefined}
+                rel={item.openInNewTab ? 'noopener noreferrer' : undefined}
+                className="flex flex-col rounded-lg px-3 py-2.5 hover:bg-[var(--color-uh-blue)]/5 group transition-colors"
+              >
+                <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
+                  {item.label}
+                </span>
+                {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
+              </a>
+            ) : (
+              <Link
+                key={item.href}
+                href={item.href}
+                className="flex flex-col rounded-lg px-3 py-2.5 hover:bg-[var(--color-uh-blue)]/5 group transition-colors"
+              >
+                <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
+                  {item.label}
+                </span>
+                {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
+              </Link>
+            ),
+          )}
+        </div>
       </div>
     </div>
   )
