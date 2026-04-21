@@ -67,6 +67,9 @@ export default buildConfig({
     pool: {
       connectionString: process.env.DATABASE_URL || '',
     },
+    // Disable the automatic drizzle-kit schema push in development.
+    // Schema changes must be applied via: pnpm payload migrate:create && pnpm payload migrate
+    push: false,
   }),
   collections: [Pages, Posts, Media, Categories, Users, CityPages, IndustryPages, ComparisonPages, Testimonials],
   cors: [getServerSideURL()].filter(Boolean),

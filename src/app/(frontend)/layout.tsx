@@ -7,7 +7,7 @@ import React from 'react'
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
 import { AdminBar } from '@/components/AdminBar'
-import { SiteNav } from '@/components/marketing/SiteNav'
+import { SiteNavServer } from '@/components/marketing/SiteNavServer'
 import { SiteFooter } from '@/components/marketing/SiteFooter'
 import { HeaderThemeProvider } from '@/providers/HeaderTheme'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
@@ -29,7 +29,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         <HeaderThemeProvider>
           <AdminBar adminBarProps={{ preview: isEnabled }} />
-          <SiteNav />
+          <SiteNavServer />
           {children}
           <SiteFooter />
         </HeaderThemeProvider>

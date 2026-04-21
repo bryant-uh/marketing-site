@@ -139,9 +139,29 @@ export const SiteSettings: GlobalConfig = {
         description: 'Default delivery type cards shown on city pages unless overridden per-page.',
       },
       fields: [
-        { name: 'title', type: 'text' },
-        { name: 'description', type: 'textarea' },
-        { name: 'icon', type: 'text' },
+        {
+          name: 'industryPage',
+          type: 'relationship',
+          relationTo: 'industry-pages',
+          admin: {
+            description: 'Link to an industry page. Its thumbnail image and URL are used automatically. Title and description below are optional overrides — leave blank to inherit from the industry page.',
+          },
+        },
+        {
+          name: 'title',
+          type: 'text',
+          admin: { description: 'Override the industry page name. Leave blank to use the industry page name.' },
+        },
+        {
+          name: 'description',
+          type: 'textarea',
+          admin: { description: 'Override the default description. Leave blank to use the industry page\'s subheadline.' },
+        },
+        {
+          name: 'icon',
+          type: 'text',
+          admin: { description: 'Lucide icon name shown as fallback when no industry page is linked (e.g. "utensils", "flower"). See lucide.dev/icons.' },
+        },
       ],
     },
     {

@@ -1,13 +1,16 @@
 'use client'
-import { Header } from '@/payload-types'
 import { RowLabelProps, useRowLabel } from '@payloadcms/ui'
 
-export const RowLabel: React.FC<RowLabelProps> = () => {
-  const data = useRowLabel<NonNullable<Header['navItems']>[number]>()
+interface CompanyLinkRowData {
+  label?: string
+}
 
-  const label = data?.data?.link?.label
-    ? `Nav item ${data.rowNumber !== undefined ? data.rowNumber + 1 : ''}: ${data?.data?.link?.label}`
-    : 'Row'
+export const RowLabel: React.FC<RowLabelProps> = () => {
+  const data = useRowLabel<CompanyLinkRowData>()
+
+  const label = data?.data?.label
+    ? `${data?.data?.label}`
+    : `Company link ${data.rowNumber !== undefined ? data.rowNumber + 1 : ''}`
 
   return <div>{label}</div>
 }

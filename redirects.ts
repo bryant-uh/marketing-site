@@ -31,5 +31,27 @@ export const redirects: NextConfig['redirects'] = async () => {
     permanent: true,
   }
 
-  return [internetExplorerRedirect, collectionsToCity, collectionsSubpathToCity]
+  // 301: Legacy Shopify charcuterie pages → new Charcuterie industry page
+  // The old store had two charcuterie pages (/pages/charcuterie-delivery and
+  // /pages/charcuterie-smb). Both are consolidated into the single new
+  // industry page to preserve search intent and any legacy inbound links.
+  const charcuterieLegacyToIndustry = {
+    source: '/pages/charcuterie-delivery',
+    destination: '/industries/charcuterie-delivery',
+    permanent: true,
+  }
+
+  const charcuterieSmbToIndustry = {
+    source: '/pages/charcuterie-smb',
+    destination: '/industries/charcuterie-delivery',
+    permanent: true,
+  }
+
+  return [
+    internetExplorerRedirect,
+    collectionsToCity,
+    collectionsSubpathToCity,
+    charcuterieLegacyToIndustry,
+    charcuterieSmbToIndustry,
+  ]
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import Image from 'next/image'
 import React from 'react'
 import type { LucideIcon } from 'lucide-react'
 import {
@@ -18,11 +19,46 @@ import {
   DollarSign,
   Cookie,
   Zap,
+  Package,
 } from 'lucide-react'
+import { getPayload } from 'payload'
+import config from '@payload-config'
 
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { AnimatedCounter } from '@/components/marketing/AnimatedCounter'
+
+type MediaDoc = {
+  url?: string
+  filename?: string
+  alt?: string
+  sizes?: {
+    medium?: { url?: string; filename?: string }
+    [key: string]: { url?: string; filename?: string } | undefined
+  }
+} | null
+
+function resolveMediaUrl(doc: MediaDoc, preferredSize?: string): string | null {
+  if (!doc) return null
+  if (preferredSize && doc.sizes?.[preferredSize]?.url) return doc.sizes[preferredSize]!.url!
+  if (preferredSize && doc.sizes?.[preferredSize]?.filename) return `/media/${doc.sizes[preferredSize]!.filename}`
+  if (doc.url) return doc.url
+  if (doc.filename) return `/media/${doc.filename}`
+  return null
+}
+
+const industryIcons: Record<string, LucideIcon> = {
+  'restaurant-delivery': Utensils,
+  'catering-delivery': ChefHat,
+  'florist-delivery': Flower2,
+  'floral-delivery': Flower2,
+  'retail-delivery': ShoppingBag,
+  'bakery-delivery': Cookie,
+  'grocery-delivery': ShoppingCart,
+  'furniture-delivery': Sofa,
+  'pharmacy-delivery': Pill,
+  'meal-prep-delivery': Cookie,
+}
 
 export const metadata: Metadata = {
   title: 'UniHop | B2B Delivery for Local Businesses',
@@ -118,23 +154,10 @@ const differentiators: { title: string; description: string; icon: LucideIcon }[
   },
 ]
 
-const industries: { name: string; slug: string; description: string; icon: LucideIcon }[] = [
-  { name: 'Restaurants', slug: 'restaurant-delivery', description: 'Food arrives hot, fresh, and on time. No delivery mishaps. No lost sales.', icon: Utensils },
-  { name: 'Catering & Events', slug: 'catering-delivery', description: 'Event-ready delivery. Timing is everything — we get it there on schedule.', icon: ChefHat },
-  { name: 'Florists & Gifts', slug: 'florist-delivery', description: 'Delicate items handled with care. Same-day service. Happy recipients.', icon: Flower2 },
-  { name: 'Retail & E-Commerce', slug: 'retail-delivery', description: 'Reliable same-day delivery. Your brand on every drop-off.', icon: ShoppingBag },
-  { name: 'Bakery & Meal Prep', slug: 'bakery-delivery', description: 'Recurring routes and on-time delivery for time-sensitive goods.', icon: Cookie },
-  { name: 'Grocery & Food Service', slug: 'grocery-delivery', description: 'Fresh goods delivered on schedule. No spoilage, no complaints.', icon: ShoppingCart },
-  { name: 'Furniture & Large Items', slug: 'furniture-delivery', description: 'Heavy goods delivered safely. Special handling available.', icon: Sofa },
-  { name: 'Pharmacies & Health', slug: 'pharmacy-delivery', description: 'Secure, discreet delivery. Fast turnaround when it matters most.', icon: Pill },
-]
-
 const integrations = [
-  { name: 'Toast POS', category: 'Restaurant' },
-  { name: 'Square', category: 'Retail / Café' },
-  { name: 'ezCater', category: 'Catering' },
   { name: 'Shopify', category: 'E-commerce' },
-  { name: 'WooCommerce', category: 'E-commerce' },
+  { name: 'ezCater', category: 'Catering' },  
+  { name: 'Cartwheel', category: 'Retail / Café' },
   { name: 'Custom API', category: 'Any Platform' },
 ]
 
@@ -160,7 +183,7 @@ const testimonials = [
 ]
 
 const featuredCities = [
-  { name: 'Baton Rouge', slug: 'baton-rouge-louisiana', state: 'LA' },
+  { name: 'Dallas', slug: 'dallas-texas', state: 'TX' },
   { name: 'Chicago', slug: 'chicago-illinois', state: 'IL' },
   { name: 'Miami', slug: 'miami-florida', state: 'FL' },
   { name: 'San Francisco', slug: 'san-francisco-california', state: 'CA' },
@@ -170,7 +193,16 @@ const featuredCities = [
   { name: 'New Orleans', slug: 'new-orleans-louisiana', state: 'LA' },
 ]
 
-export default function HomePage() {
+export default async function HomePage() {
+  const payload = await getPayload({ config })
+  const { docs: industries } = await payload.find({
+    collection: 'industry-pages',
+    where: { published: { equals: true } },
+    depth: 1,
+    limit: 8,
+    sort: 'industryName',
+  })
+
   return (
     <>
       {/* ── Hero ── */}
@@ -473,22 +505,58 @@ export default function HomePage() {
             <p className="text-gray-600">Whether you&apos;re a restaurant, florist, or furniture store—UniHop scales to your industry.</p>
           </AnimateOnScroll>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {industries.map((ind, i) => (
-              <AnimateOnScroll key={ind.slug} delay={i * 50}>
-                <Link
-                  href={`/industries/${ind.slug}`}
-                  className="uh-lift group block rounded-xl bg-white p-5 shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full"
-                >
-                  <ind.icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />
-                  <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{ind.name}</h3>
-                  <p className="text-sm text-gray-500 mb-4">{ind.description}</p>
-                  <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
-                    Learn more →
-                  </span>
-                </Link>
-              </AnimateOnScroll>
-            ))}
+            {(industries as any[]).map((ind, i) => {
+              const Icon = industryIcons[ind.slug] ?? Package
+              const imgDoc = ind.thumbnailImage ?? ind.hero?.heroImage ?? null
+              const imageUrl = resolveMediaUrl(imgDoc, 'medium')
+              const imageAlt = imgDoc?.alt ?? ind.industryName
+              const description = ind.hero?.subheadline ?? ind.problem?.description ?? null
+              return (
+                <AnimateOnScroll key={ind.id ?? ind.slug} delay={i * 50}>
+                  <Link
+                    href={`/industries/${ind.slug}`}
+                    className="uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden"
+                  >
+                    <div className="relative h-36 bg-[var(--color-uh-blue)]/5 overflow-hidden shrink-0">
+                      {imageUrl ? (
+                        <Image
+                          src={imageUrl}
+                          alt={imageAlt}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                        />
+                      ) : (
+                        <div className="flex h-full items-center justify-center">
+                          <Icon className="h-12 w-12 text-[var(--color-uh-blue)]/20" />
+                        </div>
+                      )}
+                      {imageUrl && (
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+                      )}
+                    </div>
+                    <div className="flex flex-col flex-1 p-4">
+                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">{ind.industryName}</h3>
+                      {description && (
+                        <p className="text-sm text-gray-500 line-clamp-2 flex-1">{description}</p>
+                      )}
+                      <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] mt-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                        Learn more →
+                      </span>
+                    </div>
+                  </Link>
+                </AnimateOnScroll>
+              )
+            })}
           </div>
+          <AnimateOnScroll className="mt-10 text-center">
+            <Link
+              href="/industries"
+              className="inline-flex items-center gap-2 rounded-lg border-2 border-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white transition-colors"
+            >
+              Browse all industries we serve →
+            </Link>
+          </AnimateOnScroll>
         </div>
       </section>
 
@@ -560,8 +628,8 @@ export default function HomePage() {
                 <div className="bg-gray-950 p-5 font-mono text-xs leading-[1.8] overflow-x-auto">
                   <p><span className="text-gray-500">// Create a new delivery order</span></p>
                   <p className="mt-1"><span className="text-purple-400">const</span> <span className="text-blue-300">order</span> <span className="text-white">=</span> <span className="text-yellow-300">await</span> <span className="text-blue-300">unihop</span><span className="text-white">.</span><span className="text-green-400">createOrder</span><span className="text-white">({"{"}</span></p>
-                  <p className="pl-5"><span className="text-orange-300">pickup</span><span className="text-white">:</span> <span className="text-green-300">&quot;123 Oak St, Baton Rouge LA&quot;</span><span className="text-white">,</span></p>
-                  <p className="pl-5"><span className="text-orange-300">dropoff</span><span className="text-white">:</span> <span className="text-green-300">&quot;456 Elm Ave, Baton Rouge LA&quot;</span><span className="text-white">,</span></p>
+                  <p className="pl-5"><span className="text-orange-300">pickup</span><span className="text-white">:</span> <span className="text-green-300">&quot;123 Oak St, Miami FL&quot;</span><span className="text-white">,</span></p>
+                  <p className="pl-5"><span className="text-orange-300">dropoff</span><span className="text-white">:</span> <span className="text-green-300">&quot;456 Elm Ave, Miami FL&quot;</span><span className="text-white">,</span></p>
                   <p className="pl-5"><span className="text-orange-300">vehicle</span><span className="text-white">:</span> <span className="text-green-300">&quot;sedan&quot;</span><span className="text-white">,</span></p>
                   <p className="pl-5"><span className="text-orange-300">items</span><span className="text-white">: [{"{"}</span></p>
                   <p className="pl-10"><span className="text-orange-300">description</span><span className="text-white">:</span> <span className="text-green-300">&quot;Restaurant Order #4821&quot;</span></p>

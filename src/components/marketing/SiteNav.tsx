@@ -6,85 +6,28 @@ import Image from 'next/image'
 import { usePathname } from 'next/navigation'
 import { ChevronDown } from 'lucide-react'
 import { Logo } from '@/components/Logo/Logo'
+import type { IndustryNavItem, CompanyNavItem } from '@/utilities/fetchNavigation'
 
-// ── Industry definitions ──────────────────────────────────────────────────────
-// Images: Unsplash CDN, w=96&h=96&fit=crop for fast, square thumbnails.
-// Replace with /public/industries/*.jpg once you have brand photography.
-
-const industries = [
-  {
-    label: 'Restaurants',
-    href: '/industries/restaurant-delivery',
-    description: 'Hot food on time, every time',
-    img: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Catering & Events',
-    href: '/industries/catering-delivery',
-    description: 'Large orders handled with care',
-    img: 'https://images.unsplash.com/photo-1555244162-803834f70033?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Florists & Gifts',
-    href: '/industries/florist-delivery',
-    description: 'Fragile, time-sensitive deliveries',
-    img: 'https://images.unsplash.com/photo-1487530811176-3780de880c2d?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Retail & E-Commerce',
-    href: '/industries/retail-delivery',
-    description: 'Same-day for local storefronts',
-    img: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Bakery',
-    href: '/industries/bakery-delivery',
-    description: 'Wholesale routes and event cakes',
-    img: 'https://images.unsplash.com/photo-1509440159596-0249088772ff?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Meal Prep',
-    href: '/industries/meal-prep-delivery',
-    description: 'Weekly multi-stop subscriber drops',
-    img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Grocery & Food Service',
-    href: '/industries/grocery-delivery',
-    description: 'Bulk, fresh, and perishable goods',
-    img: 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Furniture & Large Items',
-    href: '/industries/furniture-delivery',
-    description: 'Oversized, white-glove delivery',
-    img: 'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-  {
-    label: 'Pharmacies & Health',
-    href: '/industries/pharmacy-delivery',
-    description: 'Compliant, urgent, reliable',
-    img: 'https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=96&h=96&fit=crop&auto=format&q=70',
-  },
-]
-
-const companyLinks = [
-  { label: 'About UniHop', href: '/about', description: 'Our story and mission' },
-  { label: 'Blog', href: '/blog', description: 'Delivery insights and guides' },
-  {
-    label: 'Knowledge Base',
-    href: 'https://help.unihop.app',
-    description: 'Help docs for customers',
-    external: true,
-  },
-  { label: 'Contact Us', href: '/contact', description: 'Talk to a human' },
-]
+interface SiteNavProps {
+  industries: IndustryNavItem[]
+  citiesHref: string
+  pricingHref: string
+  companyLinks: CompanyNavItem[]
+  showIndustryThumbnails?: boolean
+  showIndustryDescriptions?: boolean
+}
 
 type MenuKey = 'industries' | 'company' | null
 
 // ── Mega-menu for Industries ──────────────────────────────────────────────────
 
-function IndustriesMegaMenu() {
+interface IndustriesMegaMenuProps {
+  industries: IndustryNavItem[]
+  showThumbnails?: boolean
+  showDescriptions?: boolean
+}
+
+function IndustriesMegaMenu({ industries, showThumbnails = true, showDescriptions = true }: IndustriesMegaMenuProps) {
   return (
     <div className="absolute top-full left-0 mt-0 w-[520px] rounded-xl bg-white shadow-xl ring-1 ring-black/8 z-50">
       {/* Invisible hover bridge — covers gap between button and panel */}
@@ -97,21 +40,25 @@ function IndustriesMegaMenu() {
               href={item.href}
               className="flex items-center gap-3 rounded-lg p-2.5 hover:bg-[var(--color-uh-blue)]/5 transition-colors group"
             >
-              <div className="relative h-10 w-10 shrink-0 rounded-lg overflow-hidden bg-gray-100">
-                <Image
-                  src={item.img}
-                  alt={item.label}
-                  fill
-                  className="object-cover"
-                  sizes="40px"
-                  unoptimized
-                />
-              </div>
+              {showThumbnails && item.img && (
+                <div className="relative h-10 w-10 shrink-0 rounded-lg overflow-hidden bg-gray-100">
+                  <Image
+                    src={item.img}
+                    alt={item.label}
+                    fill
+                    className="object-cover"
+                    sizes="40px"
+                    unoptimized
+                  />
+                </div>
+              )}
               <div className="min-w-0">
                 <div className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)] leading-snug">
                   {item.label}
                 </div>
-                <div className="text-xs text-gray-400 mt-0.5 leading-snug">{item.description}</div>
+                {showDescriptions && item.description && (
+                  <div className="text-xs text-gray-400 mt-0.5 leading-snug">{item.description}</div>
+                )}
               </div>
             </Link>
           ))}
@@ -131,7 +78,11 @@ function IndustriesMegaMenu() {
 
 // ── Company dropdown ──────────────────────────────────────────────────────────
 
-function CompanyDropdown() {
+interface CompanyDropdownProps {
+  companyLinks: CompanyNavItem[]
+}
+
+function CompanyDropdown({ companyLinks }: CompanyDropdownProps) {
   return (
     <div className="absolute top-full left-0 mt-0 w-64 rounded-xl bg-white shadow-xl ring-1 ring-black/8 py-2 z-50">
       <div className="absolute -top-4 left-0 right-0 h-4" />
@@ -141,14 +92,14 @@ function CompanyDropdown() {
             <a
               key={item.href}
               href={item.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={item.openInNewTab ? '_blank' : undefined}
+              rel={item.openInNewTab ? 'noopener noreferrer' : undefined}
               className="flex flex-col rounded-lg px-3 py-2.5 hover:bg-[var(--color-uh-blue)]/5 group transition-colors"
             >
               <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
                 {item.label}
               </span>
-              <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>
+              {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
             </a>
           ) : (
             <Link
@@ -159,7 +110,7 @@ function CompanyDropdown() {
               <span className="text-sm font-medium text-gray-800 group-hover:text-[var(--color-uh-blue)]">
                 {item.label}
               </span>
-              <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>
+              {item.description && <span className="text-xs text-gray-400 mt-0.5">{item.description}</span>}
             </Link>
           ),
         )}
@@ -210,7 +161,14 @@ function usePortalAuth() {
 
 // ── Main nav ──────────────────────────────────────────────────────────────────
 
-export function SiteNav() {
+export function SiteNav({
+  industries,
+  citiesHref,
+  pricingHref,
+  companyLinks,
+  showIndustryThumbnails = true,
+  showIndustryDescriptions = true,
+}: SiteNavProps) {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [activeMenu, setActiveMenu] = useState<MenuKey>(null)
   const navRef = useRef<HTMLElement>(null)
@@ -297,18 +255,22 @@ export function SiteNav() {
               </button>
               {activeMenu === 'industries' && (
                 <div onMouseEnter={() => openMenu('industries')} onMouseLeave={scheduleClose}>
-                  <IndustriesMegaMenu />
+                  <IndustriesMegaMenu
+                    industries={industries}
+                    showThumbnails={showIndustryThumbnails}
+                    showDescriptions={showIndustryDescriptions}
+                  />
                 </div>
               )}
             </div>
 
             {/* Cities — direct link */}
-            <Link href="/cities" className="text-sm text-white/80 hover:text-white transition-colors">
+            <Link href={citiesHref} className="text-sm text-white/80 hover:text-white transition-colors">
               Cities
             </Link>
 
             {/* Pricing */}
-            <Link href="/pricing" className="text-sm text-white/80 hover:text-white transition-colors">
+            <Link href={pricingHref} className="text-sm text-white/80 hover:text-white transition-colors">
               Pricing
             </Link>
 
@@ -331,7 +293,7 @@ export function SiteNav() {
               </button>
               {activeMenu === 'company' && (
                 <div onMouseEnter={() => openMenu('company')} onMouseLeave={scheduleClose}>
-                  <CompanyDropdown />
+                  <CompanyDropdown companyLinks={companyLinks} />
                 </div>
               )}
             </div>
@@ -403,9 +365,18 @@ export function SiteNav() {
                   className="flex items-center gap-2 py-1.5 text-sm text-white/70 hover:text-white transition-colors"
                   onClick={() => setMobileOpen(false)}
                 >
-                  <div className="relative h-6 w-6 shrink-0 rounded overflow-hidden bg-white/10">
-                    <Image src={item.img} alt={item.label} fill className="object-cover" sizes="24px" unoptimized />
-                  </div>
+                  {showIndustryThumbnails && item.img && (
+                    <div className="relative h-6 w-6 shrink-0 rounded overflow-hidden bg-white/10">
+                      <Image
+                        src={item.img}
+                        alt={item.label}
+                        fill
+                        className="object-cover"
+                        sizes="24px"
+                        unoptimized
+                      />
+                    </div>
+                  )}
                   <span className="text-xs">{item.label}</span>
                 </Link>
               ))}
@@ -420,14 +391,14 @@ export function SiteNav() {
           </MobileSection>
 
           <Link
-            href="/cities"
+            href={citiesHref}
             className="block px-2 py-2.5 text-sm text-white/80 hover:text-white transition-colors"
             onClick={() => setMobileOpen(false)}
           >
             Cities
           </Link>
           <Link
-            href="/pricing"
+            href={pricingHref}
             className="block px-2 py-2.5 text-sm text-white/80 hover:text-white transition-colors"
             onClick={() => setMobileOpen(false)}
           >
@@ -440,8 +411,8 @@ export function SiteNav() {
                 <a
                   key={item.href}
                   href={item.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={item.openInNewTab ? '_blank' : undefined}
+                  rel={item.openInNewTab ? 'noopener noreferrer' : undefined}
                   className="block py-1.5 text-sm text-white/70 hover:text-white transition-colors"
                   onClick={() => setMobileOpen(false)}
                 >

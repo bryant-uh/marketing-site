@@ -87,7 +87,7 @@ async function getCityPage(slug: string) {
 
 async function getSiteSettings() {
   const payload = await getPayload({ config })
-  return payload.findGlobal({ slug: 'site-settings' })
+  return payload.findGlobal({ slug: 'site-settings', depth: 2 })
 }
 
 async function getTestimonial(cityName: string) {
@@ -259,31 +259,75 @@ export default async function CityPage({ params }: Args) {
               <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
                 Delivery Services in {page.cityName}
               </h2>
-              <p className="text-gray-500 mt-2 text-sm">
-                Need industry-specific delivery?{' '}
-                <Link href="/industries" className="text-[var(--color-uh-blue)] font-medium hover:underline">
-                  Browse all industries we serve →
-                </Link>
-              </p>
             </AnimateOnScroll>
             <div className={`grid gap-6 ${dtGrid}`}>
               {deliveryTypes.map((dt: any, i: number) => {
-                const Icon = dt.icon ? deliveryTypeIcons[dt.icon] : null
-                return (
-                  <AnimateOnScroll key={i} delay={i * 60}>
-                    <div className="uh-lift rounded-xl bg-white p-6 shadow-sm border border-gray-100 h-full">
-                      {Icon && (
+                const indPage = dt.industryPage && typeof dt.industryPage === 'object' ? dt.industryPage : null
+                // Title and description: use the manually-entered value first, fall back to industry page
+                const displayTitle = dt.title?.trim() || indPage?.industryName || ''
+                const displayDesc = dt.description?.trim() || indPage?.hero?.subheadline || indPage?.problem?.description || ''
+                // Icon: only used as final fallback when there is no image
+                const Icon = dt.icon ? deliveryTypeIcons[dt.icon] : (indPage ? industryIcons[indPage.slug] : null)
+                // Resolve thumbnail from the linked industry page
+                const imgDoc = indPage?.thumbnailImage ?? indPage?.hero?.heroImage ?? null
+                const thumbUrl = imgDoc
+                  ? (imgDoc.sizes?.thumbnail?.url
+                    ?? (imgDoc.sizes?.thumbnail?.filename ? `/media/${imgDoc.sizes.thumbnail.filename}` : null)
+                    ?? imgDoc.url
+                    ?? (imgDoc.filename ? `/media/${imgDoc.filename}` : null))
+                  : null
+                const thumbAlt = imgDoc?.alt ?? displayTitle
+                const href = indPage?.slug ? `/industries/${indPage.slug}` : null
+                const cardClass = 'uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden'
+                const cardContent = (
+                  <>
+                    {thumbUrl ? (
+                      <div className="relative h-36 w-full overflow-hidden shrink-0">
+                        <Image
+                          src={thumbUrl}
+                          alt={thumbAlt}
+                          fill
+                          className="object-cover group-hover:scale-105 transition-transform duration-300"
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
+                      </div>
+                    ) : null}
+                    <div className="flex flex-col p-6">
+                      {!thumbUrl && Icon && (
                         <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)]/10">
                           <Icon className="h-5 w-5 text-[var(--color-uh-orange)]" />
                         </div>
                       )}
-                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{dt.title}</h3>
-                      <p className="text-sm text-gray-600">{dt.description}</p>
+                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{displayTitle}</h3>
+                      <p className="text-sm text-gray-600">{displayDesc}</p>
+                      {href && (
+                        <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] mt-3 opacity-0 group-hover:opacity-100 transition-opacity">
+                          Learn more →
+                        </span>
+                      )}
                     </div>
+                  </>
+                )
+                return (
+                  <AnimateOnScroll key={i} delay={i * 60}>
+                    {href ? (
+                      <Link href={href} className={cardClass}>{cardContent}</Link>
+                    ) : (
+                      <div className={cardClass}>{cardContent}</div>
+                    )}
                   </AnimateOnScroll>
                 )
               })}
             </div>
+            <AnimateOnScroll className="mt-10 text-center">
+              <Link
+                href="/industries"
+                className="inline-flex items-center gap-2 rounded-lg border-2 border-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white transition-colors"
+              >
+                Browse all industries we serve →
+              </Link>
+            </AnimateOnScroll>
           </div>
         </section>
       )}

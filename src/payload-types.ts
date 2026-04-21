@@ -831,8 +831,21 @@ export interface CityPage {
    */
   deliveryTypes?:
     | {
+        /**
+         * Link to an industry page. Its thumbnail image and URL are used automatically. Title and description below are optional overrides — leave blank to inherit from the industry page.
+         */
+        industryPage?: (number | null) | IndustryPage;
+        /**
+         * Override the industry page name. Leave blank to use the industry page name.
+         */
         title?: string | null;
+        /**
+         * Override the default description. Leave blank to use the industry page's subheadline.
+         */
         description?: string | null;
+        /**
+         * Lucide icon name shown as fallback when no industry page is linked (e.g. "utensils", "flower"). See lucide.dev/icons.
+         */
         icon?: string | null;
         id?: string | null;
       }[]
@@ -891,7 +904,15 @@ export interface IndustryPage {
   industryName: string;
   slug: string;
   /**
-   * Small card thumbnail used in the nav mega-menu (planned), the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.
+   * Sort order in the nav mega-menu. Lower numbers appear first (1 = top-left). Leave blank to sort alphabetically after numbered items.
+   */
+  navOrder?: number | null;
+  /**
+   * Short tagline shown under the industry name in the nav mega-menu (5–8 words). E.g. "Hot food on time, every time." Leave blank to hide the description row.
+   */
+  navTagline?: string | null;
+  /**
+   * Small card thumbnail used in the nav mega-menu, the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.
    */
   thumbnailImage?: (number | null) | Media;
   hero?: {
@@ -1725,6 +1746,7 @@ export interface CityPagesSelect<T extends boolean = true> {
   deliveryTypes?:
     | T
     | {
+        industryPage?: T;
         title?: T;
         description?: T;
         icon?: T;
@@ -1776,6 +1798,8 @@ export interface CityPagesSelect<T extends boolean = true> {
 export interface IndustryPagesSelect<T extends boolean = true> {
   industryName?: T;
   slug?: T;
+  navOrder?: T;
+  navTagline?: T;
   thumbnailImage?: T;
   hero?:
     | T
@@ -2221,23 +2245,62 @@ export interface PayloadMigrationsSelect<T extends boolean = true> {
  */
 export interface Header {
   id: number;
-  navItems?:
+  /**
+   * Industries mega-menu. Auto-populates from published Industry Pages. Use toggles below to control display options.
+   */
+  industries?: {
+    /**
+     * Display thumbnail images from each industry page in the mega-menu.
+     */
+    showThumbnails?: boolean | null;
+    /**
+     * Display short tagline under each industry name.
+     */
+    showDescriptions?: boolean | null;
+    /**
+     * Maximum number of industry pages to show in the mega-menu. Industries are sorted alphabetically. Default: 8.
+     */
+    navLimit?: number | null;
+  };
+  /**
+   * Link for the "Cities" menu item.
+   */
+  citiesLink?: {
+    type?: ('page' | 'url') | null;
+    page?: {
+      relationTo: 'pages';
+      value: number | Page;
+    } | null;
+    url?: string | null;
+  };
+  /**
+   * Link for the "Pricing" menu item.
+   */
+  pricingLink?: {
+    type?: ('page' | 'url') | null;
+    page?: {
+      relationTo: 'pages';
+      value: number | Page;
+    } | null;
+    url?: string | null;
+  };
+  /**
+   * Company dropdown menu items. Drag to reorder.
+   */
+  companyLinks?:
     | {
-        link: {
-          type?: ('reference' | 'custom') | null;
-          newTab?: boolean | null;
-          reference?:
-            | ({
-                relationTo: 'pages';
-                value: number | Page;
-              } | null)
-            | ({
-                relationTo: 'posts';
-                value: number | Post;
-              } | null);
-          url?: string | null;
-          label: string;
-        };
+        label: string;
+        type?: ('page' | 'url') | null;
+        openInNewTab?: boolean | null;
+        page?: {
+          relationTo: 'pages';
+          value: number | Page;
+        } | null;
+        url?: string | null;
+        /**
+         * Short description shown in dropdown (optional)
+         */
+        description?: string | null;
         id?: string | null;
       }[]
     | null;
@@ -2339,8 +2402,21 @@ export interface SiteSetting {
    */
   defaultDeliveryTypes?:
     | {
+        /**
+         * Link to an industry page. Its thumbnail image and URL are used automatically. Title and description below are optional overrides — leave blank to inherit from the industry page.
+         */
+        industryPage?: (number | null) | IndustryPage;
+        /**
+         * Override the industry page name. Leave blank to use the industry page name.
+         */
         title?: string | null;
+        /**
+         * Override the default description. Leave blank to use the industry page's subheadline.
+         */
         description?: string | null;
+        /**
+         * Lucide icon name shown as fallback when no industry page is linked (e.g. "utensils", "flower"). See lucide.dev/icons.
+         */
         icon?: string | null;
         id?: string | null;
       }[]
@@ -2441,18 +2517,36 @@ export interface AboutPage {
  * via the `definition` "header_select".
  */
 export interface HeaderSelect<T extends boolean = true> {
-  navItems?:
+  industries?:
     | T
     | {
-        link?:
-          | T
-          | {
-              type?: T;
-              newTab?: T;
-              reference?: T;
-              url?: T;
-              label?: T;
-            };
+        showThumbnails?: T;
+        showDescriptions?: T;
+        navLimit?: T;
+      };
+  citiesLink?:
+    | T
+    | {
+        type?: T;
+        page?: T;
+        url?: T;
+      };
+  pricingLink?:
+    | T
+    | {
+        type?: T;
+        page?: T;
+        url?: T;
+      };
+  companyLinks?:
+    | T
+    | {
+        label?: T;
+        type?: T;
+        openInNewTab?: T;
+        page?: T;
+        url?: T;
+        description?: T;
         id?: T;
       };
   updatedAt?: T;
@@ -2511,6 +2605,7 @@ export interface SiteSettingsSelect<T extends boolean = true> {
   defaultDeliveryTypes?:
     | T
     | {
+        industryPage?: T;
         title?: T;
         description?: T;
         icon?: T;

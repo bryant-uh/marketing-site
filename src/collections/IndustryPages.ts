@@ -10,6 +10,28 @@ export const IndustryPages: CollectionConfig = {
     { name: 'industryName', type: 'text', required: true },
     { name: 'slug', type: 'text', unique: true, required: true },
 
+    // ── Nav display settings (controls mega-menu appearance and order) ──────────
+    {
+      name: 'navOrder',
+      type: 'number',
+      admin: {
+        description:
+          'Sort order in the nav mega-menu. Lower numbers appear first (1 = top-left). Leave blank to sort alphabetically after numbered items.',
+        placeholder: 'e.g. 1',
+        width: '50%',
+      },
+    },
+    {
+      name: 'navTagline',
+      type: 'text',
+      maxLength: 60,
+      admin: {
+        description:
+          'Short tagline shown under the industry name in the nav mega-menu (5–8 words). E.g. "Hot food on time, every time." Leave blank to hide the description row.',
+        placeholder: 'e.g. Hot food on time, every time',
+      },
+    },
+
     // ── Thumbnail image (nav cards, /industries grid, city page industry cards) ──
     // Upload a square or landscape image optimised for small card display (400×300px+).
     // Falls back to hero.heroImage, then to a built-in Unsplash placeholder by slug.
@@ -19,7 +41,7 @@ export const IndustryPages: CollectionConfig = {
       relationTo: 'media',
       admin: {
         description:
-          'Small card thumbnail used in the nav mega-menu (planned), the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.',
+          'Small card thumbnail used in the nav mega-menu, the /industries index grid, and related-industry cards on city pages. Recommended size: 400×300 px or larger. Falls back to the hero image if not set.',
       },
     },
 
