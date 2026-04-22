@@ -218,27 +218,53 @@ git commit -m "media: add hero images for [city/industry]"
 git push origin main
 ```
 
-**Size discipline:** Before committing large originals, resize them to 1920px max width. The seed scripts download originals that can be 10-20MB — always run the optimizer before committing:
+**Size discipline:** After running a seeder script, always run the optimizer before committing. It applies KB budgets by image width across both originals and size variants:
+
+| Width | Target |
+|---|---|
+| ≤ 400px | 60 KB |
+| ≤ 700px | 100 KB |
+| ≤ 1000px | 150 KB |
+| ≤ 1500px | 250 KB |
+| > 1500px (originals + 1920px variants) | 400 KB |
 
 ```bash
 node -e "
 const sharp = require('sharp'), fs = require('fs'), path = require('path');
-const dir = 'public/media';
+const dir = path.resolve('public/media');
+const TARGETS = [
+  { maxW: 400,  targetKB: 60  },
+  { maxW: 700,  targetKB: 100 },
+  { maxW: 1000, targetKB: 150 },
+  { maxW: 1500, targetKB: 250 },
+  { maxW: 9999, targetKB: 400 },
+];
 async function run() {
-  for (const f of fs.readdirSync(dir).filter(f => /\.(jpg|jpeg|png)$/.test(f) && !/-\d+x\d+\./.test(f))) {
+  let saved = 0, count = 0;
+  for (const f of fs.readdirSync(dir).filter(f => /\.(jpg|jpeg)$/.test(f))) {
     const fp = path.join(dir, f);
-    if (fs.statSync(fp).size < 3 * 1024 * 1024) continue;
-    const tmp = fp + '.tmp';
-    await sharp(fp).resize({ width: 1920, withoutEnlargement: true }).jpeg({ quality: 85, progressive: true }).toFile(tmp);
-    fs.renameSync(tmp, fp);
-    console.log('Resized', f);
+    const kbBefore = fs.statSync(fp).size / 1024;
+    const { width: w } = await sharp(fp).metadata();
+    const bucket = TARGETS.find(t => w <= t.maxW);
+    if (!bucket || kbBefore <= bucket.targetKB) continue;
+    let q = 82, buf;
+    while (q >= 60) {
+      buf = await sharp(fp).jpeg({ quality: q, progressive: true, mozjpeg: true }).toBuffer();
+      if (buf.length / 1024 <= bucket.targetKB || q <= 60) break;
+      q -= 4;
+    }
+    fs.writeFileSync(fp + '.tmp', buf); fs.renameSync(fp + '.tmp', fp);
+    const kbAfter = buf.length / 1024;
+    console.log(f + ': ' + kbBefore.toFixed(0) + 'KB -> ' + kbAfter.toFixed(0) + 'KB (q' + q + ')');
+    saved += kbBefore - kbAfter; count++;
   }
+  console.log('Done: ' + count + ' files, ' + saved.toFixed(0) + 'KB saved');
 }
 run();
 "
 ```
 
-Payload's Sharp pipeline generates the size variants (300px → 1920px) independently, so resizing the original doesn't affect what the browser receives.
+Payload's Sharp pipeline generates the size variants (300px → 1920px) independently, so recompressing them in-place is safe — dimensions are preserved, only encoding quality changes.
 
 **Note on Vercel:** Since `public/media/` is committed to git, Vercel deploys will include all images automatically — no cloud storage adapter needed. If you ever move to user-generated uploads or a large volume of new media, revisit this decision and consider Cloudflare R2 or AWS S3 with a Payload storage adapter.
 
