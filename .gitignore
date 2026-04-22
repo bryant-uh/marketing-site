@@ -7,8 +7,8 @@ node_modules
 next-env.d.ts
 .vercel
 
-# Payload default media upload directory
-public/media/
+# Media uploads are committed to the repo (see MIGRATION_GUIDE.md § Media Files)
+# public/media/ is intentionally tracked
 
 public/robots.txt
 public/sitemap*.xml

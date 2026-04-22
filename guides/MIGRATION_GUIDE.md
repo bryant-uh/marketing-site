@@ -199,6 +199,49 @@ python content/import_content.py --all
 
 See `CLAUDE_CODE_IMPORT_PROMPT.md` for full import script documentation.
 
+### Media files
+
+`public/media/` is **committed to the repository**. All images uploaded through Payload CMS (city hero images, industry images, etc.) live here alongside their Sharp-generated size variants.
+
+**Why committed to git, not cloud storage:**
+- Images are curated, permanent assets — not user-generated content
+- Keeps deployment simple: `git pull` on the server gives you both code and media
+- No need for S3/R2 buckets, CDN config, or Payload storage adapters
+- Works seamlessly on Vercel (files are bundled into the deployment)
+
+**When adding new images via the seeder scripts:**
+
+```bash
+# After running a seeder script, commit the new files
+git add public/media/
+git commit -m "media: add hero images for [city/industry]"
+git push origin main
+```
+
+**Size discipline:** Before committing large originals, resize them to 1920px max width. The seed scripts download originals that can be 10-20MB — always run the optimizer before committing:
+
+```bash
+node -e "
+const sharp = require('sharp'), fs = require('fs'), path = require('path');
+const dir = 'public/media';
+async function run() {
+  for (const f of fs.readdirSync(dir).filter(f => /\.(jpg|jpeg|png)$/.test(f) && !/-\d+x\d+\./.test(f))) {
+    const fp = path.join(dir, f);
+    if (fs.statSync(fp).size < 3 * 1024 * 1024) continue;
+    const tmp = fp + '.tmp';
+    await sharp(fp).resize({ width: 1920, withoutEnlargement: true }).jpeg({ quality: 85, progressive: true }).toFile(tmp);
+    fs.renameSync(tmp, fp);
+    console.log('Resized', f);
+  }
+}
+run();
+"
+```
+
+Payload's Sharp pipeline generates the size variants (300px → 1920px) independently, so resizing the original doesn't affect what the browser receives.
+
+**Note on Vercel:** Since `public/media/` is committed to git, Vercel deploys will include all images automatically — no cloud storage adapter needed. If you ever move to user-generated uploads or a large volume of new media, revisit this decision and consider Cloudflare R2 or AWS S3 with a Payload storage adapter.
+
 ### Sharing content between environments
 
 Payload CMS stores content in Postgres. To move content between environments (local → staging → production), we use SQL dumps committed to the repo.
