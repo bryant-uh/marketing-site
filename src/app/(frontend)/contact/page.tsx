@@ -129,14 +129,14 @@ export default async function ContactPage() {
         </div>
       </section>
 
-      <section id="quote-form" className="py-16 px-4 bg-gray-50 scroll-mt-24">
+      <section id="quote-form" className="py-16 px-4 bg-[var(--color-uh-cream)] scroll-mt-24">
         <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[0.95fr_1.35fr]">
           <AnimateOnScroll className="lg:pr-4">
             <div className="sticky top-24">
               <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-[var(--color-uh-orange)]/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)]">
                 Request a quote
               </div>
-              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+              <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">
                 Tell us what you need
               </h2>
               <p className="text-gray-600 mb-6 leading-relaxed">

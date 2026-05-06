@@ -55,6 +55,7 @@
   --color-uh-blue: #054554;
   --color-uh-blue-light: #0a6b80;
   --color-uh-blue-dark: #033540;
+  --color-uh-cream: #FDF6EA;
 }
 
 @layer utilities {
@@ -311,6 +312,37 @@ html[data-theme='light'] {
 
 .uh-dropdown {
   animation: uh-dropdown-in 150ms ease both;
+}
+
+/* ── Brand typography scale ──────────────────────────────────────────────── */
+@layer components {
+  .uh-h1 {
+    font-size: 3rem;        /* 48px */
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .uh-h2 {
+    font-size: 2.25rem;     /* 36px */
+    font-weight: 600;
+    line-height: 1.25;
+    letter-spacing: -0.01em;
+  }
+
+  .uh-h3 {
+    font-size: 1.5rem;      /* 24px */
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .uh-eyebrow {
+    font-size: 0.75rem;     /* 12px */
+    font-weight: 700;
+    color: var(--color-uh-orange);
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+  }
 }
 
 /* ── Scroll-reveal (AnimateOnScroll) — respect reduced-motion ─────────────── */

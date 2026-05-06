@@ -208,7 +208,7 @@ export default async function IndustryPage({ params }: Args) {
         <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-[var(--color-uh-orange)]/8 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-16 -left-16 h-64 w-64 rounded-full bg-[var(--color-uh-green)]/8 blur-3xl" />
         <div className="relative mx-auto max-w-4xl w-full">
-          <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
+          <h1 className="uh-fade-up-1 uh-h1 mb-4">
             {page.hero?.headline ?? `Delivery Solutions for ${page.industryName} Businesses`}
           </h1>
           {page.hero?.subheadline && (
@@ -225,10 +225,10 @@ export default async function IndustryPage({ params }: Args) {
 
       {/* ── Problem ── */}
       {page.problem?.headline && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <AnimateOnScroll className="mx-auto max-w-3xl">
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">The challenge</p>
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-4">
+            <p className="uh-eyebrow mb-3">The challenge</p>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">
               {page.problem.headline}
             </h2>
             {page.problem.description && (
@@ -240,11 +240,11 @@ export default async function IndustryPage({ params }: Args) {
 
       {/* ── Solution / Steps ── */}
       {page.solution?.steps && page.solution.steps.length > 0 && (
-        <section className="bg-gray-50 py-16 px-4">
+        <section className="py-20 px-4">
           <div className="mx-auto max-w-4xl">
             <AnimateOnScroll className="text-center mb-6">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-3">How it works</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 {page.solution.headline ?? 'How It Works'}
               </h2>
             </AnimateOnScroll>
@@ -296,18 +296,18 @@ export default async function IndustryPage({ params }: Args) {
 
       {/* ── Differentiators ── */}
       {page.differentiators?.points && page.differentiators.points.length > 0 && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <div className="mx-auto max-w-4xl">
             <AnimateOnScroll className="text-center mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Why UniHop</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-3">Why UniHop</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 {page.differentiators.headline ?? 'Why Not Just Use DoorDash or Uber?'}
               </h2>
             </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
               {page.differentiators.points.map((point: any, i: number) => (
                 <AnimateOnScroll key={i} delay={i * 80}>
-                  <div className="uh-lift rounded-xl border border-gray-200 p-6 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full">
+                  <div className="uh-lift rounded-xl bg-white border border-gray-200 p-6 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full">
                     <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{point.title}</h3>
                     <p className="text-sm text-gray-600">{point.description}</p>
                   </div>
@@ -328,7 +328,7 @@ export default async function IndustryPage({ params }: Args) {
         const testimonial = inlineTestimonial ?? collectionTestimonial ?? null
         if (!hasStats && !testimonial) return null
         return (
-          <section className="bg-[var(--color-uh-blue-dark)] text-white py-16 px-4">
+          <section className="bg-[var(--color-uh-blue-dark)] text-white py-20 px-4">
             <div className="mx-auto max-w-5xl">
               {hasStats && (
                 <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 mb-12">
@@ -358,25 +358,30 @@ export default async function IndustryPage({ params }: Args) {
 
       {/* ── FAQ ── */}
       {page.faqs && page.faqs.length > 0 && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <div className="mx-auto max-w-3xl">
-            <AnimateOnScroll>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
+            <AnimateOnScroll className="text-center mb-12">
+              <p className="uh-eyebrow mb-3">FAQ</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 Frequently Asked Questions
               </h2>
             </AnimateOnScroll>
-            <FaqAccordion faqs={page.faqs} pageUrl={`/industries/${slug}`} />
+            <AnimateOnScroll>
+              <div className="rounded-2xl bg-white border border-gray-200 px-6 md:px-10">
+                <FaqAccordion faqs={page.faqs} pageUrl={`/industries/${slug}`} />
+              </div>
+            </AnimateOnScroll>
           </div>
         </section>
       )}
 
       {/* ── Related Cities ── */}
       {relatedCities.length > 0 && (
-        <section className="py-16 px-4 bg-gray-50">
+        <section className="py-20 px-4">
           <div className="mx-auto max-w-5xl">
             <AnimateOnScroll className="mb-8">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Where we operate</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-3">Where we operate</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 {page.industryName} Delivery by City
               </h2>
             </AnimateOnScroll>
@@ -399,10 +404,10 @@ export default async function IndustryPage({ params }: Args) {
       )}
 
       {/* ── Final CTA ── */}
-      <section className="uh-hero-gradient text-white py-16 px-4 relative overflow-hidden">
+      <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold mb-2">
+          <h2 className="uh-h2 text-white mb-2">
             {page.finalCta?.headline ?? `Ready to upgrade your ${page.industryName} delivery?`}
           </h2>
           {page.finalCta?.subheadline && (

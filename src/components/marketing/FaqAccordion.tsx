@@ -4,8 +4,8 @@ import React, { useState } from 'react'
 import { Plus, Minus } from 'lucide-react'
 
 type Faq = {
-  question: string
-  answer: string
+  question?: string | null
+  answer?: string | null
 }
 
 type Props = {
@@ -15,11 +15,16 @@ type Props = {
 
 export function FaqAccordion({ faqs, pageUrl }: Props) {
   const [openIndex, setOpenIndex] = useState<number | null>(null)
+  const validFaqs = faqs.filter((faq): faq is { question: string; answer: string } => {
+    return Boolean(faq.question?.trim() && faq.answer?.trim())
+  })
+
+  if (validFaqs.length === 0) return null
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
-    mainEntity: faqs.map((faq) => ({
+    mainEntity: validFaqs.map((faq) => ({
       '@type': 'Question',
       name: faq.question,
       acceptedAnswer: {
@@ -36,7 +41,7 @@ export function FaqAccordion({ faqs, pageUrl }: Props) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <div className="divide-y divide-gray-200">
-        {faqs.map((faq, i) => {
+        {validFaqs.map((faq, i) => {
           const isOpen = openIndex === i
           return (
             <div key={i}>

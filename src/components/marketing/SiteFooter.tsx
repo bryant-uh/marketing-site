@@ -34,11 +34,9 @@ const footerColumns: Record<
     { label: 'UniHop vs Instacart', href: '/vs/unihop-vs-instacart' },
     { label: 'UniHop vs GoPuff', href: '/vs/unihop-vs-gopuff' },
     { label: 'UniHop vs Grubhub', href: '/vs/unihop-vs-grubhub' },
-    { label: 'Browse all comparisons →', href: '/vs', highlight: true },
   ],
   Company: [
     { label: 'About UniHop', href: '/about' },
-    { label: 'Blog', href: '/blog' },
     { label: 'Talk to Sales', href: '/contact#quote-form' },
     { label: 'Knowledge Base', href: SUPPORT_URL, external: true },
     { label: 'Shop as Consumer', href: CONSUMER_SHOP_URL, external: true },

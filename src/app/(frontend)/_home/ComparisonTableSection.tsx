@@ -11,7 +11,7 @@ export function ComparisonTableSection() {
       <div className="relative mx-auto max-w-5xl">
         <AnimateOnScroll className="text-center mb-12">
           <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-4">Why UniHop</p>
-          <h2 className="text-3xl font-bold text-white leading-tight md:text-4xl">
+          <h2 className="uh-h2 text-white">
             Not Just Another Courier App
           </h2>
           <p className="mt-4 text-white/55 text-lg max-w-xl mx-auto">
@@ -76,7 +76,7 @@ export function ComparisonTableSection() {
 
         <AnimateOnScroll className="text-center mt-10">
           <Link
-            href="/vs/doordash"
+            href="/vs/unihop-vs-doordash"
             className="inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-uh-orange)] hover:underline"
           >
             See the full comparison →

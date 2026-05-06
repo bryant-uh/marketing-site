@@ -28,11 +28,11 @@ export function HeroSection({ portalRegisterHref, talkToSalesHref }: HeroSection
               </span>
               Delivering in all 50 states
             </div>
-            <h1 className="uh-fade-up-1 text-4xl font-bold leading-tight md:text-6xl mb-6">
+            <h1 className="uh-fade-up-1 text-4xl font-bold leading-tight tracking-[-0.02em] md:text-6xl mb-6">
               Stop Losing Customers<br className="hidden sm:block" /> to Bad Delivery
             </h1>
             <p className="uh-fade-up-2 text-lg text-white/80 mb-10 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-              Your customers expect fast, reliable delivery. UniHop delivers it — without destroying your margin. Human dispatch and professional drivers, nationwide.
+              UniHop pairs nationwide delivery with a live operations team that monitors every order from pickup to drop-off — so you keep your margin, your customers, and your peace of mind.
             </p>
             <div className="uh-fade-up-3 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
               <CtaButton text="Create Account" href={portalRegisterHref} />

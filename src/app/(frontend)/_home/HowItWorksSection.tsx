@@ -12,8 +12,8 @@ export function HowItWorksSection({ portalRegisterHref }: HowItWorksSectionProps
     <section id="how-it-works" className="py-20 px-4 scroll-mt-24">
       <div className="mx-auto max-w-5xl">
         <AnimateOnScroll className="text-center mb-16">
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">How it works</p>
-          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Start Delivering in Minutes, Not Months</h2>
+          <p className="uh-eyebrow mb-3">How it works</p>
+          <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">Start Delivering in Minutes, Not Months</h2>
           <p className="text-gray-600 max-w-xl mx-auto">
             No complex onboarding. No software to install. No fleet to manage.
           </p>

@@ -3,11 +3,11 @@ import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function ProblemSection() {
   return (
-    <section className="py-20 px-4 bg-gray-50">
+    <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
       <div className="mx-auto max-w-5xl">
         <AnimateOnScroll className="text-center mb-12">
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">The problem</p>
-          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+          <p className="uh-eyebrow mb-3">The problem</p>
+          <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">
             Delivery Shouldn&apos;t Cost You More Than It Makes
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
@@ -17,7 +17,7 @@ export function ProblemSection() {
         <div className="grid gap-6 sm:grid-cols-3">
           {painPoints.map((point, i) => (
             <AnimateOnScroll key={point.title} delay={i * 100}>
-              <div className="rounded-xl bg-white p-6 shadow-sm border-t-4 border-[var(--color-uh-blue)]/30 h-full">
+              <div className="rounded-xl bg-white p-6 shadow-sm border border-gray-200 h-full">
                 <h3 className="font-semibold text-gray-900 mb-2">{point.title}</h3>
                 <p className="text-sm text-gray-600">{point.description}</p>
               </div>

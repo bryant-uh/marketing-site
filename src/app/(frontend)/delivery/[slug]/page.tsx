@@ -229,7 +229,7 @@ export default async function CityPage({ params }: Args) {
             </span>
             {page.stateName} Coverage
           </div>
-          <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
+          <h1 className="uh-fade-up-1 uh-h1 mb-4">
             {page.hero?.headline ?? `Same-Day Delivery in ${page.cityName}, ${page.stateName}`}
           </h1>
           {page.hero?.subheadline && (
@@ -254,12 +254,10 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── City Description ── */}
       {page.cityDescription && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4">
           <div className="mx-auto max-w-3xl">
             <AnimateOnScroll className="mb-6">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)]">
-                Delivery in {page.cityName}
-              </p>
+              <p className="uh-eyebrow">Delivery in {page.cityName}</p>
             </AnimateOnScroll>
             <div
               className="prose prose-base max-w-none text-gray-600 [&>p]:mb-4 [&>p]:leading-relaxed [&_a]:text-[var(--color-uh-blue)] [&_a]:underline [&_a]:underline-offset-2"
@@ -271,11 +269,11 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── Delivery Types ── */}
       {deliveryTypes.length > 0 && (
-        <section className="bg-gray-50 py-16 px-4">
+        <section className="bg-[var(--color-uh-cream)] py-20 px-4">
           <div className="mx-auto max-w-5xl">
             <AnimateOnScroll className="text-center mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">What we deliver</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-3">What we deliver</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 Delivery Services in {page.cityName}
               </h2>
             </AnimateOnScroll>
@@ -353,11 +351,11 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── Why UniHop ── */}
       {page.whyUniHop?.points && page.whyUniHop.points.length > 0 && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4">
           <div className="mx-auto max-w-5xl">
             <AnimateOnScroll className="text-center mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">Why UniHop</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-3">Why UniHop</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 {page.whyUniHop.headline ?? 'Why Local Businesses Choose UniHop'}
               </h2>
             </AnimateOnScroll>
@@ -391,7 +389,7 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── Testimonial (from Testimonials collection) ── */}
       {testimonial?.quote && (
-        <section className="bg-[var(--color-uh-blue)] text-white py-16 px-4">
+        <section className="bg-[var(--color-uh-blue)] text-white py-20 px-4">
           <AnimateOnScroll className="mx-auto max-w-2xl text-center">
             {testimonialPhotoUrl && (
               <div className="mx-auto mb-6 h-16 w-16 rounded-full overflow-hidden border-2 border-white/20">
@@ -418,11 +416,11 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── Related Industries ── */}
       {relatedIndustries.length > 0 && (
-        <section className="py-16 px-4 bg-gray-50">
+        <section className="py-20 px-4">
           <div className="mx-auto max-w-5xl">
             <AnimateOnScroll className="mb-10">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Industries we serve</p>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-2">
+              <p className="uh-eyebrow mb-3">Industries we serve</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-2">
                 Delivery by Industry in {page.cityName}
               </h2>
               <p className="text-gray-600">
@@ -494,23 +492,28 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── FAQ ── */}
       {faqs.length > 0 && (
-        <section className="py-16 px-4">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <div className="mx-auto max-w-3xl">
-            <AnimateOnScroll>
-              <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
+            <AnimateOnScroll className="text-center mb-12">
+              <p className="uh-eyebrow mb-3">FAQ</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 Frequently Asked Questions
               </h2>
             </AnimateOnScroll>
-            <FaqAccordion faqs={faqs} pageUrl={`/delivery/${slug}`} />
+            <AnimateOnScroll>
+              <div className="rounded-2xl bg-white border border-gray-200 px-6 md:px-10">
+                <FaqAccordion faqs={faqs} pageUrl={`/delivery/${slug}`} />
+              </div>
+            </AnimateOnScroll>
           </div>
         </section>
       )}
 
       {/* ── Bottom CTA ── */}
-      <section className="uh-hero-gradient text-white py-16 px-4 relative overflow-hidden">
+      <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold mb-4">
+          <h2 className="uh-h2 text-white mb-4">
             Ready to simplify delivery in {page.cityName}?
           </h2>
           <p className="text-white/80 mb-6">No contracts. No minimums. Pay per delivery.</p>

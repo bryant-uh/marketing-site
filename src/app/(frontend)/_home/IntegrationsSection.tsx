@@ -16,8 +16,8 @@ export function IntegrationsSection({ talkToSalesHref }: IntegrationsSectionProp
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left */}
           <AnimateOnScroll>
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-4">Integrations</p>
-            <h2 className="text-3xl font-bold mb-5 leading-snug">Plug into Your Existing Stack</h2>
+            <p className="uh-eyebrow mb-4">Integrations</p>
+            <h2 className="uh-h2 text-white mb-5">Plug into Your Existing Stack</h2>
             <p className="text-white/60 mb-8 leading-relaxed">
               Connect UniHop to your POS, e-commerce platform, or custom app via our REST API. Orders can flow in automatically — no manual entry, no extra tools.
             </p>

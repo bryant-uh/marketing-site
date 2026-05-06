@@ -7,7 +7,7 @@ export function CitiesSection() {
     <section className="py-20 px-4">
       <div className="mx-auto max-w-5xl">
         <AnimateOnScroll className="text-center mb-10">
-          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Delivering Across America</h2>
+          <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">Delivering Across America</h2>
           <p className="text-gray-600">Available nationwide—all 50 states. Here are some of our thriving markets.</p>
         </AnimateOnScroll>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">

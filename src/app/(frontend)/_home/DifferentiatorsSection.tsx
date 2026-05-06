@@ -9,8 +9,8 @@ export function DifferentiatorsSection() {
       <div className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-[var(--color-uh-orange)]/[0.04] blur-3xl" />
       <div className="relative mx-auto max-w-5xl">
         <AnimateOnScroll className="text-center mb-12">
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-green)] mb-3">What you get</p>
-          <h2 className="text-3xl font-bold">Everything Included, Nothing Hidden</h2>
+          <p className="uh-eyebrow mb-3">What you get</p>
+          <h2 className="uh-h2 text-white">Everything Included, Nothing Hidden</h2>
         </AnimateOnScroll>
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {differentiators.map((d, i) => (

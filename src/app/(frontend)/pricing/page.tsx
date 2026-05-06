@@ -112,7 +112,7 @@ export default function PricingPage() {
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <div className="relative mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">
+            <p className="uh-eyebrow mb-3">
               Transparent pricing
             </p>
             <h1 className="text-3xl sm:text-4xl font-bold mb-4">
@@ -143,13 +143,13 @@ export default function PricingPage() {
       </section>
 
       {/* ── B2B: Delivery Style Cards ── */}
-      <section className="py-16 px-4 bg-gray-50">
+      <section className="py-16 px-4 bg-[var(--color-uh-cream)]">
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll className="text-center mb-12">
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-2">
+            <p className="uh-eyebrow mb-2">
               For local businesses
             </p>
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">
+            <h2 className="uh-h2 text-[var(--color-uh-blue)]">
               Four Delivery Styles, One Platform
             </h2>
             <p className="text-gray-500 mt-3 max-w-lg mx-auto text-sm">
@@ -245,7 +245,8 @@ export default function PricingPage() {
       <section className="py-16 px-4 bg-white">
         <div className="mx-auto max-w-5xl">
           <AnimateOnScroll className="text-center mb-10">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)]">What Affects Your Price</h2>
+            <p className="uh-eyebrow mb-2">Pricing breakdown</p>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)]">What Affects Your Price</h2>
             <p className="text-gray-500 mt-2 text-sm max-w-md mx-auto">
               All pricing is transparent and distance-based. No subscriptions, no surprise fees.
             </p>
@@ -270,10 +271,11 @@ export default function PricingPage() {
       </section>
 
       {/* ── Trust bar ── */}
-      <section className="py-12 px-4 bg-gray-50 border-y border-gray-100">
+      <section className="py-12 px-4 bg-[var(--color-uh-cream)]">
         <div className="mx-auto max-w-3xl">
           <AnimateOnScroll className="text-center mb-6">
-            <h2 className="text-lg font-bold text-[var(--color-uh-blue)]">No Surprises</h2>
+            <p className="uh-eyebrow mb-2">Our commitment</p>
+            <h2 className="uh-h3 text-[var(--color-uh-blue)]">No Surprises</h2>
           </AnimateOnScroll>
           <ul className="space-y-3">
             {trustItems.map((item) => (
@@ -289,9 +291,9 @@ export default function PricingPage() {
       {/* ── Consumer / Shopper section ── */}
       <section className="py-16 px-4 bg-white">
         <div className="mx-auto max-w-4xl">
-          <div className="rounded-2xl border border-gray-100 bg-gray-50 p-8 flex flex-col sm:flex-row items-start sm:items-center gap-6">
+          <div className="rounded-2xl border border-gray-100 bg-[var(--color-uh-cream)] p-8 flex flex-col sm:flex-row items-start sm:items-center gap-6">
             <div className="flex-1">
-              <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-1">
+              <p className="uh-eyebrow mb-1">
                 Shopping for yourself?
               </p>
               <h2 className="text-xl font-bold text-[var(--color-uh-blue)] mb-2">
@@ -321,7 +323,7 @@ export default function PricingPage() {
         <div className="relative mx-auto max-w-2xl text-center">
           <AnimateOnScroll>
             <Phone className="h-10 w-10 text-[var(--color-uh-orange)] mx-auto mb-4" />
-            <h2 className="text-2xl font-bold mb-3">
+            <h2 className="uh-h2 mb-3">
               Want a Quote for Your Business?
             </h2>
             <p className="text-white/70 mb-6 max-w-md mx-auto">

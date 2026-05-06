@@ -12,7 +12,17 @@ function parseValue(value: string): Parsed | null {
   return { number: parseFloat(raw), suffix: match[2] ?? '', decimals }
 }
 
-export function AnimatedCounter({ value, label }: { value: string; label: string }) {
+export function AnimatedCounter({
+  value,
+  label,
+  valueClassName = 'text-2xl font-bold text-[var(--color-uh-orange)]',
+  labelClassName = 'text-xs text-white/60 mt-1',
+}: {
+  value: string
+  label: string
+  valueClassName?: string
+  labelClassName?: string
+}) {
   const parsed = parseValue(value)
   const [display, setDisplay] = useState(parsed ? `0${parsed.suffix}` : value)
   const ref = useRef<HTMLDivElement>(null)
@@ -50,8 +60,8 @@ export function AnimatedCounter({ value, label }: { value: string; label: string
 
   return (
     <div ref={ref} className="text-center">
-      <div className="text-2xl font-bold text-[var(--color-uh-orange)]">{display}</div>
-      <div className="text-xs text-white/60 mt-1">{label}</div>
+      <div className={valueClassName}>{display}</div>
+      <div className={labelClassName}>{label}</div>
     </div>
   )
 }

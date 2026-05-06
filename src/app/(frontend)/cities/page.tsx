@@ -7,6 +7,7 @@ import { MapPin } from 'lucide-react'
 
 import { ZipSearch } from '@/components/marketing/ZipSearch'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
+import { CtaButton } from '@/components/marketing/CtaButton'
 
 export const metadata: Metadata = {
   title: 'UniHop Delivery Cities — We Deliver Everywhere in the U.S.',
@@ -58,10 +59,10 @@ export default async function CitiesIndexPage() {
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <div className="relative mx-auto max-w-4xl text-center">
           <AnimateOnScroll>
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">
+            <p className="uh-eyebrow mb-3">
               Nationwide Coverage
             </p>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4">
+            <h1 className="uh-h1 mb-4">
               UniHop Delivers Everywhere in the U.S.
             </h1>
             <p className="text-white/70 text-lg mb-8 max-w-xl mx-auto">
@@ -95,10 +96,11 @@ export default async function CitiesIndexPage() {
       </section>
 
       {/* ── City directory ── */}
-      <section className="py-16 px-4 bg-gray-50">
+      <section className="py-16 px-4 bg-[var(--color-uh-cream)]">
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll className="mb-10 text-center">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-2">
+            <p className="uh-eyebrow mb-2">City guides</p>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-2">
               Featured Markets
             </h2>
             <p className="text-gray-500 text-sm max-w-lg mx-auto">
@@ -156,7 +158,7 @@ export default async function CitiesIndexPage() {
       <section className="py-16 px-4 bg-white">
         <div className="mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-3">
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-3">
               Don't see your city listed?
             </h2>
             <p className="text-gray-600 mb-6">
@@ -164,20 +166,12 @@ export default async function CitiesIndexPage() {
               localized content — but your city is covered. Check your zip above or talk to our team.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/contact#quote-form"
-                className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-white hover:-translate-y-0.5 hover:shadow-md transition-all"
-              >
-                Talk to Sales
-              </Link>
-              <a
+              <CtaButton text="Talk to Sales" href="/contact#quote-form" />
+              <CtaButton
+                text="Create Account"
                 href="https://portal.unihop.app/register"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center justify-center rounded-lg border-2 border-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white transition-all"
-              >
-                Create Account
-              </a>
+                variant="secondary"
+              />
             </div>
           </AnimateOnScroll>
         </div>

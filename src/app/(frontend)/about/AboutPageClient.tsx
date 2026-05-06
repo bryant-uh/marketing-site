@@ -24,7 +24,7 @@ const iconMap: Record<string, LucideIcon> = {
 }
 
 type Testimonial = {
-  id: string
+  id: string | number
   quote: string
   author: string
   authorTitle?: string | null
@@ -84,10 +84,11 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
   return (
     <>
       {/* ── 1. Hero ── */}
-      <section className="bg-[var(--color-uh-blue)] text-white py-24 px-4">
-        <div className="max-w-4xl mx-auto text-center">
+      <section className="uh-hero-gradient text-white py-24 px-4 relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
+        <div className="relative max-w-4xl mx-auto text-center">
           <AnimateOnScroll>
-            <h1 className="text-5xl font-bold mb-6 leading-tight">
+            <h1 className="uh-h1 mb-6 leading-tight">
               {hero?.headline ?? 'Delivery, Managed.'}
             </h1>
             <p className="text-xl text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed">
@@ -101,6 +102,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
           </AnimateOnScroll>
         </div>
       </section>
+
 
       {/* ── 2. Mission Statement ── */}
       {data.missionStatement && (
@@ -125,7 +127,7 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
               ))}
             </AnimateOnScroll>
             <AnimateOnScroll delay={150} className="hidden md:flex items-center justify-center">
-              <div className="rounded-2xl bg-gray-50 border border-gray-100 p-10 text-center w-full">
+              <div className="rounded-2xl bg-[var(--color-uh-cream)] border border-gray-100 p-10 text-center w-full">
                 <div className="text-5xl font-bold text-[var(--color-uh-blue)] mb-2">2021</div>
                 <div className="text-sm text-gray-500 mb-8">Founded</div>
                 <div className="text-5xl font-bold text-[var(--color-uh-orange)] mb-2">4.98/5</div>
@@ -140,10 +142,11 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
 
       {/* ── 4. How It Works ── */}
       {howItWorks?.steps && howItWorks.steps.length > 0 && (
-        <section className="py-20 px-4 bg-gray-50">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <div className="max-w-4xl mx-auto">
             <AnimateOnScroll className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+              <p className="uh-eyebrow mb-2">How it works</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 {howItWorks.headline ?? 'Monitored Delivery — Not Just a Courier App'}
               </h2>
             </AnimateOnScroll>
@@ -179,7 +182,8 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
         <section className="py-20 px-4 bg-white">
           <div className="max-w-5xl mx-auto">
             <AnimateOnScroll className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)]">How We Work</h2>
+              <p className="uh-eyebrow mb-2">Our principles</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">How We Work</h2>
             </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
               {values.map((value, i) => {
@@ -221,10 +225,11 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
 
       {/* ── 7. Testimonials ── */}
       {testimonials.length > 0 && (
-        <section className="py-20 px-4 bg-gray-50">
+        <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <div className="max-w-5xl mx-auto">
             <AnimateOnScroll className="text-center mb-12">
-              <h2 className="text-3xl font-bold text-[var(--color-uh-blue)]">
+              <p className="uh-eyebrow mb-2">What businesses say</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
                 What Businesses Say
               </h2>
             </AnimateOnScroll>
@@ -255,18 +260,18 @@ export default function AboutPageClient({ data }: { data: AboutData }) {
       )}
 
       {/* ── 8. Final CTA ── */}
-      <section className="bg-[var(--color-uh-orange)] py-20 px-4 text-center">
-        <AnimateOnScroll className="max-w-2xl mx-auto">
-          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">
+      <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden text-center">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
+        <AnimateOnScroll className="relative max-w-2xl mx-auto">
+          <h2 className="uh-h2 text-white mb-4">
             {finalCta?.headline ?? 'Ready to simplify your delivery operation?'}
           </h2>
-          <p className="text-[var(--color-uh-blue)]/80 mb-8 text-lg">
+          <p className="text-white/70 mb-8 text-lg">
             {finalCta?.subheadline ?? 'Need pricing, rollout guidance, or a delivery plan that fits your operation?'}
           </p>
           <CtaButton
             text={finalCta?.ctaText ?? 'Talk to Sales'}
             href={finalCta?.ctaLink ?? '/contact#quote-form'}
-            variant="secondary"
           />
         </AnimateOnScroll>
       </section>

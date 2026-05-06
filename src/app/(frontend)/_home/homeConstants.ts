@@ -16,6 +16,7 @@ import {
   Cookie,
   Zap,
   Package,
+  Route,
 } from 'lucide-react'
 
 export const industryIcons: Record<string, LucideIcon> = {
@@ -42,7 +43,7 @@ export const painPoints = [
   {
     title: 'Platform Commissions Are Destroying Your Margin',
     description:
-      "DoorDash Drive, Uber Direct, and similar platforms keep 15–30% of every order. That's profit that should stay in your business—not theirs.",
+      "Third-party marketplace platforms take 15–30% of every order in commission fees. That's margin that should stay in your business—not theirs.",
   },
   {
     title: 'Unmonitored Deliveries Hurt Your Brand',
@@ -116,6 +117,47 @@ export const differentiators: { title: string; description: string; icon: Lucide
   },
 ]
 
+export const deliveryStyles: {
+  name: string
+  tagline: string
+  description: string
+  icon: LucideIcon
+  tags: string[]
+}[] = [
+  {
+    name: 'Standard',
+    tagline: 'High-volume individual orders',
+    description:
+      'A driver from the dispatch network picks up and delivers your order directly. The most cost-effective option for businesses sending frequent individual orders.',
+    icon: Zap,
+    tags: ['Restaurants', 'Retail', 'Grocery'],
+  },
+  {
+    name: 'Hybrid',
+    tagline: 'Consistent pickup, flexible delivery',
+    description:
+      'A dedicated pickup driver collects every order from your location, then passes off for last-mile delivery. Predictable pickup timing for businesses that need it.',
+    icon: Truck,
+    tags: ['Pharmacies', 'Bakeries', 'Retail'],
+  },
+  {
+    name: 'Special Handling',
+    tagline: 'One driver, start to finish',
+    description:
+      'A dedicated driver manages your delivery from pickup through drop-off and basic placement. Built for catering, fragile items, and temperature-sensitive orders.',
+    icon: ShieldCheck,
+    tags: ['Catering', 'Florists', 'Furniture'],
+  },
+  {
+    name: 'Routed',
+    tagline: 'Recurring multi-stop routes',
+    description:
+      'Scheduled routes with a consistent pool of familiar drivers assigned to your account. They learn your timing, your stops, and your standards — built for recurring programs.',
+    icon: Route,
+    tags: ['Florists', 'Meal Prep', 'Wholesale'],
+  },
+]
+
 export const integrations = [
   { name: 'Shopify', category: 'E-commerce' },
   { name: 'ezCater', category: 'Catering' },
@@ -131,7 +173,7 @@ export const testimonials = [
     industry: 'Restaurant',
   },
   {
-    quote: "We switched from a gig platform because deliveries were unpredictable. UniHop's dedicated drivers know our customers and our service standard.",
+    quote: "We switched from a gig platform because deliveries were unpredictable. The drivers on our routed schedule know our customers and our service standard.",
     author: 'James Rodriguez',
     company: 'Blooms & Stems',
     industry: 'Florist',
@@ -155,6 +197,29 @@ export const featuredCities = [
   { name: 'New Orleans', slug: 'new-orleans-louisiana', state: 'LA' },
 ]
 
+export const homeFaqs: { question: string; answer: string }[] = [
+  {
+    question: 'What is UniHop?',
+    answer:
+      'UniHop is a monitored delivery service for local businesses. You place orders through UniHop\'s platform, and a dispatch team watches every delivery from pickup to drop-off — stepping in when something needs attention. Delivery is available nationwide, 24/7/365, with no contracts or minimums required.',
+  },
+  {
+    question: 'How is UniHop different from DoorDash or Uber?',
+    answer:
+      'UniHop is a delivery management service, not a marketplace. You pay a base fee plus a per-mile rate — no commission on order value. Every delivery is monitored by a live dispatch team, and your customers see your brand name, not a third-party app.',
+  },
+  {
+    question: 'How much does delivery cost?',
+    answer:
+      'UniHop charges a base fee plus a per-mile rate. There are no commissions, no contracts, and no minimums — you pay per delivery. Pricing varies by delivery style and vehicle type. <a href="/pricing">See current rates</a>.',
+  },
+  {
+    question: 'What kinds of businesses use UniHop?',
+    answer:
+      'UniHop works with restaurants, florists, retailers, furniture stores, caterers, pharmacies, bakeries, and more. Any local business that needs monitored delivery — whether for individual orders, recurring multi-stop routes, or occasional large items — can find a delivery style that fits their operation.',
+  },
+]
+
 export const comparisonTableRows = [
   { feature: 'Live ops team monitoring', unihop: 'check', uber: 'x', dd: 'x', inhouse: 'note', note: 'You manage' },
   { feature: 'Special handling (fragile, temp, setup)', unihop: 'check', uber: 'x', dd: 'x', inhouse: 'check', note: '' },
@@ -166,12 +231,12 @@ export const comparisonTableRows = [
 ]
 
 export type MediaDoc = {
-  url?: string
-  filename?: string
-  alt?: string
+  url?: string | null
+  filename?: string | null
+  alt?: string | null
   sizes?: {
-    medium?: { url?: string; filename?: string }
-    [key: string]: { url?: string; filename?: string } | undefined
+    medium?: { url?: string | null; filename?: string | null }
+    [key: string]: { url?: string | null; filename?: string | null } | undefined
   }
 } | null
 

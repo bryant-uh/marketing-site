@@ -4,6 +4,7 @@ import type { IndustryPage } from '@/payload-types'
 import { industryIcons, resolveMediaUrl } from './homeConstants'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { Package } from 'lucide-react'
+import type { Media } from '@/payload-types'
 
 interface IndustriesSectionProps {
   industries: IndustryPage[]
@@ -11,19 +12,20 @@ interface IndustriesSectionProps {
 
 export function IndustriesSection({ industries }: IndustriesSectionProps) {
   return (
-    <section className="py-20 px-4 bg-gray-50">
+    <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
       <div className="mx-auto max-w-6xl">
         <AnimateOnScroll className="text-center mb-12">
-          <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">Industries</p>
-          <h2 className="text-3xl font-bold text-[var(--color-uh-blue)] mb-4">Built for Every Local Business</h2>
+          <p className="uh-eyebrow mb-3">Industries</p>
+          <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">Built for Every Local Business</h2>
           <p className="text-gray-600">Whether you&apos;re a restaurant, florist, or furniture store—UniHop scales to your industry.</p>
         </AnimateOnScroll>
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {industries.map((ind, i) => {
             const Icon = industryIcons[ind.slug] ?? Package
             const imgDoc = ind.thumbnailImage ?? ind.hero?.heroImage ?? null
-            const imageUrl = resolveMediaUrl(imgDoc, 'medium')
-            const imageAlt = imgDoc?.alt ?? ind.industryName
+            const imageDoc = typeof imgDoc === 'object' ? (imgDoc as Media) : null
+            const imageUrl = resolveMediaUrl(imageDoc, 'medium')
+            const imageAlt = imageDoc?.alt ?? ind.industryName
             const description = ind.hero?.subheadline ?? ind.problem?.description ?? null
             return (
               <AnimateOnScroll key={ind.id ?? ind.slug} delay={i * 50}>

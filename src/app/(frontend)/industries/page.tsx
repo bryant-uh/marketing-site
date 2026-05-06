@@ -18,6 +18,7 @@ import {
 } from 'lucide-react'
 
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
+import { CtaButton } from '@/components/marketing/CtaButton'
 
 export const metadata: Metadata = {
   title: 'Industries We Serve — UniHop Last-Mile Delivery',
@@ -104,14 +105,12 @@ export default async function IndustriesIndexPage() {
   return (
     <>
       {/* ── Hero ── */}
-      <section className="uh-hero-gradient text-white py-16 px-4 relative overflow-hidden">
+      <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <div className="relative mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
-            <p className="text-xs font-bold uppercase tracking-widest text-[var(--color-uh-orange)] mb-3">
-              Every industry, covered
-            </p>
-            <h1 className="text-3xl sm:text-4xl font-bold mb-4">
+            <p className="uh-eyebrow mb-3">Every industry, covered</p>
+            <h1 className="uh-h1 mb-4">
               Delivery Built for How Your Business Works
             </h1>
             <p className="text-white/70 text-lg max-w-xl mx-auto">
@@ -123,7 +122,7 @@ export default async function IndustriesIndexPage() {
       </section>
 
       {/* ── Industry card grid ── */}
-      <section className="py-16 px-4 bg-gray-50">
+      <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
         <div className="mx-auto max-w-6xl">
 
           {industries.length > 0 ? (
@@ -195,10 +194,11 @@ export default async function IndustriesIndexPage() {
       </section>
 
       {/* ── Don't see your industry? ── */}
-      <section className="py-16 px-4 bg-white">
+      <section className="py-20 px-4">
         <div className="mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-3">
+            <p className="uh-eyebrow mb-2">Not finding your vertical?</p>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-3">
               Don't see your industry?
             </h2>
             <p className="text-gray-600 mb-6">
@@ -207,20 +207,12 @@ export default async function IndustriesIndexPage() {
               it works.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
-              <Link
-                href="/contact#quote-form"
-                className="inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-white hover:-translate-y-0.5 hover:shadow-md transition-all"
-              >
-                Talk to Sales
-              </Link>
-              <a
+              <CtaButton text="Talk to Sales" href="/contact#quote-form" />
+              <CtaButton
+                text="Create Account"
                 href="https://portal.unihop.app/register"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex min-h-11 items-center justify-center rounded-lg border-2 border-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-[var(--color-uh-blue)] hover:bg-[var(--color-uh-blue)] hover:text-white transition-all"
-              >
-                Create Account
-              </a>
+                variant="secondary"
+              />
             </div>
           </AnimateOnScroll>
         </div>

@@ -6,6 +6,7 @@ import config from '@payload-config'
 
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { CtaButton } from '@/components/marketing/CtaButton'
+import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { getServerSideURL } from '@/utilities/getURL'
 
 type Args = {
@@ -99,7 +100,7 @@ export default async function ComparisonPage({ params }: Args) {
           <div className="uh-fade-up mb-4 inline-flex items-center gap-2 rounded-full bg-white/10 border border-white/15 px-4 py-1.5 text-sm font-medium text-white/80">
             Side-by-side comparison
           </div>
-          <h1 className="uh-fade-up-1 text-4xl font-bold md:text-5xl mb-4">
+          <h1 className="uh-fade-up-1 uh-h1 mb-4">
             {pageTitle}
           </h1>
           {page.hero?.subheadline && (
@@ -116,7 +117,7 @@ export default async function ComparisonPage({ params }: Args) {
       {/* Comparison Table */}
       {page.comparisonFeatures && page.comparisonFeatures.length > 0 && (
         <section className="py-16 px-4">
-          <div className="mx-auto max-w-4xl overflow-x-auto">
+          <AnimateOnScroll className="mx-auto max-w-4xl overflow-x-auto">
             <table className="w-full border-collapse text-sm">
               <thead>
                 <tr className="bg-gray-50">
@@ -139,40 +140,50 @@ export default async function ComparisonPage({ params }: Args) {
                 ))}
               </tbody>
             </table>
-          </div>
+          </AnimateOnScroll>
         </section>
       )}
 
       {/* Body Content */}
       {page.bodyContent && (
         <section className="py-8 px-4">
-          <div
-            className="mx-auto max-w-3xl prose prose-lg"
-            dangerouslySetInnerHTML={{ __html: page.bodyContent as string }}
-          />
+          <AnimateOnScroll>
+            <div
+              className="mx-auto max-w-3xl prose prose-lg"
+              dangerouslySetInnerHTML={{ __html: page.bodyContent as string }}
+            />
+          </AnimateOnScroll>
         </section>
       )}
 
       {/* FAQ */}
       {page.faqs && page.faqs.length > 0 && (
-        <section className="py-16 px-4 bg-gray-50">
+        <section className="py-16 px-4 bg-[var(--color-uh-cream)]">
           <div className="mx-auto max-w-3xl">
-            <h2 className="text-2xl font-bold text-[var(--color-uh-blue)] mb-8">
-              Frequently Asked Questions
-            </h2>
-            <FaqAccordion faqs={page.faqs} pageUrl={`/vs/${slug}`} />
+            <AnimateOnScroll className="text-center mb-10">
+              <p className="uh-eyebrow mb-2">Common questions</p>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
+                Frequently Asked Questions
+              </h2>
+            </AnimateOnScroll>
+            <AnimateOnScroll>
+              <div className="rounded-2xl bg-white border border-gray-200 px-6 md:px-10">
+                <FaqAccordion faqs={page.faqs} pageUrl={`/vs/${slug}`} />
+              </div>
+            </AnimateOnScroll>
           </div>
         </section>
       )}
 
       {/* Bottom CTA */}
-      <section className="bg-[var(--color-uh-orange)] py-16 px-4">
-        <div className="mx-auto max-w-2xl text-center">
-          <h2 className="text-2xl font-bold text-[var(--color-uh-blue-dark)] mb-4">
+      <section className="uh-hero-gradient text-white py-16 px-4 relative overflow-hidden">
+        <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
+        <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
+          <h2 className="uh-h2 text-white mb-4">
             Ready to see UniHop in action?
           </h2>
-          <CtaButton text={ctaText} href={ctaLink} variant="secondary" />
-        </div>
+          <CtaButton text={ctaText} href={ctaLink} />
+        </AnimateOnScroll>
       </section>
     </>
   )
