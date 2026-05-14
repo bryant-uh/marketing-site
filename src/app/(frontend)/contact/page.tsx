@@ -1,12 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import React from 'react'
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import { Building2, LifeBuoy, MessageSquareQuote, Rocket } from 'lucide-react'
 
-import type { Form } from '@/payload-types'
-import { FormBlock } from '@/blocks/Form/Component'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { getServerSideURL } from '@/utilities/getURL'
@@ -21,29 +17,7 @@ export const metadata: Metadata = {
     'Start a free UniHop account, request a custom delivery quote, or reach the right support channel — all in one place.',
 }
 
-async function getContactForm(): Promise<Form | null> {
-  try {
-    const payload = await getPayload({ config })
-    const result = await payload.find({
-      collection: 'forms',
-      where: {
-        title: {
-          equals: 'Contact Form',
-        },
-      },
-      limit: 1,
-      pagination: false,
-    })
-    return (result.docs[0] as Form | undefined) ?? null
-  } catch (err) {
-    console.error('[ContactPage] Failed to load contact form from CMS:', err)
-    return null
-  }
-}
-
-export default async function ContactPage() {
-  const contactForm = await getContactForm()
-
+export default function ContactPage() {
   const contactPageJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'ContactPage',
@@ -129,6 +103,7 @@ export default async function ContactPage() {
         </div>
       </section>
 
+      {/* ── Quote Form ── */}
       <section id="quote-form" className="py-16 px-4 bg-[var(--color-uh-cream)] scroll-mt-24">
         <div className="mx-auto max-w-6xl grid gap-10 lg:grid-cols-[0.95fr_1.35fr]">
           <AnimateOnScroll className="lg:pr-4">
@@ -167,24 +142,20 @@ export default async function ContactPage() {
           </AnimateOnScroll>
 
           <AnimateOnScroll delay={120}>
-            {contactForm ? (
-              <FormBlock enableIntro={false} form={contactForm as any} />
-            ) : (
-              <div className="rounded-2xl border border-gray-200 bg-white p-8 shadow-sm">
-                <h3 className="text-xl font-semibold text-[var(--color-uh-blue)] mb-3">
-                  Quote form is not seeded yet
-                </h3>
-                <p className="text-gray-600 mb-5">
-                  The site is ready for the quote workflow, but the Payload contact form is not
-                  available in this environment yet. You can still create an account or use support
-                  chat while we finish wiring the form content.
-                </p>
-                <div className="flex flex-col gap-4 sm:flex-row">
-                  <CtaButton text="Create Account" href={portalRegisterHref} />
-                  <CtaButton text="Open Support Chat" href={supportChatHref} variant="secondary" />
-                </div>
+            {/* TODO: Replace with GHL / Fillout embed */}
+            <div className="rounded-2xl border border-gray-200 bg-white p-8 shadow-sm flex flex-col items-center justify-center text-center min-h-[320px]">
+              <MessageSquareQuote className="h-10 w-10 text-[var(--color-uh-blue)]/30 mb-4" />
+              <h3 className="text-xl font-semibold text-[var(--color-uh-blue)] mb-3">
+                Quote form coming soon
+              </h3>
+              <p className="text-gray-500 mb-6 max-w-sm">
+                We&rsquo;re connecting this to our intake system. In the meantime, reach us directly.
+              </p>
+              <div className="flex flex-col gap-3 sm:flex-row">
+                <CtaButton text="Create Account" href={portalRegisterHref} />
+                <CtaButton text="Open Support Chat" href={supportChatHref} variant="secondary" />
               </div>
-            )}
+            </div>
           </AnimateOnScroll>
         </div>
       </section>

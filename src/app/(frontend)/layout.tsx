@@ -6,18 +6,14 @@ import React from 'react'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
 
-import { AdminBar } from '@/components/AdminBar'
 import { SiteNavServer } from '@/components/marketing/SiteNavServer'
 import { SiteFooter } from '@/components/marketing/SiteFooter'
-import { HeaderThemeProvider } from '@/providers/HeaderTheme'
 import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
-import { draftMode } from 'next/headers'
 
 import './globals.css'
 import { getServerSideURL } from '@/utilities/getURL'
 
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const { isEnabled } = await draftMode()
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   const siteUrl = getServerSideURL()
   const organizationJsonLd = {
     '@context': 'https://schema.org',
@@ -61,12 +57,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         />
       </head>
       <body>
-        <HeaderThemeProvider>
-          <AdminBar adminBarProps={{ preview: isEnabled }} />
-          <SiteNavServer />
-          <main id="main-content">{children}</main>
-          <SiteFooter />
-        </HeaderThemeProvider>
+        <SiteNavServer />
+        <main id="main-content">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   )

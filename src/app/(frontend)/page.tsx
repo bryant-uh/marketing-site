@@ -1,7 +1,5 @@
 import type { Metadata } from 'next'
-import { getPayload } from 'payload'
-import config from '@payload-config'
-import type { IndustryPage } from '@/payload-types'
+import { getAllIndustries } from '@/lib/content/industries'
 import { PORTAL_REGISTER_URL, TALK_TO_SALES_URL } from '@/config/siteUrls'
 
 import { HeroSection } from './_home/HeroSection'
@@ -25,22 +23,8 @@ export const metadata: Metadata = {
 }
 
 export default async function HomePage() {
-  let industries: IndustryPage[] = []
-
-  try {
-    const payload = await getPayload({ config })
-    const result = await payload.find({
-      collection: 'industry-pages',
-      where: { published: { equals: true } },
-      depth: 1,
-      limit: 8,
-      sort: 'industryName',
-    })
-    industries = result.docs
-  } catch (err) {
-    console.error('[HomePage] Failed to load industries from CMS:', err)
-    // Render page without CMS industries — static content still shows
-  }
+  const allIndustries = await getAllIndustries()
+  const industries = allIndustries.slice(0, 8)
 
   return (
     <>

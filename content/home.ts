@@ -230,21 +230,3 @@ export const comparisonTableRows = [
   { feature: 'No fleet to manage', unihop: 'check', uber: 'dim-check', dd: 'dim-check', inhouse: 'x', note: '' },
 ]
 
-export type MediaDoc = {
-  url?: string | null
-  filename?: string | null
-  alt?: string | null
-  sizes?: {
-    medium?: { url?: string | null; filename?: string | null }
-    [key: string]: { url?: string | null; filename?: string | null } | undefined
-  }
-} | null
-
-export function resolveMediaUrl(doc: MediaDoc, preferredSize?: string): string | null {
-  if (!doc) return null
-  if (preferredSize && doc.sizes?.[preferredSize]?.url) return doc.sizes[preferredSize]!.url!
-  if (preferredSize && doc.sizes?.[preferredSize]?.filename) return `/media/${doc.sizes[preferredSize]!.filename}`
-  if (doc.url) return doc.url
-  if (doc.filename) return `/media/${doc.filename}`
-  return null
-}

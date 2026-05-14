@@ -1,10 +1,9 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import type { IndustryPage } from '@/payload-types'
-import { industryIcons, resolveMediaUrl } from '../../../../content/home'
+import type { IndustryPage } from '@/lib/content/industries'
+import { industryIcons } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { Package } from 'lucide-react'
-import type { Media } from '@/payload-types'
 
 interface IndustriesSectionProps {
   industries: IndustryPage[]
@@ -22,13 +21,11 @@ export function IndustriesSection({ industries }: IndustriesSectionProps) {
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {industries.map((ind, i) => {
             const Icon = industryIcons[ind.slug] ?? Package
-            const imgDoc = ind.thumbnailImage ?? ind.hero?.heroImage ?? null
-            const imageDoc = typeof imgDoc === 'object' ? (imgDoc as Media) : null
-            const imageUrl = resolveMediaUrl(imageDoc, 'medium')
-            const imageAlt = imageDoc?.alt ?? ind.industryName
+            const imageUrl = ind.thumbnailImage ?? null
+            const imageAlt = ind.thumbnailImageAlt ?? ind.industryName
             const description = ind.hero?.subheadline ?? ind.problem?.description ?? null
             return (
-              <AnimateOnScroll key={ind.id ?? ind.slug} delay={i * 50}>
+              <AnimateOnScroll key={ind.slug} delay={i * 50}>
                 <Link
                   href={`/industries/${ind.slug}`}
                   className="uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden"
