@@ -253,8 +253,6 @@ export const IndustryPages: CollectionConfig = {
       ],
     },
 
-    { name: 'relatedCities', type: 'relationship', relationTo: 'city-pages', hasMany: true },
-
     // ── Status & Content Workflow ──
     {
       name: 'contentStatus',

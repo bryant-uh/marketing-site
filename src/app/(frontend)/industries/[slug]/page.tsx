@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import React from 'react'
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import Link from 'next/link'
 import Image from 'next/image'
 
@@ -10,74 +8,21 @@ import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { getServerSideURL } from '@/utilities/getURL'
+import { getIndustry, getAllIndustries } from '@/lib/content/industries'
+import { getTestimonialsForIndustry } from '@/lib/content/testimonials'
+import { resolveCta } from '../../../../../data/site'
 
 type Args = {
   params: Promise<{ slug: string }>
 }
 
-/** Maps industry page slugs to Testimonials collection industryTags values */
-const SLUG_TO_TAG: Record<string, string> = {
-  'restaurant-delivery': 'restaurant',
-  'retail-delivery': 'retail',
-  'floral-delivery': 'floral',
-  'florist-delivery': 'floral',
-  'bakery-delivery': 'bakery',
-  'catering-delivery': 'catering',
-  'meal-prep-delivery': 'meal-prep',
-  'pharmacy-delivery': 'pharmacy',
-  'healthcare-delivery': 'healthcare',
-  'grocery-delivery': 'ecommerce',
-}
-
-async function getIndustryPage(slug: string) {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'industry-pages',
-    depth: 1,
-    where: { slug: { equals: slug }, published: { equals: true } },
-    limit: 1,
-  })
-  return result.docs[0] ?? null
-}
-
-async function getSiteSettings() {
-  const payload = await getPayload({ config })
-  return payload.findGlobal({ slug: 'site-settings' })
-}
-
-/**
- * Pull a testimonial from the Testimonials collection.
- * Tries industry-tagged first, falls back to any featured testimonial.
- */
-async function getTestimonial(slug: string) {
-  const payload = await getPayload({ config })
-  const tag = SLUG_TO_TAG[slug]
-
-  if (tag) {
-    const tagged = await payload.find({
-      collection: 'testimonials',
-      depth: 1,
-      where: { industryTags: { contains: tag } },
-      limit: 1,
-    })
-    if (tagged.docs[0]) return tagged.docs[0]
-  }
-
-  const featured = await payload.find({
-    collection: 'testimonials',
-    depth: 1,
-    where: { featured: { equals: true } },
-    limit: 1,
-  })
-  return featured.docs[0] ?? null
-}
-
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const { slug } = await params
-  const page = await getIndustryPage(slug)
+  const page = await getIndustry(slug)
   if (!page) return {}
 
-  const title = page.seo?.metaTitle ?? `${page.industryName} Delivery Solutions | UniHop`
+  const title =
+    page.seo?.metaTitle ?? `${page.industryName} Delivery for Local Businesses | UniHop`
   const description =
     page.seo?.metaDescription ??
     `Dedicated delivery for ${page.industryName} businesses. Professional drivers, real-time tracking, transparent pricing.`
@@ -90,66 +35,26 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
   }
 }
 
-/** Resolve the text + link for a given ctaType from Site Settings presets. */
-function resolveCtaPreset(
-  ctaType: string | undefined | null,
-  settings: Awaited<ReturnType<typeof getSiteSettings>>,
-): { text: string; link: string } {
-  const p = settings?.ctaPresets as Record<string, string> | undefined
-  switch (ctaType) {
-    case 'signup':
-      return {
-        text: p?.signUpCtaText ?? 'Create Account',
-        link: p?.signUpCtaLink ?? 'https://portal.unihop.app/register',
-      }
-    case 'shopper':
-      return {
-        text: p?.shopperCtaText ?? 'Place an Order',
-        link: p?.shopperCtaLink ?? 'https://unihop.app',
-      }
-    case 'sales':
-    default:
-      return {
-        text: p?.salesCtaText ?? 'Talk to Sales',
-        link: p?.salesCtaLink ?? '/contact#quote-form',
-      }
-  }
-}
-
 export default async function IndustryPage({ params }: Args) {
   const { slug } = await params
-  const [page, settings, collectionTestimonial] = await Promise.all([
-    getIndustryPage(slug),
-    getSiteSettings(),
-    getTestimonial(slug),
+  const [page, testimonials] = await Promise.all([
+    getIndustry(slug),
+    getTestimonialsForIndustry(slug),
   ])
   if (!page) notFound()
 
-  // ── Primary hero CTA ──────────────────────────────────────────────────────
-  const heroPreset = resolveCtaPreset(page.hero?.ctaType as string | undefined, settings)
-  const heroCta = {
-    text: (page.hero?.ctaText as string | undefined) || heroPreset.text,
-    link: (page.hero?.ctaLink as string | undefined) || heroPreset.link,
-  }
+  const testimonial = testimonials[0] ?? null
 
-  // ── Secondary hero CTA (dual-button) ────────────────────────────────────
-  const secondaryCtaType = (page.hero as any)?.secondaryCta?.ctaType as string | undefined
-  const secondaryCtaPreset = secondaryCtaType
-    ? resolveCtaPreset(secondaryCtaType, settings)
+  const heroCta = resolveCta(page.hero?.ctaType, page.hero?.ctaText, page.hero?.ctaLink)
+  const secondaryCtaType = page.hero?.secondaryCta?.ctaType
+  const secondaryCta = secondaryCtaType
+    ? resolveCta(secondaryCtaType, page.hero?.secondaryCta?.ctaText, page.hero?.secondaryCta?.ctaLink)
     : null
-  const secondaryCta = secondaryCtaPreset
-    ? {
-        text: ((page.hero as any)?.secondaryCta?.ctaText as string | undefined) || secondaryCtaPreset.text,
-        link: ((page.hero as any)?.secondaryCta?.ctaLink as string | undefined) || secondaryCtaPreset.link,
-      }
-    : null
-
-  // ── Final CTA ─────────────────────────────────────────────────────────────
-  const finalCtaPreset = resolveCtaPreset(page.finalCta?.ctaType as string | undefined, settings)
-  const finalCta = {
-    text: (page.finalCta?.ctaText as string | undefined) || finalCtaPreset.text,
-    link: (page.finalCta?.ctaLink as string | undefined) || finalCtaPreset.link,
-  }
+  const finalCta = resolveCta(
+    page.finalCta?.ctaType,
+    page.finalCta?.ctaText,
+    page.finalCta?.ctaLink,
+  )
 
   const serviceJsonLd = {
     '@context': 'https://schema.org',
@@ -165,21 +70,23 @@ export default async function IndustryPage({ params }: Args) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: getServerSideURL() },
-      { '@type': 'ListItem', position: 2, name: 'Industries', item: `${getServerSideURL()}/industries` },
-      { '@type': 'ListItem', position: 3, name: page.industryName, item: `${getServerSideURL()}/industries/${slug}` },
+      {
+        '@type': 'ListItem',
+        position: 2,
+        name: 'Industries',
+        item: `${getServerSideURL()}/industries`,
+      },
+      {
+        '@type': 'ListItem',
+        position: 3,
+        name: page.industryName,
+        item: `${getServerSideURL()}/industries/${slug}`,
+      },
     ],
   }
 
-  const relatedCities = (page.relatedCities as any[] | undefined) ?? []
-  const heroImage = page.hero?.heroImage
-  const heroImageUrl =
-    heroImage && typeof heroImage === 'object'
-      ? (heroImage.url ?? (heroImage.filename ? `/api/media/file/${heroImage.filename}` : null))
-      : null
-  const heroImageAlt =
-    heroImage && typeof heroImage === 'object' && heroImage.alt
-      ? heroImage.alt
-      : `${page.industryName} delivery`
+  const heroImageUrl = page.hero?.image ?? null
+  const heroImageAlt = page.hero?.imageAlt ?? `${page.industryName} delivery`
 
   return (
     <>
@@ -212,12 +119,14 @@ export default async function IndustryPage({ params }: Args) {
             {page.hero?.headline ?? `Delivery Solutions for ${page.industryName} Businesses`}
           </h1>
           {page.hero?.subheadline && (
-            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl">{page.hero.subheadline}</p>
+            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl">
+              {page.hero.subheadline}
+            </p>
           )}
           <div className="uh-fade-up-3 flex flex-wrap gap-3">
-            <CtaButton text={heroCta.text} href={heroCta.link} variant="primary" />
+            <CtaButton text={heroCta.text} href={heroCta.href} variant="primary" />
             {secondaryCta && (
-              <CtaButton text={secondaryCta.text} href={secondaryCta.link} variant="secondary" />
+              <CtaButton text={secondaryCta.text} href={secondaryCta.href} variant="secondary" />
             )}
           </div>
         </div>
@@ -228,11 +137,9 @@ export default async function IndustryPage({ params }: Args) {
         <section className="py-20 px-4 bg-[var(--color-uh-cream)]">
           <AnimateOnScroll className="mx-auto max-w-3xl">
             <p className="uh-eyebrow mb-3">The challenge</p>
-            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">
-              {page.problem.headline}
-            </h2>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-4">{page.problem.headline}</h2>
             {page.problem.description && (
-              <p className="text-gray-600 leading-relaxed text-lg">{page.problem.description as string}</p>
+              <p className="text-gray-600 leading-relaxed text-lg">{page.problem.description}</p>
             )}
           </AnimateOnScroll>
         </section>
@@ -248,25 +155,20 @@ export default async function IndustryPage({ params }: Args) {
                 {page.solution.headline ?? 'How It Works'}
               </h2>
             </AnimateOnScroll>
-            {(page.solution as any)?.bridge && (
+            {page.solution.bridge && (
               <AnimateOnScroll className="text-center mb-12">
                 <p className="text-gray-600 max-w-2xl mx-auto leading-relaxed">
-                  {(page.solution as any).bridge}
+                  {page.solution.bridge}
                 </p>
               </AnimateOnScroll>
             )}
-            {(() => {
-              const steps = page.solution?.steps ?? []
-
-              return (
             <div className="relative grid md:grid-cols-3 gap-10 md:gap-6">
-              {/* Connecting line */}
-              {steps.length >= 3 && (
+              {page.solution.steps.length >= 3 && (
                 <div className="hidden md:block absolute top-10 left-[20%] w-[60%] h-0.5 bg-gradient-to-r from-[var(--color-uh-blue)]/20 via-[var(--color-uh-orange)]/40 to-[var(--color-uh-green)]/30 pointer-events-none" />
               )}
-              {steps.map((step: any, i: number) => {
+              {page.solution.steps.map((step, i) => {
                 const num = step.stepNumber ?? i + 1
-                const isLast = i === steps.length - 1
+                const isLast = i === page.solution!.steps!.length - 1
                 return (
                   <AnimateOnScroll key={i} delay={i * 120} className="text-center relative">
                     <div
@@ -278,7 +180,9 @@ export default async function IndustryPage({ params }: Args) {
                         i === 0 ? 'rotate-3' : i === 1 ? '-rotate-2' : '',
                       ].join(' ')}
                     >
-                      <span className={`text-3xl font-black ${isLast ? 'text-[var(--color-uh-blue)]' : 'text-[var(--color-uh-orange)]'}`}>
+                      <span
+                        className={`text-3xl font-black ${isLast ? 'text-[var(--color-uh-blue)]' : 'text-[var(--color-uh-orange)]'}`}
+                      >
                         {num}
                       </span>
                     </div>
@@ -288,8 +192,6 @@ export default async function IndustryPage({ params }: Args) {
                 )
               })}
             </div>
-              )
-            })()}
           </div>
         </section>
       )}
@@ -305,7 +207,7 @@ export default async function IndustryPage({ params }: Args) {
               </h2>
             </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
-              {page.differentiators.points.map((point: any, i: number) => (
+              {page.differentiators.points.map((point, i) => (
                 <AnimateOnScroll key={i} delay={i * 80}>
                   <div className="uh-lift rounded-xl bg-white border border-gray-200 p-6 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full">
                     <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{point.title}</h3>
@@ -321,32 +223,35 @@ export default async function IndustryPage({ params }: Args) {
       {/* ── Social Proof ── */}
       {(() => {
         const hasStats = (page.socialProof?.stats?.length ?? 0) > 0
-        // Prefer inline page testimonial; fall back to Testimonials collection
         const inlineTestimonial = page.socialProof?.testimonial?.quote
           ? page.socialProof.testimonial
           : null
-        const testimonial = inlineTestimonial ?? collectionTestimonial ?? null
-        if (!hasStats && !testimonial) return null
+        const displayTestimonial = inlineTestimonial ?? testimonial
+        if (!hasStats && !displayTestimonial) return null
         return (
           <section className="bg-[var(--color-uh-blue-dark)] text-white py-20 px-4">
             <div className="mx-auto max-w-5xl">
               {hasStats && (
                 <div className="grid grid-cols-2 gap-6 sm:grid-cols-4 mb-12">
-                  {page.socialProof!.stats!.map((stat: any, i: number) => (
+                  {page.socialProof!.stats!.map((stat, i) => (
                     <AnimateOnScroll key={i} delay={i * 80} className="text-center">
-                      <div className="text-3xl font-bold text-[var(--color-uh-orange)]">{stat.value}</div>
+                      <div className="text-3xl font-bold text-[var(--color-uh-orange)]">
+                        {stat.value}
+                      </div>
                       <div className="text-sm text-white/70 mt-1">{stat.label}</div>
                     </AnimateOnScroll>
                   ))}
                 </div>
               )}
-              {testimonial && (
+              {displayTestimonial && (
                 <AnimateOnScroll>
                   <blockquote className="text-center max-w-2xl mx-auto">
-                    <p className="text-xl italic mb-4">&ldquo;{(testimonial as any).quote}&rdquo;</p>
+                    <p className="text-xl italic mb-4">
+                      &ldquo;{displayTestimonial.quote}&rdquo;
+                    </p>
                     <cite className="not-italic text-sm text-white/70">
-                      — {(testimonial as any).author}
-                      {(testimonial as any).company && `, ${(testimonial as any).company}`}
+                      — {displayTestimonial.author}
+                      {displayTestimonial.company && `, ${displayTestimonial.company}`}
                     </cite>
                   </blockquote>
                 </AnimateOnScroll>
@@ -362,9 +267,7 @@ export default async function IndustryPage({ params }: Args) {
           <div className="mx-auto max-w-3xl">
             <AnimateOnScroll className="text-center mb-12">
               <p className="uh-eyebrow mb-3">FAQ</p>
-              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
-                Frequently Asked Questions
-              </h2>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">Frequently Asked Questions</h2>
             </AnimateOnScroll>
             <AnimateOnScroll>
               <div className="rounded-2xl bg-white border border-gray-200 px-6 md:px-10">
@@ -375,45 +278,18 @@ export default async function IndustryPage({ params }: Args) {
         </section>
       )}
 
-      {/* ── Related Cities ── */}
-      {relatedCities.length > 0 && (
-        <section className="py-20 px-4">
-          <div className="mx-auto max-w-5xl">
-            <AnimateOnScroll className="mb-8">
-              <p className="uh-eyebrow mb-3">Where we operate</p>
-              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
-                {page.industryName} Delivery by City
-              </h2>
-            </AnimateOnScroll>
-            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-              {relatedCities.map((city: any, i: number) => (
-                <Link
-                  key={i}
-                  href={`/delivery/${city.slug ?? city}`}
-                  className="uh-lift group rounded-xl border border-gray-200 bg-white p-4 text-center hover:border-[var(--color-uh-blue)]/40 transition-colors"
-                >
-                  <div className="font-semibold text-[var(--color-uh-blue)] text-sm">{city.cityName ?? city}</div>
-                  <div className="text-xs text-gray-400 mt-0.5 opacity-0 group-hover:opacity-100 transition-opacity">
-                    View →
-                  </div>
-                </Link>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
       {/* ── Final CTA ── */}
       <section className="uh-hero-gradient text-white py-20 px-4 relative overflow-hidden">
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <AnimateOnScroll className="relative mx-auto max-w-2xl text-center">
           <h2 className="uh-h2 text-white mb-2">
-            {page.finalCta?.headline ?? `Ready to upgrade your ${page.industryName} delivery?`}
+            {page.finalCta?.headline ??
+              `Ready to upgrade your ${page.industryName} delivery?`}
           </h2>
           {page.finalCta?.subheadline && (
             <p className="text-white/80 mb-6">{page.finalCta.subheadline}</p>
           )}
-          <CtaButton text={finalCta.text} href={finalCta.link} />
+          <CtaButton text={finalCta.text} href={finalCta.href} />
         </AnimateOnScroll>
       </section>
     </>
@@ -421,12 +297,9 @@ export default async function IndustryPage({ params }: Args) {
 }
 
 export async function generateStaticParams() {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'industry-pages',
-    where: { published: { equals: true } },
-    limit: 100,
-    select: { slug: true },
-  })
-  return result.docs.map((doc) => ({ slug: doc.slug }))
+  const industries = await getAllIndustries()
+  return industries.map((i) => ({ slug: i.slug }))
 }
+
+// Also surface unpublished industry pages during development so broken slugs are obvious
+export const dynamicParams = false

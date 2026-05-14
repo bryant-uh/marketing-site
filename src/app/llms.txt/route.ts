@@ -1,7 +1,8 @@
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import { getServerSideURL } from '@/utilities/getURL'
 import { NextResponse } from 'next/server'
+import { getAllIndustries } from '@/lib/content/industries'
+import { getAllCities } from '@/lib/content/cities'
+import { getAllComparisons } from '@/lib/content/comparisons'
 
 // Revalidate every 24 hours — fast enough for AI crawlers, cheap on the DB
 export const revalidate = 86400
@@ -9,57 +10,11 @@ export const revalidate = 86400
 export async function GET() {
   const base = getServerSideURL()
 
-  // ── Fetch live data from CMS ───────────────────────────────────────────────
-  let industries: { industryName: string; slug: string }[] = []
-  let cities: { cityName: string; stateName: string; slug: string }[] = []
-  let comparisons: { competitorName: string; slug: string }[] = []
-
-  try {
-    const payload = await getPayload({ config })
-
-    const [industryResult, cityResult, comparisonResult] = await Promise.all([
-      payload.find({
-        collection: 'industry-pages',
-        where: { published: { equals: true } },
-        sort: 'industryName',
-        limit: 100,
-        depth: 0,
-      }),
-      payload.find({
-        collection: 'city-pages',
-        where: { published: { equals: true } },
-        sort: 'cityName',
-        limit: 200,
-        depth: 0,
-      }),
-      payload.find({
-        collection: 'comparison-pages',
-        where: { published: { equals: true } },
-        sort: 'competitorName',
-        limit: 50,
-        depth: 0,
-      }),
-    ])
-
-    industries = industryResult.docs.map((d) => ({
-      industryName: d.industryName as string,
-      slug: d.slug as string,
-    }))
-
-    cities = cityResult.docs.map((d) => ({
-      cityName: d.cityName as string,
-      stateName: d.stateName as string,
-      slug: d.slug as string,
-    }))
-
-    comparisons = comparisonResult.docs.map((d) => ({
-      competitorName: d.competitorName as string,
-      slug: d.slug as string,
-    }))
-  } catch (err) {
-    console.error('[llms.txt] Failed to fetch CMS data:', err)
-    // Fall through — static content is still useful to AI crawlers
-  }
+  const [industries, cities, comparisons] = await Promise.all([
+    getAllIndustries(),
+    getAllCities(),
+    getAllComparisons(),
+  ])
 
   // ── Build the document ─────────────────────────────────────────────────────
   const lines: string[] = [
@@ -103,11 +58,9 @@ export async function GET() {
     `- [Cities](${base}/cities) — All city-specific delivery coverage pages`,
     `- [About](${base}/about) — Company background and mission`,
     `- [Contact / Get a Quote](${base}/contact) — Sales inquiries and account creation`,
-    `- [Blog](${base}/blog) — Delivery operations, tips, and industry guides`,
     '',
   ]
 
-  // Industry pages — dynamic
   if (industries.length > 0) {
     lines.push('## Industry Pages', '')
     for (const ind of industries) {
@@ -116,7 +69,6 @@ export async function GET() {
     lines.push('')
   }
 
-  // City pages — dynamic
   if (cities.length > 0) {
     lines.push('## City Coverage Pages', '')
     for (const city of cities) {
@@ -125,7 +77,6 @@ export async function GET() {
     lines.push('')
   }
 
-  // Comparison pages — dynamic
   if (comparisons.length > 0) {
     lines.push('## Comparison Pages', '')
     lines.push('UniHop maintains side-by-side comparison pages against major delivery platforms:', '')
