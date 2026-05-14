@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import React from 'react'
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import Link from 'next/link'
 import Image from 'next/image'
 import {
@@ -19,6 +17,10 @@ import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { AnimatedCounter } from '@/components/marketing/AnimatedCounter'
 import { getServerSideURL } from '@/utilities/getURL'
+import { getCity, getAllCities } from '@/lib/content/cities'
+import { getIndustryMap } from '@/lib/content/industries'
+import { getTestimonialsForCity } from '@/lib/content/testimonials'
+import { resolveCta, trustStats, defaultDeliveryTypes, defaultCityFaqs } from '../../../../../data/site'
 
 type Args = {
   params: Promise<{ slug: string }>
@@ -61,7 +63,7 @@ const whyIcons: Record<string, LucideIcon> = {
   'message-square': MessageSquare,
 }
 
-// Icon lookup for Related Industries cards
+// Icon lookup for Related Industries cards (slug → icon fallback)
 const industryIcons: Record<string, LucideIcon> = {
   'restaurant-delivery': Utensils,
   'catering-delivery': ChefHat,
@@ -74,48 +76,14 @@ const industryIcons: Record<string, LucideIcon> = {
   'pharmacy-delivery': Pill,
 }
 
-async function getCityPage(slug: string) {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'city-pages',
-    depth: 2, // depth 2 resolves relatedIndustries → thumbnailImage/heroImage media docs
-    where: { slug: { equals: slug }, published: { equals: true } },
-    limit: 1,
-  })
-  return result.docs[0] ?? null
-}
-
-async function getSiteSettings() {
-  const payload = await getPayload({ config })
-  return payload.findGlobal({ slug: 'site-settings', depth: 2 })
-}
-
-async function getTestimonial(cityName: string) {
-  const payload = await getPayload({ config })
-  // Try city-tagged first, fall back to any featured testimonial
-  const cityResult = await payload.find({
-    collection: 'testimonials',
-    depth: 1,
-    where: { cityTag: { equals: cityName } },
-    limit: 1,
-  })
-  if (cityResult.docs[0]) return cityResult.docs[0]
-
-  const featuredResult = await payload.find({
-    collection: 'testimonials',
-    depth: 1,
-    where: { featured: { equals: true } },
-    limit: 1,
-  })
-  return featuredResult.docs[0] ?? null
-}
-
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
   const { slug } = await params
-  const page = await getCityPage(slug)
+  const page = await getCity(slug)
   if (!page) return {}
 
-  const title = page.seo?.metaTitle ?? `Same-Day Delivery in ${page.cityName}, ${page.stateName} | UniHop`
+  const title =
+    page.seo?.metaTitle ??
+    `Same-Day Delivery in ${page.cityName}, ${page.stateName} | UniHop`
   const description =
     page.seo?.metaDescription ??
     `Reliable same-day delivery for ${page.cityName} businesses. Dispatch team monitoring every order. No contracts, no minimums.`
@@ -130,29 +98,32 @@ export async function generateMetadata({ params }: Args): Promise<Metadata> {
 
 export default async function CityPage({ params }: Args) {
   const { slug } = await params
-  const [page, settings] = await Promise.all([getCityPage(slug), getSiteSettings()])
+
+  const [page, industryMap] = await Promise.all([
+    getCity(slug),
+    getIndustryMap(),
+  ])
+
   if (!page) notFound()
+
+  const cityTestimonials = await getTestimonialsForCity(page.cityName)
+  const testimonial = cityTestimonials[0] ?? null
 
   const deliveryTypes =
     page.deliveryTypes && page.deliveryTypes.length > 0
       ? page.deliveryTypes
-      : (settings?.defaultDeliveryTypes ?? [])
+      : defaultDeliveryTypes
 
   const faqs =
     page.faqs && page.faqs.length > 0
       ? page.faqs
-      : (settings?.defaultCityFaqs ?? [])
+      : defaultCityFaqs
 
-  const ctaText = settings?.defaultCtaText ?? 'Talk to Sales'
-  const ctaLink = settings?.defaultCtaLink ?? '/contact#quote-form'
+  const bottomCta = resolveCta('sales')
 
-  const trustStats = settings?.trustStats ?? []
-  const testimonial = await getTestimonial(page.cityName as string)
+  const heroImageUrl = page.hero?.image ?? null
 
-  const heroImage = (page as any).heroImage
-  const heroImageUrl = heroImage?.url ?? (heroImage?.filename ? `/media/${heroImage.filename}` : null)
-
-  // Grid column count: 4→2×2, 3→3col, 6→3×2
+  // Grid column count: 4→2×2, 3→3col, 5+→3×n
   const dtCount = deliveryTypes.length
   const dtGrid =
     dtCount === 4 ? 'sm:grid-cols-2 lg:grid-cols-4'
@@ -184,13 +155,8 @@ export default async function CityPage({ params }: Args) {
     ],
   }
 
-  const relatedIndustries = (page.relatedIndustries as any[] | undefined) ?? []
-
-  // Testimonial photo
-  const testimonialPhoto = (testimonial as any)?.photo
-  const testimonialPhotoUrl = testimonialPhoto?.url ?? (testimonialPhoto?.filename
-    ? `/media/${testimonialPhoto.filename}`
-    : null)
+  const relatedIndustrySlugs = page.relatedIndustries ?? []
+  const heroCta = resolveCta(page.hero?.ctaType, page.hero?.ctaText, page.hero?.ctaLink)
 
   return (
     <>
@@ -205,12 +171,11 @@ export default async function CityPage({ params }: Args) {
 
       {/* ── Hero ── */}
       <section className="uh-hero-gradient relative overflow-hidden text-white">
-        {/* Hero image as background when available */}
         {heroImageUrl && (
           <div className="absolute inset-0">
             <Image
               src={heroImageUrl}
-              alt={`Delivery in ${page.cityName}`}
+              alt={page.hero?.imageAlt ?? `Delivery in ${page.cityName}`}
               fill
               className="object-cover opacity-45"
               priority
@@ -233,10 +198,12 @@ export default async function CityPage({ params }: Args) {
             {page.hero?.headline ?? `Same-Day Delivery in ${page.cityName}, ${page.stateName}`}
           </h1>
           {page.hero?.subheadline && (
-            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl mx-auto">{page.hero.subheadline}</p>
+            <p className="uh-fade-up-2 text-lg text-white/80 mb-8 max-w-2xl mx-auto">
+              {page.hero.subheadline}
+            </p>
           )}
           <div className="uh-fade-up-3">
-            <CtaButton text={page.hero?.ctaText ?? ctaText} href={page.hero?.ctaLink ?? ctaLink} />
+            <CtaButton text={heroCta.text} href={heroCta.href} />
           </div>
         </div>
       </section>
@@ -244,8 +211,10 @@ export default async function CityPage({ params }: Args) {
       {/* ── Trust Stats Bar ── */}
       {trustStats.length > 0 && (
         <section className="bg-[var(--color-uh-blue)] py-8 px-4">
-          <div className={`mx-auto max-w-4xl grid gap-6 grid-cols-2 ${trustStats.length >= 4 ? 'md:grid-cols-4' : 'md:grid-cols-3'}`}>
-            {trustStats.map((stat: any, i: number) => (
+          <div
+            className={`mx-auto max-w-4xl grid gap-6 grid-cols-2 ${trustStats.length >= 4 ? 'md:grid-cols-4' : 'md:grid-cols-3'}`}
+          >
+            {trustStats.map((stat, i) => (
               <AnimatedCounter key={i} value={stat.value} label={stat.label} />
             ))}
           </div>
@@ -253,16 +222,17 @@ export default async function CityPage({ params }: Args) {
       )}
 
       {/* ── City Description ── */}
-      {page.cityDescription && (
+      {page.body && (
         <section className="py-20 px-4">
           <div className="mx-auto max-w-3xl">
             <AnimateOnScroll className="mb-6">
               <p className="uh-eyebrow">Delivery in {page.cityName}</p>
             </AnimateOnScroll>
-            <div
-              className="prose prose-base max-w-none text-gray-600 [&>p]:mb-4 [&>p]:leading-relaxed [&_a]:text-[var(--color-uh-blue)] [&_a]:underline [&_a]:underline-offset-2"
-              dangerouslySetInnerHTML={{ __html: page.cityDescription as string }}
-            />
+            <div className="prose prose-base max-w-none text-gray-600 [&>p]:mb-4 [&>p]:leading-relaxed [&_a]:text-[var(--color-uh-blue)] [&_a]:underline [&_a]:underline-offset-2">
+              {page.body.split(/\n\n+/).map((paragraph, i) => (
+                <p key={i}>{paragraph.trim()}</p>
+              ))}
+            </div>
           </div>
         </section>
       )}
@@ -278,27 +248,28 @@ export default async function CityPage({ params }: Args) {
               </h2>
             </AnimateOnScroll>
             <div className={`grid gap-6 ${dtGrid}`}>
-              {deliveryTypes.map((dt: any, i: number) => {
-                const indPage = dt.industryPage && typeof dt.industryPage === 'object' ? dt.industryPage : null
-                // Title and description: use the manually-entered value first, fall back to industry page
-                const displayTitle = dt.title?.trim() || indPage?.industryName || ''
-                const displayDesc = dt.description?.trim() || indPage?.hero?.subheadline || indPage?.problem?.description || ''
-                // Icon: only used as final fallback when there is no image
-                const Icon = dt.icon ? deliveryTypeIcons[dt.icon] : (indPage ? industryIcons[indPage.slug] : null)
-                // Resolve thumbnail from the linked industry page
-                const imgDoc = indPage?.thumbnailImage ?? indPage?.hero?.heroImage ?? null
-                const thumbUrl = imgDoc
-                  ? (imgDoc.sizes?.thumbnail?.url
-                    ?? (imgDoc.sizes?.thumbnail?.filename ? `/media/${imgDoc.sizes.thumbnail.filename}` : null)
-                    ?? imgDoc.url
-                    ?? (imgDoc.filename ? `/media/${imgDoc.filename}` : null))
-                  : null
-                const thumbAlt = imgDoc?.alt ?? displayTitle
-                const href = indPage?.slug ? `/industries/${indPage.slug}` : null
-                const cardClass = 'uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden'
+              {deliveryTypes.map((dt, i) => {
+                const indData = dt.industry ? industryMap[dt.industry] : null
+                const displayTitle = dt.title?.trim() || indData?.industryName || ''
+                const displayDesc =
+                  dt.description?.trim() ||
+                  indData?.hero?.subheadline ||
+                  indData?.problem?.description ||
+                  ''
+                const Icon =
+                  dt.icon
+                    ? deliveryTypeIcons[dt.icon]
+                    : indData
+                      ? industryIcons[indData.slug]
+                      : null
+                const thumbUrl = indData?.thumbnailImage ?? null
+                const thumbAlt = indData?.thumbnailImageAlt ?? displayTitle
+                const href = indData ? `/industries/${indData.slug}` : null
+                const cardClass =
+                  'uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden'
                 const cardContent = (
                   <>
-                    {thumbUrl ? (
+                    {thumbUrl && (
                       <div className="relative h-36 w-full overflow-hidden shrink-0">
                         <Image
                           src={thumbUrl}
@@ -309,14 +280,16 @@ export default async function CityPage({ params }: Args) {
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                       </div>
-                    ) : null}
+                    )}
                     <div className="flex flex-col p-6">
                       {!thumbUrl && Icon && (
                         <div className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--color-uh-orange)]/10">
                           <Icon className="h-5 w-5 text-[var(--color-uh-orange)]" />
                         </div>
                       )}
-                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">{displayTitle}</h3>
+                      <h3 className="font-semibold text-[var(--color-uh-blue)] mb-2">
+                        {displayTitle}
+                      </h3>
                       <p className="text-sm text-gray-600">{displayDesc}</p>
                       {href && (
                         <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] mt-3 opacity-0 group-hover:opacity-100 transition-opacity">
@@ -329,7 +302,9 @@ export default async function CityPage({ params }: Args) {
                 return (
                   <AnimateOnScroll key={i} delay={i * 60}>
                     {href ? (
-                      <Link href={href} className={cardClass}>{cardContent}</Link>
+                      <Link href={href} className={cardClass}>
+                        {cardContent}
+                      </Link>
                     ) : (
                       <div className={cardClass}>{cardContent}</div>
                     )}
@@ -360,7 +335,7 @@ export default async function CityPage({ params }: Args) {
               </h2>
             </AnimateOnScroll>
             <div className="grid gap-6 sm:grid-cols-2">
-              {page.whyUniHop.points.map((point: any, i: number) => {
+              {page.whyUniHop.points.map((point, i) => {
                 const Icon = point.icon ? whyIcons[point.icon] : null
                 return (
                   <AnimateOnScroll key={i} delay={i * 80}>
@@ -387,15 +362,15 @@ export default async function CityPage({ params }: Args) {
         </section>
       )}
 
-      {/* ── Testimonial (from Testimonials collection) ── */}
-      {testimonial?.quote && (
+      {/* ── Testimonial ── */}
+      {testimonial && (
         <section className="bg-[var(--color-uh-blue)] text-white py-20 px-4">
           <AnimateOnScroll className="mx-auto max-w-2xl text-center">
-            {testimonialPhotoUrl && (
+            {testimonial.photo && (
               <div className="mx-auto mb-6 h-16 w-16 rounded-full overflow-hidden border-2 border-white/20">
                 <Image
-                  src={testimonialPhotoUrl}
-                  alt={testimonial.author as string}
+                  src={testimonial.photo}
+                  alt={testimonial.author}
                   width={64}
                   height={64}
                   className="h-full w-full object-cover"
@@ -407,7 +382,7 @@ export default async function CityPage({ params }: Args) {
             </blockquote>
             <cite className="not-italic text-sm text-white/70">
               — {testimonial.author}
-              {(testimonial as any).authorTitle && `, ${(testimonial as any).authorTitle}`}
+              {testimonial.authorTitle && `, ${testimonial.authorTitle}`}
               {testimonial.company && ` · ${testimonial.company}`}
             </cite>
           </AnimateOnScroll>
@@ -415,7 +390,7 @@ export default async function CityPage({ params }: Args) {
       )}
 
       {/* ── Related Industries ── */}
-      {relatedIndustries.length > 0 && (
+      {relatedIndustrySlugs.length > 0 && (
         <section className="py-20 px-4">
           <div className="mx-auto max-w-5xl">
             <AnimateOnScroll className="mb-10">
@@ -428,28 +403,19 @@ export default async function CityPage({ params }: Args) {
               </p>
             </AnimateOnScroll>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-              {relatedIndustries.map((ind: any, i: number) => {
-                const indSlug = ind.slug ?? ind
-                const indName = ind.industryName ?? ind
+              {relatedIndustrySlugs.map((indSlug, i) => {
+                const ind = industryMap[indSlug]
+                const indName = ind?.industryName ?? indSlug
                 const Icon = industryIcons[indSlug]
-                // Thumbnail: thumbnailImage → hero.heroImage → icon fallback
-                // Use 'thumbnail' size (300px) — these cards are small.
-                const imgDoc = ind.thumbnailImage ?? ind.hero?.heroImage ?? null
-                const thumbUrl = imgDoc
-                  ? (imgDoc.sizes?.thumbnail?.url
-                    ?? (imgDoc.sizes?.thumbnail?.filename ? `/media/${imgDoc.sizes.thumbnail.filename}` : null)
-                    ?? imgDoc.url
-                    ?? (imgDoc.filename ? `/media/${imgDoc.filename}` : null))
-                  : null
-                const thumbAlt = imgDoc?.alt ?? indName
+                const thumbUrl = ind?.thumbnailImage ?? null
+                const thumbAlt = ind?.thumbnailImageAlt ?? indName
                 return (
                   <AnimateOnScroll key={i} delay={i * 60}>
                     <Link
                       href={`/industries/${indSlug}`}
                       className="uh-lift group flex flex-col rounded-xl bg-white shadow-sm border border-gray-100 hover:border-[var(--color-uh-blue)]/40 transition-colors h-full overflow-hidden"
                     >
-                      {/* Image or icon header */}
-                      {thumbUrl ? (
+                      {thumbUrl && (
                         <div className="relative h-32 w-full overflow-hidden">
                           <Image
                             src={thumbUrl}
@@ -460,14 +426,17 @@ export default async function CityPage({ params }: Args) {
                           />
                           <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent" />
                         </div>
-                      ) : null}
+                      )}
                       <div className="flex flex-col flex-1 p-5">
                         {!thumbUrl && Icon && (
                           <Icon className="h-6 w-6 text-[var(--color-uh-orange)] mb-3" />
                         )}
-                        <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">{indName}</h3>
+                        <h3 className="font-semibold text-[var(--color-uh-blue)] mb-1">
+                          {indName}
+                        </h3>
                         <p className="text-sm text-gray-500 mb-3">
-                          Same-day delivery for {indName.toLowerCase()} businesses in {page.cityName}.
+                          Same-day delivery for {indName.toLowerCase()} businesses in{' '}
+                          {page.cityName}.
                         </p>
                         <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--color-uh-blue)] opacity-0 group-hover:opacity-100 transition-opacity">
                           Learn more →
@@ -496,9 +465,7 @@ export default async function CityPage({ params }: Args) {
           <div className="mx-auto max-w-3xl">
             <AnimateOnScroll className="text-center mb-12">
               <p className="uh-eyebrow mb-3">FAQ</p>
-              <h2 className="uh-h2 text-[var(--color-uh-blue)]">
-                Frequently Asked Questions
-              </h2>
+              <h2 className="uh-h2 text-[var(--color-uh-blue)]">Frequently Asked Questions</h2>
             </AnimateOnScroll>
             <AnimateOnScroll>
               <div className="rounded-2xl bg-white border border-gray-200 px-6 md:px-10">
@@ -517,7 +484,7 @@ export default async function CityPage({ params }: Args) {
             Ready to simplify delivery in {page.cityName}?
           </h2>
           <p className="text-white/80 mb-6">No contracts. No minimums. Pay per delivery.</p>
-          <CtaButton text={ctaText} href={ctaLink} />
+          <CtaButton text={bottomCta.text} href={bottomCta.href} />
         </AnimateOnScroll>
       </section>
     </>
@@ -525,12 +492,6 @@ export default async function CityPage({ params }: Args) {
 }
 
 export async function generateStaticParams() {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'city-pages',
-    where: { published: { equals: true } },
-    limit: 1000,
-    select: { slug: true },
-  })
-  return result.docs.map((doc) => ({ slug: doc.slug }))
+  const cities = await getAllCities()
+  return cities.map((c) => ({ slug: c.slug }))
 }

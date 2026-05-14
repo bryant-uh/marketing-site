@@ -5,7 +5,6 @@ import { buildConfig, PayloadRequest } from 'payload'
 import { fileURLToPath } from 'url'
 
 import { Categories } from './collections/Categories'
-import { CityPages } from './collections/CityPages'
 import { ComparisonPages } from './collections/ComparisonPages'
 import { IndustryPages } from './collections/IndustryPages'
 import { Media } from './collections/Media'
@@ -71,7 +70,7 @@ export default buildConfig({
     // Schema changes must be applied via: pnpm payload migrate:create && pnpm payload migrate
     push: false,
   }),
-  collections: [Pages, Posts, Media, Categories, Users, CityPages, IndustryPages, ComparisonPages, Testimonials],
+  collections: [Pages, Posts, Media, Categories, Users, IndustryPages, ComparisonPages, Testimonials],
   cors: [getServerSideURL()].filter(Boolean),
   globals: [Header, Footer, SiteSettings, AboutPage],
   plugins,

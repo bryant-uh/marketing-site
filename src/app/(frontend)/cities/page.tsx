@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 import React from 'react'
 import Link from 'next/link'
-import { getPayload } from 'payload'
-import config from '@payload-config'
 import { MapPin } from 'lucide-react'
 
 import { ZipSearch } from '@/components/marketing/ZipSearch'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
+import { getAllCities } from '@/lib/content/cities'
+import type { CityPage } from '@/lib/content/cities'
 
 export const metadata: Metadata = {
   title: 'UniHop Delivery Cities — We Deliver Everywhere in the U.S.',
@@ -15,35 +15,12 @@ export const metadata: Metadata = {
     'UniHop provides monitored last-mile delivery for local businesses in every city across the United States. Find your city or check your zip code.',
 }
 
-type CityDoc = {
-  id: string
-  cityName: string
-  stateName: string
-  slug: string
-}
-
-async function getAllCities(): Promise<CityDoc[]> {
-  const payload = await getPayload({ config })
-  const result = await payload.find({
-    collection: 'city-pages',
-    where: { published: { equals: true } },
-    limit: 2000,
-    select: { cityName: true, stateName: true, slug: true },
-    sort: 'stateName',
-  })
-  return result.docs as unknown as CityDoc[]
-}
-
-/** Group cities by state, sort both state and city names alphabetically */
-function groupByState(cities: CityDoc[]): Map<string, CityDoc[]> {
-  const map = new Map<string, CityDoc[]>()
+function groupByState(cities: CityPage[]): Map<string, CityPage[]> {
+  const map = new Map<string, CityPage[]>()
   for (const city of cities) {
     const state = city.stateName || 'Other'
     if (!map.has(state)) map.set(state, [])
     map.get(state)!.push(city)
-  }
-  for (const [, stateCities] of map) {
-    stateCities.sort((a, b) => a.cityName.localeCompare(b.cityName))
   }
   return new Map([...map.entries()].sort(([a], [b]) => a.localeCompare(b)))
 }
@@ -59,12 +36,8 @@ export default async function CitiesIndexPage() {
         <div className="uh-dot-pattern absolute inset-0 pointer-events-none opacity-50" />
         <div className="relative mx-auto max-w-4xl text-center">
           <AnimateOnScroll>
-            <p className="uh-eyebrow mb-3">
-              Nationwide Coverage
-            </p>
-            <h1 className="uh-h1 mb-4">
-              UniHop Delivers Everywhere in the U.S.
-            </h1>
+            <p className="uh-eyebrow mb-3">Nationwide Coverage</p>
+            <h1 className="uh-h1 mb-4">UniHop Delivers Everywhere in the U.S.</h1>
             <p className="text-white/70 text-lg mb-8 max-w-xl mx-auto">
               All 50 states. Every city. Not sure if we reach your exact area? Enter your zip code.
             </p>
@@ -100,9 +73,7 @@ export default async function CitiesIndexPage() {
         <div className="mx-auto max-w-6xl">
           <AnimateOnScroll className="mb-10 text-center">
             <p className="uh-eyebrow mb-2">City guides</p>
-            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-2">
-              Featured Markets
-            </h2>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-2">Featured Markets</h2>
             <p className="text-gray-500 text-sm max-w-lg mx-auto">
               We've published detailed delivery guides for these cities. Don't see yours? We still
               deliver there — use the zip lookup above or{' '}
@@ -118,18 +89,15 @@ export default async function CitiesIndexPage() {
               {[...byState.entries()].map(([state, stateCities]) => (
                 <AnimateOnScroll key={state}>
                   <div>
-                    {/* State header */}
                     <div className="flex items-center gap-3 mb-4">
                       <MapPin className="h-4 w-4 text-[var(--color-uh-orange)] shrink-0" />
                       <h3 className="text-base font-bold text-[var(--color-uh-blue)]">{state}</h3>
                       <div className="flex-1 h-px bg-gray-200" />
                     </div>
-
-                    {/* City links */}
                     <div className="flex flex-wrap gap-2">
                       {stateCities.map((city) => (
                         <Link
-                          key={city.id}
+                          key={city.slug}
                           href={`/delivery/${city.slug}`}
                           className="inline-flex items-center rounded-md bg-[var(--color-uh-blue)] px-3.5 py-2 text-sm font-medium text-white shadow-sm hover:brightness-110 hover:-translate-y-0.5 transition-all duration-150"
                         >
@@ -146,8 +114,8 @@ export default async function CitiesIndexPage() {
               <MapPin className="h-12 w-12 text-gray-300 mx-auto mb-4" />
               <p className="text-gray-500 text-lg font-medium mb-2">City guides coming soon</p>
               <p className="text-gray-400 text-sm max-w-sm mx-auto">
-                We're publishing detailed guides for every market we serve. In the meantime, use
-                the zip code checker above to confirm your area.
+                We're publishing detailed guides for every market we serve. In the meantime, use the
+                zip code checker above to confirm your area.
               </p>
             </div>
           )}
@@ -163,7 +131,8 @@ export default async function CitiesIndexPage() {
             </h2>
             <p className="text-gray-600 mb-6">
               UniHop operates in every U.S. market. Individual city guides are added as we publish
-              localized content — but your city is covered. Check your zip above or talk to our team.
+              localized content — but your city is covered. Check your zip above or talk to our
+              team.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <CtaButton text="Talk to Sales" href="/contact#quote-form" />
