@@ -1,4 +1,4 @@
-import { testimonials } from './homeConstants'
+import { testimonials } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function TestimonialsSection() {

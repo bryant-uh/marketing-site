@@ -1,4 +1,4 @@
-import { trustStats } from './homeConstants'
+import { trustStats } from '../../../../content/home'
 import { AnimatedCounter } from '@/components/marketing/AnimatedCounter'
 
 export function TrustBarSection() {

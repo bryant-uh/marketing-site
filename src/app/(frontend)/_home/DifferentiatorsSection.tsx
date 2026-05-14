@@ -1,4 +1,4 @@
-import { differentiators } from './homeConstants'
+import { differentiators } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function DifferentiatorsSection() {

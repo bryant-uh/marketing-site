@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { getServerSideURL } from '@/utilities/getURL'
 import { getTestimonialBySlug } from '@/lib/content/testimonials'
-import { aboutData } from '../../../../data/about'
+import { aboutData } from '../../../../content/about'
 import AboutPageClient from './AboutPageClient'
 
 export async function generateMetadata(): Promise<Metadata> {

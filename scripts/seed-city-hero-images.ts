@@ -27,6 +27,7 @@ import path from 'path'
 import fs from 'fs'
 import { fileURLToPath } from 'url'
 import { getPayload } from 'payload'
+import type { CityPage } from '@/payload-types'
 import config from '../src/payload.config'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
@@ -300,7 +301,7 @@ async function main() {
       await payload.update({
         collection: 'city-pages',
         id: page.id,
-        data: { heroImage: mediaDoc.id },
+        data: { heroImage: mediaDoc.id as CityPage['heroImage'] },
       })
 
       console.log(`  ✅  Updated city-pages #${page.id}\n`)

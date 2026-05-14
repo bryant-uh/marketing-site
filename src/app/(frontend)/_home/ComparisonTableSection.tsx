@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { comparisonTableRows } from './homeConstants'
+import { comparisonTableRows } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function ComparisonTableSection() {

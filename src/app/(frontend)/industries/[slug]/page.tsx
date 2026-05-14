@@ -10,7 +10,7 @@ import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { getServerSideURL } from '@/utilities/getURL'
 import { getIndustry, getAllIndustries } from '@/lib/content/industries'
 import { getTestimonialsForIndustry } from '@/lib/content/testimonials'
-import { resolveCta } from '../../../../../data/site'
+import { resolveCta } from '../../../../../content/site'
 
 type Args = {
   params: Promise<{ slug: string }>

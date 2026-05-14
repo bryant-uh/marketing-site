@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { deliveryStyles } from './homeConstants'
+import { deliveryStyles } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function DeliveryStylesSection() {

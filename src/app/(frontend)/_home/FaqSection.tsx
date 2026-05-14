@@ -1,4 +1,4 @@
-import { homeFaqs } from './homeConstants'
+import { homeFaqs } from '../../../../content/home'
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 

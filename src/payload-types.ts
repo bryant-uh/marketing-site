@@ -72,7 +72,6 @@ export interface Config {
     media: Media;
     categories: Category;
     users: User;
-    'city-pages': CityPage;
     'industry-pages': IndustryPage;
     'comparison-pages': ComparisonPage;
     testimonials: Testimonial;
@@ -98,7 +97,6 @@ export interface Config {
     media: MediaSelect<false> | MediaSelect<true>;
     categories: CategoriesSelect<false> | CategoriesSelect<true>;
     users: UsersSelect<false> | UsersSelect<true>;
-    'city-pages': CityPagesSelect<false> | CityPagesSelect<true>;
     'industry-pages': IndustryPagesSelect<false> | IndustryPagesSelect<true>;
     'comparison-pages': ComparisonPagesSelect<false> | ComparisonPagesSelect<true>;
     testimonials: TestimonialsSelect<false> | TestimonialsSelect<true>;
@@ -795,108 +793,6 @@ export interface Form {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "city-pages".
- */
-export interface CityPage {
-  id: number;
-  cityName: string;
-  stateName: string;
-  slug: string;
-  hero?: {
-    headline?: string | null;
-    subheadline?: string | null;
-    /**
-     * Which Site Settings CTA preset this page resolves to. Override with ctaText/ctaLink below if needed.
-     */
-    ctaType?: ('signup' | 'sales' | 'shopper') | null;
-    /**
-     * Leave blank to use the Site Settings preset for the selected CTA type.
-     */
-    ctaText?: string | null;
-    /**
-     * Leave blank to use the Site Settings preset for the selected CTA type.
-     */
-    ctaLink?: string | null;
-  };
-  /**
-   * Optional hero/section image for this city page. Appears alongside the city description.
-   */
-  heroImage?: (number | null) | Media;
-  /**
-   * 2-3 paragraphs about what makes delivery in this city unique. HTML is supported. Avoid keyword stuffing.
-   */
-  cityDescription?: string | null;
-  /**
-   * Override the default delivery types for this city (optional)
-   */
-  deliveryTypes?:
-    | {
-        /**
-         * Link to an industry page. Its thumbnail image and URL are used automatically. Title and description below are optional overrides — leave blank to inherit from the industry page.
-         */
-        industryPage?: (number | null) | IndustryPage;
-        /**
-         * Override the industry page name. Leave blank to use the industry page name.
-         */
-        title?: string | null;
-        /**
-         * Override the default description. Leave blank to use the industry page's subheadline.
-         */
-        description?: string | null;
-        /**
-         * Lucide icon name shown as fallback when no industry page is linked (e.g. "utensils", "flower"). See lucide.dev/icons.
-         */
-        icon?: string | null;
-        id?: string | null;
-      }[]
-    | null;
-  whyUniHop?: {
-    headline?: string | null;
-    points?:
-      | {
-          title?: string | null;
-          description?: string | null;
-          /**
-           * Lucide icon name (e.g., "eye", "file-check", "palette", "truck"). See lucide.dev/icons
-           */
-          icon?: string | null;
-          id?: string | null;
-        }[]
-      | null;
-  };
-  /**
-   * FAQ answers should be concise and direct — AI assistants extract these for quick answers.
-   */
-  faqs?:
-    | {
-        question: string;
-        answer: string;
-        id?: string | null;
-      }[]
-    | null;
-  testimonial?: {
-    quote?: string | null;
-    author?: string | null;
-    company?: string | null;
-  };
-  seo?: {
-    metaTitle?: string | null;
-    metaDescription?: string | null;
-  };
-  /**
-   * Link to 2-3 relevant industry pages for internal linking
-   */
-  relatedIndustries?: (number | IndustryPage)[] | null;
-  /**
-   * Track content workflow stage.
-   */
-  contentStatus?: ('draft' | 'ai-generated' | 'needs-review' | 'approved' | 'published') | null;
-  published?: boolean | null;
-  updatedAt: string;
-  createdAt: string;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "industry-pages".
  */
 export interface IndustryPage {
@@ -1022,7 +918,6 @@ export interface IndustryPage {
     metaTitle?: string | null;
     metaDescription?: string | null;
   };
-  relatedCities?: (number | CityPage)[] | null;
   /**
    * Track content workflow stage.
    */
@@ -1342,10 +1237,6 @@ export interface PayloadLockedDocument {
     | ({
         relationTo: 'users';
         value: number | User;
-      } | null)
-    | ({
-        relationTo: 'city-pages';
-        value: number | CityPage;
       } | null)
     | ({
         relationTo: 'industry-pages';
@@ -1726,73 +1617,6 @@ export interface UsersSelect<T extends boolean = true> {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
- * via the `definition` "city-pages_select".
- */
-export interface CityPagesSelect<T extends boolean = true> {
-  cityName?: T;
-  stateName?: T;
-  slug?: T;
-  hero?:
-    | T
-    | {
-        headline?: T;
-        subheadline?: T;
-        ctaType?: T;
-        ctaText?: T;
-        ctaLink?: T;
-      };
-  heroImage?: T;
-  cityDescription?: T;
-  deliveryTypes?:
-    | T
-    | {
-        industryPage?: T;
-        title?: T;
-        description?: T;
-        icon?: T;
-        id?: T;
-      };
-  whyUniHop?:
-    | T
-    | {
-        headline?: T;
-        points?:
-          | T
-          | {
-              title?: T;
-              description?: T;
-              icon?: T;
-              id?: T;
-            };
-      };
-  faqs?:
-    | T
-    | {
-        question?: T;
-        answer?: T;
-        id?: T;
-      };
-  testimonial?:
-    | T
-    | {
-        quote?: T;
-        author?: T;
-        company?: T;
-      };
-  seo?:
-    | T
-    | {
-        metaTitle?: T;
-        metaDescription?: T;
-      };
-  relatedIndustries?: T;
-  contentStatus?: T;
-  published?: T;
-  updatedAt?: T;
-  createdAt?: T;
-}
-/**
- * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "industry-pages_select".
  */
 export interface IndustryPagesSelect<T extends boolean = true> {
@@ -1890,7 +1714,6 @@ export interface IndustryPagesSelect<T extends boolean = true> {
         metaTitle?: T;
         metaDescription?: T;
       };
-  relatedCities?: T;
   contentStatus?: T;
   published?: T;
   updatedAt?: T;

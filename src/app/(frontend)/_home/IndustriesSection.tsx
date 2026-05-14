@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import type { IndustryPage } from '@/payload-types'
-import { industryIcons, resolveMediaUrl } from './homeConstants'
+import { industryIcons, resolveMediaUrl } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { Package } from 'lucide-react'
 import type { Media } from '@/payload-types'

@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { integrations } from './homeConstants'
+import { integrations } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { Zap } from 'lucide-react'
 

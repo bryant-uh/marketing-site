@@ -7,7 +7,7 @@ import { CtaButton } from '@/components/marketing/CtaButton'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { getServerSideURL } from '@/utilities/getURL'
 import { getComparison, getAllComparisons } from '@/lib/content/comparisons'
-import { resolveCta } from '../../../../../data/site'
+import { resolveCta } from '../../../../../content/site'
 
 type Args = {
   params: Promise<{ slug: string }>

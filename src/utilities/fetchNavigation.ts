@@ -1,4 +1,4 @@
-import { headerConfig } from '../../data/header'
+import { headerConfig } from '../../content/header'
 import { getAllIndustries } from '@/lib/content/industries'
 
 export interface IndustryNavItem {

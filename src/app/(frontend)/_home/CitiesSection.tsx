@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { featuredCities } from './homeConstants'
+import { featuredCities } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function CitiesSection() {

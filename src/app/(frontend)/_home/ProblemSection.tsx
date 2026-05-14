@@ -1,4 +1,4 @@
-import { painPoints } from './homeConstants'
+import { painPoints } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 
 export function ProblemSection() {

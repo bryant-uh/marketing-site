@@ -7,7 +7,10 @@ const defaultOpenGraph: Metadata['openGraph'] = {
     'Monitored last-mile delivery for local businesses — transparent pricing, flexible vehicles, nationwide coverage.',
   images: [
     {
-      url: `${getServerSideURL()}/og-default.webp`,
+      url: `${getServerSideURL()}/images/unihop-og-default.png`,
+      width: 1200,
+      height: 630,
+      alt: 'UniHop - Delivery, Managed. Monitored last-mile delivery for local businesses.',
     },
   ],
   siteName: 'UniHop',

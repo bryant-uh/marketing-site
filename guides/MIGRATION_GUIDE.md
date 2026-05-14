@@ -81,12 +81,12 @@ unihop.app/
   special-handling-delivery/
   oversize-delivery/
   same-day-business-delivery/
-  resources/
+  resources/                       ← Phase 2
     catering-delivery-guide/
     [slug]/
-  blog/
+  blog/                            ← Phase 2; not linked or submitted in sitemap during Phase 1
     [slug]/
-  case-studies/
+  case-studies/                    ← Phase 2
     [slug]/
   business                        ← standalone B2B landing/hub page
 ```
@@ -528,6 +528,7 @@ These DNS records must stay as-is:
 - [ ] Remove `basePath: '/business'` from Next.js config
 - [ ] Update all CMS content links to root-level URLs (remove `/business/` prefix)
 - [ ] Deploy to Vercel
+- [ ] Set `NEXT_PUBLIC_SERVER_URL=https://unihop.app` in Vercel before production launch so canonical URLs, JSON-LD, Open Graph URLs, `llms.txt`, and server-generated sitemaps do not use preview or fallback domains
 - [ ] Set up staging on `beta.unihop.app`
 - [ ] Run full staging checklist
 - [ ] Set up production Postgres (Vercel Postgres, Supabase, or Neon)
@@ -536,6 +537,11 @@ These DNS records must stay as-is:
 - [ ] Set up 301 redirects for legacy Shopify URLs that have new equivalents
 - [ ] Verify everything, monitor for 48 hours
 - [ ] Submit updated sitemap to Google Search Console
+
+**Phase 1 sitemap/public navigation policy:**
+- Blog/posts may remain available in Payload for Phase 2 content planning, but they should not be linked in the public nav/footer, `llms.txt`, or XML sitemaps until the blog is intentionally launched.
+- During Phase 1, crawler discovery should focus on the homepage, static marketing pages, published industry pages, published city pages, and published comparison pages.
+- `robots.txt` should allow `/_next/` assets so crawlers can fully render and evaluate the Next.js site.
 
 **Redirects to set up:**
 ```

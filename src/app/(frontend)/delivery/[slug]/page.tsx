@@ -20,7 +20,7 @@ import { getServerSideURL } from '@/utilities/getURL'
 import { getCity, getAllCities } from '@/lib/content/cities'
 import { getIndustryMap } from '@/lib/content/industries'
 import { getTestimonialsForCity } from '@/lib/content/testimonials'
-import { resolveCta, trustStats, defaultDeliveryTypes, defaultCityFaqs } from '../../../../../data/site'
+import { resolveCta, trustStats, defaultDeliveryTypes, defaultCityFaqs } from '../../../../../content/site'
 
 type Args = {
   params: Promise<{ slug: string }>
