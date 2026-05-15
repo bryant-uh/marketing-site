@@ -11,7 +11,7 @@ export function ProblemSection() {
             Delivery Shouldn&apos;t Cost You More Than It Makes
           </h2>
           <p className="text-gray-600 max-w-2xl mx-auto">
-            Businesses are caught between impossible choices: use expensive gig platforms that eat 15–30% of your margin, hire drivers you can't afford, or risk a bad experience that damages your brand.
+            Businesses are caught between impossible choices: use expensive gig platforms that eat 15–30% of your margin, hire drivers you can&apos;t afford, or risk a bad experience that damages your brand.
           </p>
         </AnimateOnScroll>
         <div className="grid gap-6 sm:grid-cols-3">

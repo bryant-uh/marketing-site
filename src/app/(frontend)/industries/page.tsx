@@ -18,6 +18,7 @@ import {
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { getAllIndustries } from '@/lib/content/industries'
+import { PORTAL_REGISTER_URL } from '@/config/siteUrls'
 
 export const metadata: Metadata = {
   title: 'Industries We Serve — UniHop Last-Mile Delivery',
@@ -52,7 +53,7 @@ export default async function IndustriesIndexPage() {
             <p className="uh-eyebrow mb-3">Every industry, covered</p>
             <h1 className="uh-h1 mb-4">Delivery Built for How Your Business Works</h1>
             <p className="text-white/70 text-lg max-w-xl mx-auto">
-              Whether you're running a restaurant, a floral shop, or a furniture showroom — UniHop
+              Whether you&apos;re running a restaurant, a floral shop, or a furniture showroom — UniHop
               has a delivery style designed for your specific needs.
             </p>
           </AnimateOnScroll>
@@ -128,17 +129,17 @@ export default async function IndustriesIndexPage() {
         <div className="mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
             <p className="uh-eyebrow mb-2">Not finding your vertical?</p>
-            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-3">Don't see your industry?</h2>
+            <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-3">Don&apos;t see your industry?</h2>
             <p className="text-gray-600 mb-6">
-              UniHop handles virtually any type of local business delivery. If your industry isn't
-              listed, we almost certainly still serve you — reach out and we'll walk you through how
+              UniHop handles virtually any type of local business delivery. If your industry isn&apos;t
+              listed, we almost certainly still serve you — reach out and we&apos;ll walk you through how
               it works.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-3">
               <CtaButton text="Talk to Sales" href="/contact#quote-form" />
               <CtaButton
                 text="Create Account"
-                href="https://portal.unihop.app/register"
+                href={PORTAL_REGISTER_URL}
                 variant="secondary"
               />
             </div>

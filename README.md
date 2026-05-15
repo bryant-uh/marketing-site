@@ -117,6 +117,7 @@ Create `content/testimonials/slug.mdx`. Tag it with `cityTag`, `industryTags`, a
 - Image assets live in `public/images/` — subdirectories `cities/`, `industries/`
 - All external URLs are centralized in `src/config/siteUrls.ts`
 - CTA resolution goes through `resolveCta()` in `content/site.ts`
+- Coding standards live in `guides/CODING_STANDARDS.md`
 
 ---
 

@@ -16,6 +16,8 @@ const IndustrySchema = z.object({
   slug: z.string(),
   published: z.boolean().default(false),
   contentStatus: z.string().optional(),
+  dateModified: z.string().optional(),
+  lastReviewedAt: z.string().optional(),
   navOrder: z.number().optional(),
   navTagline: z.string().optional(),
   thumbnailImage: z.string().optional(),
@@ -95,6 +97,7 @@ const IndustrySchema = z.object({
     .optional(),
   relatedCities: z.array(z.string()).optional(),
   body: z.string().optional(),
+  lastModified: z.string().optional(),
 })
 
 export type IndustryPage = z.infer<typeof IndustrySchema>
@@ -102,12 +105,14 @@ export type IndustryPage = z.infer<typeof IndustrySchema>
 const DIR = path.join(process.cwd(), 'content/industries')
 
 async function parseIndustry(file: string): Promise<IndustryPage> {
-  const raw = await fs.readFile(path.join(DIR, file), 'utf8')
+  const filePath = path.join(DIR, file)
+  const [raw, stats] = await Promise.all([fs.readFile(filePath, 'utf8'), fs.stat(filePath)])
   const { data, content } = matter(raw)
   return IndustrySchema.parse({
     ...data,
     slug: file.replace(/\.mdx$/, ''),
     body: content.trim() || undefined,
+    lastModified: data.dateModified ?? data.lastReviewedAt ?? stats.mtime.toISOString(),
   })
 }
 

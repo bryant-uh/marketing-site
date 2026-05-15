@@ -10,7 +10,7 @@ type Props = {
 }
 
 export function CtaButton({ text, href, variant = 'primary', className = '' }: Props) {
-  // Strip /business prefix from Payload-stored links (basePath is added automatically by Next.js Link)
+  // Keep legacy /business links working after the marketing site moved to root URLs.
   const normalizedHref = href.startsWith('/business/') ? href.slice('/business'.length) : href
   const base =
     'inline-flex min-h-12 items-center justify-center rounded-lg px-6 py-3 text-center text-sm font-semibold leading-none transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md'

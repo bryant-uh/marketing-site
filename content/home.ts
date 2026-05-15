@@ -15,7 +15,6 @@ import {
   DollarSign,
   Cookie,
   Zap,
-  Package,
   Route,
 } from 'lucide-react'
 
@@ -229,4 +228,3 @@ export const comparisonTableRows = [
   { feature: 'No long-term contracts', unihop: 'check', uber: 'dim-check', dd: 'dim-check', inhouse: 'x', note: '' },
   { feature: 'No fleet to manage', unihop: 'check', uber: 'dim-check', dd: 'dim-check', inhouse: 'x', note: '' },
 ]
-

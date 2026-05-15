@@ -50,7 +50,7 @@ export function IntegrationsSection({ talkToSalesHref }: IntegrationsSectionProp
               </div>
               {/* code body */}
               <div className="bg-gray-950 p-5 font-mono text-xs leading-[1.8] overflow-x-auto">
-                <p><span className="text-gray-500">// Create a new delivery order</span></p>
+                <p><span className="text-gray-500">{'// Create a new delivery order'}</span></p>
                 <p className="mt-1"><span className="text-purple-400">const</span> <span className="text-blue-300">order</span> <span className="text-white">=</span> <span className="text-yellow-300">await</span> <span className="text-blue-300">unihop</span><span className="text-white">.</span><span className="text-green-400">createOrder</span><span className="text-white">({"{"}</span></p>
                 <p className="pl-5"><span className="text-orange-300">pickup</span><span className="text-white">:</span> <span className="text-green-300">&quot;123 Oak St, Miami FL&quot;</span><span className="text-white">,</span></p>
                 <p className="pl-5"><span className="text-orange-300">dropoff</span><span className="text-white">:</span> <span className="text-green-300">&quot;456 Elm Ave, Miami FL&quot;</span><span className="text-white">,</span></p>
@@ -60,7 +60,7 @@ export function IntegrationsSection({ talkToSalesHref }: IntegrationsSectionProp
                 <p className="pl-5"><span className="text-white">{"}"}],</span></p>
                 <p className="pl-5"><span className="text-orange-300">notify_recipient</span><span className="text-white">:</span> <span className="text-blue-300">true</span></p>
                 <p><span className="text-white">{"}"});</span></p>
-                <p className="mt-3 text-gray-500">// → {"{"} id: &quot;ord_8k2x&quot;, status: &quot;dispatched&quot;, eta: &quot;14 min&quot; {"}"}</p>
+                <p className="mt-3 text-gray-500">{'// -> {'} id: &quot;ord_8k2x&quot;, status: &quot;dispatched&quot;, eta: &quot;14 min&quot; {'}'}</p>
               </div>
             </div>
           </AnimateOnScroll>

@@ -1,4 +1,3 @@
-import Link from 'next/link'
 import { steps } from '../../../../content/home'
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'

@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { CheckCircle2, Phone } from 'lucide-react'
 
 import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
+import { CONSUMER_SHOP_URL, PORTAL_REGISTER_URL } from '@/config/siteUrls'
 import { deliveryStyles, pricingFactors, trustItems } from '../../../../content/pricing'
 
 export const metadata: Metadata = {
@@ -38,7 +39,7 @@ export default function PricingPage() {
                 Get a Custom Quote
               </Link>
               <a
-                href="https://portal.unihop.app/register"
+                href={PORTAL_REGISTER_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-lg border-2 border-white/50 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all"
@@ -208,13 +209,13 @@ export default function PricingPage() {
                 Consumer Deliveries Start at $14.99
               </h2>
               <p className="text-sm text-gray-600">
-                Order from local restaurants, boutiques, florists, and more — and we'll deliver
+                Order from local restaurants, boutiques, florists, and more — and we&apos;ll deliver
                 straight to your door. Pricing is per delivery, based on distance, starting at
                 $14.99 for the first 15 miles.
               </p>
             </div>
             <a
-              href="https://unihop.app"
+              href={CONSUMER_SHOP_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="shrink-0 inline-flex min-h-11 items-center justify-center rounded-lg bg-[var(--color-uh-blue)] px-6 py-2.5 text-sm font-semibold text-white hover:brightness-110 transition-all"
@@ -235,8 +236,8 @@ export default function PricingPage() {
               Want a Quote for Your Business?
             </h2>
             <p className="text-white/70 mb-6 max-w-md mx-auto">
-              Every business is different. Tell us about your volume, delivery types, and markets —
-              and we'll build a pricing plan that fits.
+              Every business is different. Tell us about your volume, delivery styles, and markets —
+              and we&apos;ll build a pricing plan that fits.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Link
@@ -246,7 +247,7 @@ export default function PricingPage() {
                 Talk to Sales
               </Link>
               <a
-                href="https://portal.unihop.app/register"
+                href={PORTAL_REGISTER_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex min-h-12 items-center justify-center rounded-lg border-2 border-white/50 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10 transition-all"

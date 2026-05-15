@@ -15,6 +15,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function AboutPage() {
+  const siteUrl = getServerSideURL()
   const testimonials = (
     await Promise.all(aboutData.featuredTestimonialSlugs.map(getTestimonialBySlug))
   ).filter((t): t is NonNullable<typeof t> => t !== null)
@@ -36,11 +37,11 @@ export default async function AboutPage() {
     name: 'About UniHop',
     description:
       'UniHop is a monitored last-mile delivery service for local businesses, available across all 50 US states.',
-    url: `${getServerSideURL()}/about`,
+    url: `${siteUrl}/about`,
     mainEntity: {
       '@type': 'Organization',
       name: 'UniHop',
-      url: 'https://unihop.app',
+      url: siteUrl,
       foundingDate: '2021',
       description: 'Monitored last-mile delivery management for local businesses',
       areaServed: { '@type': 'Country', name: 'United States' },

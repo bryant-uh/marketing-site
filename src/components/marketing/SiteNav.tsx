@@ -160,6 +160,7 @@ function usePortalAuth() {
   const [loggedIn, setLoggedIn] = useState(false)
   useEffect(() => {
     const match = document.cookie.match(/(?:^|;\s*)uh_logged_in=([^;]*)/)
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setLoggedIn(!!match && match[1] === '1')
   }, [])
   return loggedIn
@@ -184,6 +185,7 @@ export function SiteNav({
 
   // Close any open dropdown when the route changes
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setActiveMenu(null)
     setMobileOpen(false)
   }, [pathname])
@@ -439,7 +441,7 @@ export function SiteNav({
 
           {loggedIn ? (
             <a
-              href="https://portal.unihop.app"
+              href={PORTAL_DASHBOARD_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 block rounded-lg bg-[var(--color-uh-orange)] px-4 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] text-center"
@@ -449,7 +451,7 @@ export function SiteNav({
             </a>
           ) : (
             <a
-              href="https://portal.unihop.app/register"
+              href={PORTAL_REGISTER_URL}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-3 block rounded-lg bg-[var(--color-uh-orange)] px-4 py-2.5 text-sm font-semibold text-[var(--color-uh-blue-dark)] text-center"

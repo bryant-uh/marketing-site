@@ -18,6 +18,8 @@ const CitySchema = z.object({
   slug: z.string(),
   published: z.boolean().default(false),
   contentStatus: z.string().optional(),
+  dateModified: z.string().optional(),
+  lastReviewedAt: z.string().optional(),
   hero: z
     .object({
       headline: z.string().optional(),
@@ -55,6 +57,7 @@ const CitySchema = z.object({
     })
     .optional(),
   body: z.string().optional(),
+  lastModified: z.string().optional(),
 })
 
 export type CityPage = z.infer<typeof CitySchema>
@@ -62,12 +65,14 @@ export type CityPage = z.infer<typeof CitySchema>
 const DIR = path.join(process.cwd(), 'content/cities')
 
 async function parseCity(file: string): Promise<CityPage> {
-  const raw = await fs.readFile(path.join(DIR, file), 'utf8')
+  const filePath = path.join(DIR, file)
+  const [raw, stats] = await Promise.all([fs.readFile(filePath, 'utf8'), fs.stat(filePath)])
   const { data, content } = matter(raw)
   return CitySchema.parse({
     ...data,
     slug: file.replace(/\.mdx$/, ''),
     body: content.trim() || undefined,
+    lastModified: data.dateModified ?? data.lastReviewedAt ?? stats.mtime.toISOString(),
   })
 }
 

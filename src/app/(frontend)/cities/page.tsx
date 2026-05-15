@@ -8,6 +8,7 @@ import { AnimateOnScroll } from '@/components/marketing/AnimateOnScroll'
 import { CtaButton } from '@/components/marketing/CtaButton'
 import { getAllCities } from '@/lib/content/cities'
 import type { CityPage } from '@/lib/content/cities'
+import { PORTAL_REGISTER_URL } from '@/config/siteUrls'
 
 export const metadata: Metadata = {
   title: 'UniHop Delivery Cities — We Deliver Everywhere in the U.S.',
@@ -75,7 +76,7 @@ export default async function CitiesIndexPage() {
             <p className="uh-eyebrow mb-2">City guides</p>
             <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-2">Featured Markets</h2>
             <p className="text-gray-500 text-sm max-w-lg mx-auto">
-              We've published detailed delivery guides for these cities. Don't see yours? We still
+              We&apos;ve published detailed delivery guides for these cities. Don&apos;t see yours? We still
               deliver there — use the zip lookup above or{' '}
               <Link href="/contact" className="text-[var(--color-uh-blue)] hover:underline">
                 contact us
@@ -114,7 +115,7 @@ export default async function CitiesIndexPage() {
               <MapPin className="h-12 w-12 text-gray-300 mx-auto mb-4" />
               <p className="text-gray-500 text-lg font-medium mb-2">City guides coming soon</p>
               <p className="text-gray-400 text-sm max-w-sm mx-auto">
-                We're publishing detailed guides for every market we serve. In the meantime, use the
+                We&apos;re publishing detailed guides for every market we serve. In the meantime, use the
                 zip code checker above to confirm your area.
               </p>
             </div>
@@ -127,7 +128,7 @@ export default async function CitiesIndexPage() {
         <div className="mx-auto max-w-3xl text-center">
           <AnimateOnScroll>
             <h2 className="uh-h2 text-[var(--color-uh-blue)] mb-3">
-              Don't see your city listed?
+              Don&apos;t see your city listed?
             </h2>
             <p className="text-gray-600 mb-6">
               UniHop operates in every U.S. market. Individual city guides are added as we publish
@@ -138,7 +139,7 @@ export default async function CitiesIndexPage() {
               <CtaButton text="Talk to Sales" href="/contact#quote-form" />
               <CtaButton
                 text="Create Account"
-                href="https://portal.unihop.app/register"
+                href={PORTAL_REGISTER_URL}
                 variant="secondary"
               />
             </div>

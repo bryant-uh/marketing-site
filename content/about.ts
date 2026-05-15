@@ -1,5 +1,5 @@
 // Static data for the /about page.
-// Ported from the AboutPage Payload global (src/globals/AboutPage.ts).
+// Flat-file content for the /about page.
 // Update here; the /about template reads directly from this module.
 
 export const aboutData = {

@@ -28,17 +28,17 @@ const getPagesSitemap = unstable_cache(
 
     const industryPages = industries.map((page) => ({
       loc: `${SITE_URL}/industries/${page.slug}`,
-      lastmod: dateFallback,
+      lastmod: page.lastModified ?? dateFallback,
     }))
 
     const cityPages = cities.map((page) => ({
       loc: `${SITE_URL}/delivery/${page.slug}`,
-      lastmod: dateFallback,
+      lastmod: page.lastModified ?? dateFallback,
     }))
 
     const comparisonPages = comparisons.map((page) => ({
       loc: `${SITE_URL}/vs/${page.slug}`,
-      lastmod: dateFallback,
+      lastmod: page.lastModified ?? dateFallback,
     }))
 
     return [...staticPages, ...industryPages, ...cityPages, ...comparisonPages]

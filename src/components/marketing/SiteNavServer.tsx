@@ -3,7 +3,7 @@ import { fetchNavigation } from '@/utilities/fetchNavigation'
 
 /**
  * Server component wrapper for SiteNav
- * Fetches navigation data from Payload and passes it to the client component
+ * Fetches flat-file navigation data and passes it to the client component.
  */
 export async function SiteNavServer() {
   const navData = await fetchNavigation()

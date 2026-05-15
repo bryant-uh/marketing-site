@@ -14,6 +14,7 @@ type Props = {
 }
 
 export function FaqAccordion({ faqs, pageUrl }: Props) {
+  void pageUrl
   const [openIndex, setOpenIndex] = useState<number | null>(null)
   const validFaqs = faqs.filter((faq): faq is { question: string; answer: string } => {
     return Boolean(faq.question?.trim() && faq.answer?.trim())

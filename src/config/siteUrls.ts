@@ -1,10 +1,7 @@
 /**
  * Canonical external URLs used across the marketing site.
  *
- * Single source of truth — update here when URLs change.
- * These mirror the defaultValues in the SiteSettings Payload global
- * so editors can see them in the admin UI, but the code reads from here
- * for performance (avoids a CMS round-trip on every page render).
+ * Single source of truth - update here when URLs change.
  */
 
 export const PORTAL_REGISTER_URL = 'https://portal.unihop.app/register'

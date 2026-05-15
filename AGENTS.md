@@ -81,6 +81,10 @@ import { PORTAL_URL, SUPPORT_URL, CONSUMER_SHOP_URL } from '@/config/siteUrls'
 
 Every MDX file has a `published: true/false` field. Only published files appear in `generateStaticParams()` and the sitemap. Set `published: false` to draft a page without it going live.
 
+### Freshness fields
+
+Content loaders derive `lastModified` from `dateModified`, then `lastReviewedAt`, then the file's modified time. Use `lastReviewedAt: YYYY-MM-DD` when a human review date should drive JSON-LD `dateModified` and sitemap `lastmod`; otherwise the fallback is automatic.
+
 ### YAML `>-` syntax
 
 Long strings in frontmatter use `>-` (folded block scalar, strip chomping): newlines become spaces, trailing newline is stripped. This is just a readability convention — not MDX-specific. Use it for any string longer than ~60 characters.

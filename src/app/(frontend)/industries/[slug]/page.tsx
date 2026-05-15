@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import React from 'react'
-import Link from 'next/link'
 import Image from 'next/image'
 
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
@@ -63,6 +62,19 @@ export default async function IndustryPage({ params }: Args) {
     provider: { '@type': 'Organization', name: 'UniHop' },
     description: page.seo?.metaDescription,
     url: `${getServerSideURL()}/industries/${slug}`,
+    areaServed: {
+      '@type': 'Country',
+      name: 'United States',
+    },
+  }
+
+  const webPageJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: page.hero?.headline ?? `${page.industryName} Delivery`,
+    description: page.seo?.metaDescription,
+    url: `${getServerSideURL()}/industries/${slug}`,
+    dateModified: page.lastModified,
   }
 
   const breadcrumbJsonLd = {
@@ -93,6 +105,10 @@ export default async function IndustryPage({ params }: Args) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
       <script
         type="application/ld+json"

@@ -26,7 +26,7 @@ type Args = {
   params: Promise<{ slug: string }>
 }
 
-// Icon lookup for delivery type cards
+// Icon lookup for delivery style cards.
 const deliveryTypeIcons: Record<string, LucideIcon> = {
   utensils: Utensils,
   'chef-hat': ChefHat,
@@ -136,8 +136,25 @@ export default async function CityPage({ params }: Args) {
     '@type': 'LocalBusiness',
     name: 'UniHop',
     description: `Same-day delivery service in ${page.cityName}, ${page.stateName}`,
-    areaServed: { '@type': 'City', name: page.cityName },
+    areaServed: {
+      '@type': 'City',
+      name: page.cityName,
+      containedInPlace: {
+        '@type': 'State',
+        name: page.stateName,
+      },
+    },
     url: `${getServerSideURL()}/delivery/${slug}`,
+    priceRange: '$$',
+  }
+
+  const webPageJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: page.hero?.headline ?? `Same-Day Delivery in ${page.cityName}, ${page.stateName}`,
+    description: page.seo?.metaDescription,
+    url: `${getServerSideURL()}/delivery/${slug}`,
+    dateModified: page.lastModified,
   }
 
   const breadcrumbJsonLd = {
@@ -163,6 +180,10 @@ export default async function CityPage({ params }: Args) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
       <script
         type="application/ld+json"

@@ -15,6 +15,7 @@ const TestimonialSchema = z.object({
   deliveryStyleTags: z.array(z.string()).optional().default([]),
   rating: z.number().optional(),
   featured: z.boolean().default(false),
+  lastModified: z.string().optional(),
 })
 
 export type Testimonial = z.infer<typeof TestimonialSchema>
@@ -22,9 +23,14 @@ export type Testimonial = z.infer<typeof TestimonialSchema>
 const DIR = path.join(process.cwd(), 'content/testimonials')
 
 async function parseTestimonial(file: string): Promise<Testimonial> {
-  const raw = await fs.readFile(path.join(DIR, file), 'utf8')
+  const filePath = path.join(DIR, file)
+  const [raw, stats] = await Promise.all([fs.readFile(filePath, 'utf8'), fs.stat(filePath)])
   const { data } = matter(raw)
-  return TestimonialSchema.parse({ ...data, slug: file.replace(/\.mdx$/, '') })
+  return TestimonialSchema.parse({
+    ...data,
+    slug: file.replace(/\.mdx$/, ''),
+    lastModified: stats.mtime.toISOString(),
+  })
 }
 
 export async function getAllTestimonials(): Promise<Testimonial[]> {

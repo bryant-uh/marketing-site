@@ -12,6 +12,7 @@ import { mergeOpenGraph } from '@/utilities/mergeOpenGraph'
 
 import './globals.css'
 import { getServerSideURL } from '@/utilities/getURL'
+import { PORTAL_DASHBOARD_URL, SUPPORT_URL } from '@/config/siteUrls'
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const siteUrl = getServerSideURL()
@@ -28,7 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       '@type': 'Country',
       name: 'United States',
     },
-    sameAs: ['https://portal.unihop.app', 'https://help.unihop.app'],
+    sameAs: [PORTAL_DASHBOARD_URL, SUPPORT_URL],
   }
   const websiteJsonLd = {
     '@context': 'https://schema.org',

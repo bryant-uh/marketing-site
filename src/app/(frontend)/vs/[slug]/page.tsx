@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import React from 'react'
+import Link from 'next/link'
 
 import { FaqAccordion } from '@/components/marketing/FaqAccordion'
 import { CtaButton } from '@/components/marketing/CtaButton'
@@ -13,25 +14,53 @@ type Args = {
   params: Promise<{ slug: string }>
 }
 
-/** Minimal markdown → HTML for comparison body content.
- *  Handles headings, links, and paragraphs — the only patterns present. */
-function mdToHtml(md: string): string {
-  return md
-    .split(/\n\n+/)
-    .map((block) => {
-      const trimmed = block.trim()
-      if (!trimmed) return ''
-      if (trimmed.startsWith('### ')) return `<h3>${trimmed.slice(4)}</h3>`
-      if (trimmed.startsWith('## ')) return `<h2>${trimmed.slice(3)}</h2>`
-      if (trimmed.startsWith('# ')) return `<h1>${trimmed.slice(2)}</h1>`
-      // Inline link: [text](url)
-      const withLinks = trimmed.replace(
-        /\[([^\]]+)\]\(([^)]+)\)/g,
-        '<a href="$2">$1</a>',
-      )
-      return `<p>${withLinks}</p>`
-    })
-    .join('\n')
+function renderInlineMarkdown(text: string): React.ReactNode[] {
+  const parts: React.ReactNode[] = []
+  const linkPattern = /\[([^\]]+)\]\(([^)]+)\)/g
+  let lastIndex = 0
+  let match: RegExpExecArray | null
+
+  while ((match = linkPattern.exec(text))) {
+    if (match.index > lastIndex) {
+      parts.push(text.slice(lastIndex, match.index))
+    }
+
+    const [, label, href] = match
+    const isInternal = href.startsWith('/')
+    parts.push(
+      isInternal ? (
+        <Link key={`${href}-${match.index}`} href={href}>
+          {label}
+        </Link>
+      ) : (
+        <a key={`${href}-${match.index}`} href={href} rel="noopener noreferrer" target="_blank">
+          {label}
+        </a>
+      ),
+    )
+    lastIndex = match.index + match[0].length
+  }
+
+  if (lastIndex < text.length) {
+    parts.push(text.slice(lastIndex))
+  }
+
+  return parts
+}
+
+function ComparisonBody({ body }: { body: string }) {
+  return (
+    <div className="mx-auto max-w-3xl prose prose-lg [&_h2]:text-[var(--color-uh-blue)] [&_a]:text-[var(--color-uh-blue)] [&_a]:underline">
+      {body.split(/\n\n+/).map((block, i) => {
+        const trimmed = block.trim()
+        if (!trimmed) return null
+        if (trimmed.startsWith('### ')) return <h3 key={i}>{trimmed.slice(4)}</h3>
+        if (trimmed.startsWith('## ')) return <h2 key={i}>{trimmed.slice(3)}</h2>
+        if (trimmed.startsWith('# ')) return <h1 key={i}>{trimmed.slice(2)}</h1>
+        return <p key={i}>{renderInlineMarkdown(trimmed)}</p>
+      })}
+    </div>
+  )
 }
 
 export async function generateMetadata({ params }: Args): Promise<Metadata> {
@@ -72,12 +101,18 @@ export default async function ComparisonPage({ params }: Args) {
 
   const comparisonJsonLd = {
     '@context': 'https://schema.org',
-    '@type': 'WebPage',
+    '@type': 'Article',
     name: pageTitle,
+    headline: pageTitle,
     description:
       page.seo?.metaDescription ??
       `Compare UniHop and ${page.competitorName} for local business delivery.`,
     url: `${getServerSideURL()}/vs/${slug}`,
+    dateModified: page.lastModified,
+    publisher: {
+      '@type': 'Organization',
+      name: 'UniHop',
+    },
   }
 
   const breadcrumbJsonLd = {
@@ -162,10 +197,7 @@ export default async function ComparisonPage({ params }: Args) {
       {page.body && (
         <section className="py-8 px-4">
           <AnimateOnScroll>
-            <div
-              className="mx-auto max-w-3xl prose prose-lg [&_h2]:text-[var(--color-uh-blue)] [&_a]:text-[var(--color-uh-blue)] [&_a]:underline"
-              dangerouslySetInnerHTML={{ __html: mdToHtml(page.body) }}
-            />
+            <ComparisonBody body={page.body} />
           </AnimateOnScroll>
         </section>
       )}
