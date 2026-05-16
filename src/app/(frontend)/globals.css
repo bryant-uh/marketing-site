@@ -3,8 +3,6 @@
 
 @config '../../../tailwind.config.mjs';
 
-@plugin "flowbite/plugin";
-
 @custom-variant dark (&:is([data-theme='dark'] *));
 @custom-variant sm (@media (width >= theme(--breakpoint-sm)));
 @custom-variant md (@media (width >= theme(--breakpoint-md)));
@@ -26,7 +24,6 @@
 
 @plugin "@tailwindcss/typography";
 
-@source "../../../node_modules/flowbite-react/dist";
 @source inline("lg:col-span-4");
 @source inline("lg:col-span-6");
 @source inline("lg:col-span-8");
