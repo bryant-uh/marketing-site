@@ -93,7 +93,7 @@ export const differentiators: { title: string; description: string; icon: Lucide
   {
     title: 'Transparent Pricing',
     description:
-      'A straightforward base fee plus per-mile rate. No hidden fees, no contracts, no minimums.',
+      'Clear delivery pricing built around service level, distance, and account volume. No long-term contracts or minimums.',
     icon: DollarSign,
   },
   {

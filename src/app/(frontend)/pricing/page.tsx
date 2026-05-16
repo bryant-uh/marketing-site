@@ -28,8 +28,8 @@ export default function PricingPage() {
               Delivery Priced for How Your Business Works
             </h1>
             <p className="text-white/70 text-lg max-w-xl mx-auto mb-8">
-              Distance-based pricing across four delivery styles. No subscriptions, no hidden fees.
-              Pay per delivery — or talk to us about volume rates.
+              Distance-based pricing across four delivery styles. No subscriptions. Pay per delivery
+              — or talk to us about volume rates.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Link
@@ -100,15 +100,17 @@ export default function PricingPage() {
 
                     {/* Starting from price */}
                     <div className="mb-4">
+                      <p className={`text-xs font-semibold uppercase tracking-widest mb-1 ${style.highlight ? 'text-white/50' : 'text-gray-400'}`}>
+                        Starts from
+                      </p>
                       <span className={`text-3xl font-bold ${style.highlight ? 'text-[var(--color-uh-orange)]' : 'text-[var(--color-uh-blue)]'}`}>
                         {style.startingFrom}
                       </span>
-                      <span className={`text-sm ml-1 ${style.highlight ? 'text-white/60' : 'text-gray-400'}`}>
-                        {style.unit}
-                      </span>
-                      <p className={`text-[11px] mt-0.5 ${style.highlight ? 'text-white/50' : 'text-gray-300'}`}>
-                        Starting from · final price varies by distance
-                      </p>
+                      {style.unit && (
+                        <span className={`text-sm ml-1 ${style.highlight ? 'text-white/60' : 'text-gray-400'}`}>
+                          {style.unit}
+                        </span>
+                      )}
                     </div>
 
                     <p className={`text-sm leading-relaxed mb-5 flex-1 ${style.highlight ? 'text-white/80' : 'text-gray-600'}`}>
@@ -141,7 +143,6 @@ export default function PricingPage() {
           {/* Footnote */}
           <p className="text-center text-xs text-gray-400 mt-6">
             Prices shown are starting rates for most U.S. markets. Regional adjustments may apply in select cities.
-            Additional Driver Compensation is billed separately.{' '}
             <Link href="/contact#quote-form" className="text-[var(--color-uh-blue)] hover:underline">
               Contact us
             </Link>{' '}
@@ -157,10 +158,10 @@ export default function PricingPage() {
             <p className="uh-eyebrow mb-2">Pricing breakdown</p>
             <h2 className="uh-h2 text-[var(--color-uh-blue)]">What Affects Your Price</h2>
             <p className="text-gray-500 mt-2 text-sm max-w-md mx-auto">
-              All pricing is transparent and distance-based. No subscriptions, no surprise fees.
+              Pricing varies by delivery details, service level, and account volume.
             </p>
           </AnimateOnScroll>
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-5">
             {pricingFactors.map((factor, i) => {
               const Icon = factor.icon
               return (
