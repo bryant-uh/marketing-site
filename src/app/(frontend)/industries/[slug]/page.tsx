@@ -262,12 +262,27 @@ export default async function IndustryPage({ params }: Args) {
               {displayTestimonial && (
                 <AnimateOnScroll>
                   <blockquote className="text-center max-w-2xl mx-auto">
+                    {/* Only MDX testimonials (not inline socialProof) carry photo/authorTitle */}
+                    {displayTestimonial === testimonial && testimonial?.photo && (
+                      <div className="mx-auto mb-6 h-16 w-16 rounded-full overflow-hidden border-2 border-white/20">
+                        <Image
+                          src={testimonial.photo}
+                          alt={testimonial.author}
+                          width={64}
+                          height={64}
+                          className="h-full w-full object-cover"
+                        />
+                      </div>
+                    )}
                     <p className="text-xl italic mb-4">
                       &ldquo;{displayTestimonial.quote}&rdquo;
                     </p>
                     <cite className="not-italic text-sm text-white/70">
                       — {displayTestimonial.author}
-                      {displayTestimonial.company && `, ${displayTestimonial.company}`}
+                      {displayTestimonial === testimonial && testimonial?.authorTitle && (
+                        `, ${testimonial.authorTitle}`
+                      )}
+                      {displayTestimonial.company && ` · ${displayTestimonial.company}`}
                     </cite>
                   </blockquote>
                 </AnimateOnScroll>

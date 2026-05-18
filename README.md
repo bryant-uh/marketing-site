@@ -108,13 +108,31 @@ Create `content/testimonials/slug.mdx`. Tag it with `cityTag`, `industryTags`, a
 
 ---
 
+## Images
+
+Image assets live in `public/images/`, organized by page type:
+
+```
+public/images/
+├── cities/        ← hero and supporting images for city delivery pages
+├── industries/    ← hero and supporting images for industry pages
+└── (root)         ← site-wide images (logos, OG images, etc.)
+```
+
+**Format:** Use `.webp` for photos and complex graphics; `.svg` for icons and illustrations. Avoid `.png` or `.jpg` in production — they add unnecessary weight.
+
+**Optimization:** This project uses Next.js's built-in image optimization via the `<Image>` component (`next/image`). You do **not** need to manually compress or resize images before committing — Next.js handles resizing, format conversion (WebP/AVIF), and lazy loading automatically at request time using `sharp` (installed as a runtime dependency). Drop source images at their natural resolution; let Next.js handle the rest.
+
+**Usage in code:** Always use `<Image>` from `next/image` rather than a plain `<img>` tag. Set the `sizes` prop to match the layout context so Next.js generates the correct srcset.
+
+---
+
 ## Key conventions
 
 - **Delivery styles** (not "delivery types"): Standard, Hybrid, Special Handling, Oversize
 - **Drivers** in B2B context (independent contractors, never "our drivers")
 - **Hoppers** is fine in B2C context
 - **Dispatch team** when emphasizing human monitoring
-- Image assets live in `public/images/` — subdirectories `cities/`, `industries/`
 - All external URLs are centralized in `src/config/siteUrls.ts`
 - CTA resolution goes through `resolveCta()` in `content/site.ts`
 - Coding standards live in `guides/CODING_STANDARDS.md`

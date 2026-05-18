@@ -138,7 +138,9 @@ All image assets live in `public/images/` with subdirectories `cities/` and `ind
 | Hoppers | (B2C context only) |
 | dispatch team | (when emphasizing human monitoring) |
 
-**Delivery styles:** Standard, Hybrid, Special Handling, Routed
+**Delivery styles:** Standard, Hybrid, Special Handling, Oversize
+
+**Multi-stop routes** are a routing option available with any vehicle type — not a separate named delivery style. Do not write "Routed" as a delivery style in copy or code.
 
 ---
 

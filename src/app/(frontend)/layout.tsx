@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 
 import { cn } from '@/utilities/ui'
 import { Inter } from 'next/font/google'
+import Script from 'next/script'
 import React from 'react'
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' })
@@ -55,6 +56,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
+        />
+        <Script
+          id="trustpilot-invite"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function(w,d,s,r,n){
+                var a,f;
+                w.TrustpilotObject=n;
+                w[n]=w[n]||function(){(w[n].q=w[n].q||[]).push(arguments)};
+                a=d.createElement(s);
+                a.async=1;
+                a.src=r;
+                a.type='text/java'+s;
+                f=d.getElementsByTagName(s)[0];
+                f.parentNode.insertBefore(a,f);
+              })(window,document,'script','https://invitejs.trustpilot.com/tp.min.js','tp');
+              tp('register','uPGURe4Zbeo2XEn5');
+            `,
+          }}
         />
       </head>
       <body>

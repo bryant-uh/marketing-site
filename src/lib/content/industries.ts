@@ -3,6 +3,19 @@ import path from 'node:path'
 import matter from 'gray-matter'
 import { z } from 'zod'
 
+// gray-matter/YAML parses unquoted dates (e.g. 2026-05-18) as JS Date objects.
+// This preprocessor coerces them to ISO date strings so Zod's z.string() accepts them.
+const dateString = z.preprocess(
+  (v) => (v instanceof Date ? v.toISOString().split('T')[0] : v),
+  z.string().optional(),
+)
+
+function coerceDate(v: unknown): string | undefined {
+  if (v instanceof Date) return v.toISOString().split('T')[0]
+  if (typeof v === 'string') return v
+  return undefined
+}
+
 const CtaTypeSchema = z.enum(['signup', 'sales', 'shopper'])
 
 const CtaGroupSchema = z.object({
@@ -16,8 +29,8 @@ const IndustrySchema = z.object({
   slug: z.string(),
   published: z.boolean().default(false),
   contentStatus: z.string().optional(),
-  dateModified: z.string().optional(),
-  lastReviewedAt: z.string().optional(),
+  dateModified: dateString,
+  lastReviewedAt: dateString,
   navOrder: z.number().optional(),
   navTagline: z.string().optional(),
   thumbnailImage: z.string().optional(),
@@ -112,7 +125,10 @@ async function parseIndustry(file: string): Promise<IndustryPage> {
     ...data,
     slug: file.replace(/\.mdx$/, ''),
     body: content.trim() || undefined,
-    lastModified: data.dateModified ?? data.lastReviewedAt ?? stats.mtime.toISOString(),
+    lastModified:
+      coerceDate(data.dateModified) ??
+      coerceDate(data.lastReviewedAt) ??
+      stats.mtime.toISOString(),
   })
 }
 

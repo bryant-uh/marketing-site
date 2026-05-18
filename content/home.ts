@@ -15,7 +15,6 @@ import {
   DollarSign,
   Cookie,
   Zap,
-  Route,
 } from 'lucide-react'
 
 export const industryIcons: Record<string, LucideIcon> = {
@@ -99,7 +98,7 @@ export const differentiators: { title: string; description: string; icon: Lucide
   {
     title: 'Flexible Vehicles',
     description:
-      'Sedans to box trucks. Standard delivery, Special Handling, or recurring Routed routes — pick what fits your operation.',
+      'Sedans to box trucks. Standard delivery, Special Handling, or multi-stop routes — pick what fits your operation.',
     icon: Truck,
   },
   {
@@ -148,12 +147,12 @@ export const deliveryStyles: {
     tags: ['Catering', 'Florists', 'Furniture'],
   },
   {
-    name: 'Routed',
-    tagline: 'Recurring multi-stop routes',
+    name: 'Oversize',
+    tagline: 'Large items & multi-stop routes',
     description:
-      'Scheduled routes with a consistent pool of familiar drivers assigned to your account. They learn your timing, your stops, and your standards — built for recurring programs.',
-    icon: Route,
-    tags: ['Florists', 'Meal Prep', 'Wholesale'],
+      'SUVs, pickup trucks, cargo vans, and box trucks available for furniture, appliances, and oversized deliveries. Multi-stop routes available with any vehicle type.',
+    icon: Truck,
+    tags: ['Furniture', 'Wholesale', 'Appliances'],
   },
 ]
 
@@ -162,27 +161,6 @@ export const integrations = [
   { name: 'ezCater', category: 'Catering' },
   { name: 'Cartwheel', category: 'Retail / Café' },
   { name: 'Custom API', category: 'Any Platform' },
-]
-
-export const testimonials = [
-  {
-    quote: "UniHop cut our delivery costs by 40% compared to DoorDash Drive. Our customers kept getting great service. That's the point.",
-    author: 'Maria Chen',
-    company: "Chen's Kitchen",
-    industry: 'Restaurant',
-  },
-  {
-    quote: "We switched from a gig platform because deliveries were unpredictable. The drivers on our routed schedule know our customers and our service standard.",
-    author: 'James Rodriguez',
-    company: 'Blooms & Stems',
-    industry: 'Florist',
-  },
-  {
-    quote: "As a furniture retailer, we need drivers who care about our products. UniHop's team treats every delivery like it's their own business.",
-    author: 'Sarah Mitchell',
-    company: 'Mitchell Home Furnishings',
-    industry: 'Furniture',
-  },
 ]
 
 export const featuredCities = [
