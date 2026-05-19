@@ -114,16 +114,29 @@ Image assets live in `public/images/`, organized by page type:
 
 ```
 public/images/
-├── cities/        ← hero and supporting images for city delivery pages
-├── industries/    ← hero and supporting images for industry pages
-└── (root)         ← site-wide images (logos, OG images, etc.)
+├── cities/        ← hero images for city delivery pages
+├── industries/    ← hero and thumbnail images for industry pages
+├── testimonials/  ← headshots for testimonial cards
+├── client-logos/  ← partner and client logos
+└── (root)         ← site-wide images (OG image, favicon, etc.)
 ```
 
-**Format:** Use `.webp` for photos and complex graphics; `.svg` for icons and illustrations. Avoid `.png` or `.jpg` in production — they add unnecessary weight.
+**Format:** `.webp` for all photos. `.svg` for logos and icons. Never commit raw `.png` or `.jpg` — they bloat the repo and slow builds.
 
-**Optimization:** This project uses Next.js's built-in image optimization via the `<Image>` component (`next/image`). You do **not** need to manually compress or resize images before committing — Next.js handles resizing, format conversion (WebP/AVIF), and lazy loading automatically at request time using `sharp` (installed as a runtime dependency). Drop source images at their natural resolution; let Next.js handle the rest.
+### Adding or replacing an image
 
-**Usage in code:** Always use `<Image>` from `next/image` rather than a plain `<img>` tag. Set the `sizes` prop to match the layout context so Next.js generates the correct srcset.
+1. Generate or source the image (PNG or JPG from ChatGPT, Gemini, Pexels, Unsplash, etc.)
+2. Name the file after the page slug — e.g. `restaurant-delivery.png` for `/industries/restaurant-delivery`
+3. Drop it in the matching subfolder under `new-images/`:
+   - Industry pages → `new-images/industries/`
+   - City pages → `new-images/cities/`
+   - Testimonials → `new-images/testimonials/`
+   - Client logos → `new-images/client-logos/`
+4. Open Claude Code and say: **"Process new images"**
+
+Claude converts the file to WebP, resizes it, moves it to `public/images/`, updates the MDX frontmatter, and removes the raw source. See [`new-images/README.md`](new-images/README.md) for full details and image quality guidelines.
+
+**Usage in code:** Always use `<Image>` from `next/image` rather than a plain `<img>` tag. Set the `sizes` prop to match the layout context.
 
 ---
 
