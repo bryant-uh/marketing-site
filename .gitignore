@@ -21,8 +21,9 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 
-# Claude Code local settings
-.claude/
+# Claude Code — ignore personal/machine-specific files, track shared project settings
+.claude/settings.local.json
+.claude/worktrees/
 
 # Python cache
 scripts/__pycache__/
